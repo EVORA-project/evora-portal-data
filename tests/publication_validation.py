@@ -131,6 +131,24 @@ class PublicationTests(unittest.TestCase):
         self.assertFalse(missing_parents([record], *index_terms(cache)))
         self.assertEqual(parent_ids_from_cache(cache)[("MSL41", "C", "Child", "Parent")], "P")
 
+    def test_eva_feed_and_genus_classification(self):
+        from scripts.build_publication_jsonld import describe_eva_feed, reconcile_record
+        key = ("MSL41", "G", "Example genus")
+        provider = {"dcterms:title": "European Virus Archive"}
+        taxon = {"dcterms:title": key[2], "EVORAO:taxonomicId": key[1],
+                 "EVORAO:taxonomy": {"dcterms:title": "ICTV", "dcat:version": key[0]},
+                 "EVORAO:rank": {"dcterms:title": "genus"}}
+        ident = {"EVORAO:taxon": taxon}
+        record = {"EVORAO:pathogenIdentification": ident, "EVORAO:collection": {"EVORAO:collectionDataProvider": provider}}
+        describe_eva_feed(record, ["https://w3id.org/evorao/Service"])
+        self.assertIn("{token}", provider["dcat:endpointURL"])
+        self.assertEqual(provider["EVORAO:contentType"], "application/ld+json")
+        reconcile_record(record, {}, {}, {key: "Virus"}, Counter())
+        self.assertEqual(ident.pop("EVORAO:pathogenType"), "Virus")
+        taxon["EVORAO:rank"]["dcterms:title"] = "family"
+        reconcile_record(record, {}, {}, {key: "Virus"}, Counter())
+        self.assertNotIn("EVORAO:pathogenType", ident)
+
     def test_reconcile_duplicate_origin_fields(self):
         field = "EVORAO:collectionDate"
         country = "EVORAO:countryOfCollection"

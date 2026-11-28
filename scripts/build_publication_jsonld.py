@@ -193,22 +193,50 @@ def describe_collections(record, source, members, generated):
         generated[(identifier, title, publisher, count, text)] += 1
 
 
-def supplied_classes(graph):
+def describe_eva_feed(record, entity_types):
+    for collection in as_list(record.get("EVORAO:collection")):
+        if not isinstance(collection, dict):
+            continue
+        for provider in as_list(collection.get("EVORAO:collectionDataProvider")):
+            if not isinstance(provider, dict) or provider.get("dcterms:title") != "European Virus Archive":
+                continue
+            provider.setdefault("dcat:endpointURL", "https://www.european-virus-archive.com/jsonldfeed/evatoevorao/{token}&p={page}")
+            # EVORAO describes the serialization of the served content.
+            provider.setdefault("EVORAO:contentType", "application/ld+json")
+            if entity_types:
+                provider.setdefault("EVORAO:providedEntityType", entity_types)
+
+
+def supplied_classes(graph, parent_ids):
     classes = defaultdict(set)
+    child_classes = defaultdict(set)
     for record in graph:
-        for identification, _, key in identified_taxa(record):
+        for identification, taxon, key in identified_taxa(record):
             value = identification.get("EVORAO:pathogenType")
             if isinstance(value, str) and value.strip():
                 classes[key].add(value)
+                parent = taxon.get("EVORAO:parentTaxon")
+                label = parent.get("dcterms:title") if isinstance(parent, dict) else None
+                pid = parent_ids.get((*key, label))
+                if pid:
+                    child_classes[key[0], pid, label].add(value)
     allowed = {"Virus", "Bacterium", "Fungus", "Protozoan", "Viroid", "Prion"}
-    return {key: next(iter(values)) for key, values in classes.items() if len(values) == 1 and values <= allowed}
+    direct = {key: next(iter(values)) for key, values in classes.items() if len(values) == 1 and values <= allowed}
+    genera = {key: next(iter(values)) for key, values in child_classes.items()
+              if key not in classes and len(values) == 1 and values <= allowed}
+    return direct, genera
 
 
-def reconcile_record(record, parent_ids, classes, changes):
+def reconcile_record(record, parent_ids, classes, genera, changes):
     for identification, taxon, key in identified_taxa(record):
         if "EVORAO:pathogenType" not in identification and key in classes:
             identification["EVORAO:pathogenType"] = classes[key]
             changes["classFromSameIdentifiedTaxon"] += 1
+        rank = taxon.get("EVORAO:rank")
+        if ("EVORAO:pathogenType" not in identification and key in genera
+                and isinstance(rank, dict) and rank.get("dcterms:title") == "genus"):
+            identification["EVORAO:pathogenType"] = genera[key]
+            changes["classFromVerifiedGenusChildren"] += 1
         parent = taxon.get("EVORAO:parentTaxon")
         if (isinstance(parent, dict) and parent.get("@type") == "EVORAO:Taxon"
                 and set(parent) <= {"@type", "dcterms:title"}):
@@ -269,7 +297,10 @@ def normalize_source_fields(record, source, changes):
 
 def publication_document(portal, generated=None, cache=None, changes=None):
     parent_ids = parent_ids_from_cache(cache or {})
-    classes = supplied_classes(portal["@graph"])
+    classes, genera = supplied_classes(portal["@graph"], parent_ids)
+    eva_types = sorted({"https://w3id.org/evorao/" + value.split(":", 1)[1]
+                        for record in portal["@graph"] if record.get("search:publisherName") == "European Virus Archive"
+                        for value in as_list(record.get("@type")) if value.startswith("EVORAO:")})
     if changes is None:
         changes = Counter()
     if generated is None:
@@ -283,7 +314,9 @@ def publication_document(portal, generated=None, cache=None, changes=None):
         record = convert(source)
         if source["@type"] != "dcat:Catalog":
             normalize_source_fields(record, source.get("search:publisherName"), changes)
-            reconcile_record(record, parent_ids, classes, changes)
+            if source.get("search:publisherName") == "European Virus Archive":
+                describe_eva_feed(record, eva_types)
+            reconcile_record(record, parent_ids, classes, genera, changes)
             describe_collections(record, source, members, generated)
             add_keyword_nodes(record)
             # Legacy records sometimes carry the publisher name only in the projection.

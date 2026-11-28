@@ -117,17 +117,28 @@ def check(source, candidate, model_dir, report_dir):
     missing = missing_report(graph, sources, shapes, hierarchy, report_dir / "missing-metadata.csv")
     triples = len(graph)
     graph += hierarchy
-    # A failing run stops at the first failing SHACL evaluation. The cardinality
-    # inventory above covers all records independently of this fast failure path.
     conforms, results, _ = validate(graph, shacl_graph=shapes, inference="none",
-                                    abort_on_first=True, inplace=True)
+                                    abort_on_first=False, inplace=True)
     if not isinstance(results, Graph):
         raise RuntimeError(str(results))
+    counts = Counter()
+    for result in set(results.objects(None, SH.result)):
+        shape = results.value(result, SH.sourceShape)
+        targets = set(shapes.objects(shape, SH.targetClass))
+        for owner in shapes.subjects(SH.property, shape):
+            targets.update(shapes.objects(owner, SH.targetClass))
+        counts[(", ".join(sorted(map(str, targets))), str(results.value(result, SH.resultPath) or ""),
+                str(results.value(result, SH.sourceConstraintComponent)))] += 1
+    with (report_dir / "shacl-constraints.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream)
+        writer.writerow(["target_class", "property", "constraint", "results"])
+        for key, count in counts.most_common():
+            writer.writerow([*key, count])
     with gzip.open(report_dir / "shacl-report.ttl.gz", "wb") as stream:
         results.serialize(destination=stream, format="turtle", encoding="utf-8")
     report = {"ontology": "EVORAO 1.2.0", "modelSha256": RELEASE, "sourceSha256": digest(source),
               "candidateSha256": digest(candidate), "resources": len(ids) - 1, "rdfTriples": triples,
-              "conforms": bool(conforms), "abortOnFirst": True, "missingRowsByPredicate": missing}
+              "conforms": bool(conforms), "abortOnFirst": False, "missingRowsByPredicate": missing}
     (report_dir / "validation.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(f"EVORAO 1.2.0 conforms={conforms}; {len(ids)-1} resources; {sum(missing.values())} missing-field rows")
     return bool(conforms)
