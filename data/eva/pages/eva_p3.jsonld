@@ -17,6 +17,132 @@
   },
   "@graph": [
     {
+      "@type": "EVORAO:NucleicAcid",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "ERASMUS-MC"
+      },
+      "EVORAO:refSku": "010N-04722",
+      "@id": "urn:evorao:EVA:ERASMUS-MC:010N-04722",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/nucleic-acid/mpox-virus-mpxv2022nl001-dna",
+      "dcterms:issued": "2022-06-08T13:57:59+02:00",
+      "dcterms:modified": "2023-12-13T10:43:15+01:00",
+      "dcterms:title": "Mpox virus MPXV_2022_NL001 DNA",
+      "dcterms:description": "DNA isolated from cultured virus from a monkey pox positive patient.\r\nAn unit contains 50ul isolated DNA (Ct value in realtime orthopox PCR approximately 25 when using 5 ul ).\r\nNOTE: This material is not available for commercial purposes, such as contract research services”",
+      "EVORAO:unitDefinition": "50 µL",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "nucleic acid"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "derived product"
+        }
+      ],
+      "EVORAO:unitCost": 1500,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2022-05-30",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Netherlands (the)"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:clonedNucleicAcid": false,
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/nucleic-acid-163710j.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "No RG"
+      },
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "ON615424.1"
+        }
+      },
+      "EVORAO:sequenceChecked": true,
+      "EVORAO:sequencing": "Partly sequenced",
+      "EVORAO:shippingConditions": "- 20°C",
+      "EVORAO:storageConditions": "Nuclease-Free Water -20C",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "ERASMUS-MC"
+      },
+      "EVORAO:accessionNumber": "ON615424.1",
+      "dcat:keyword": [
+        "Nucleic Acid",
+        "ERASMUS-MC",
+        "Derived product",
+        "Animal virus",
+        "Human virus",
+        "Mokeypox",
+        "Monkey pox",
+        "mpox",
+        "MPXV",
+        "MPXV_2022_NL001",
+        "Netherlands (the)",
+        "No RG",
+        "NON DANGEROUS GOODS",
+        "ON615424.1",
+        "- 20°C",
+        "Monkeypox virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "nucleic acid",
+      "search:additionalCategory": [
+        "derived product"
+      ],
+      "search:collectionDate": "2022-05-30",
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "MPXV_2022_NL001"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Monkeypox virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "MPXV_2022_NL001",
+        "EVORAO:hostType": "Animal, Human"
+      },
+      "search:sku": "010N-04722",
+      "search:title": "Mpox virus MPXV_2022_NL001 DNA",
+      "search:description": "DNA isolated from cultured virus from a monkey pox positive patient.\r\nAn unit contains 50ul isolated DNA (Ct value in realtime orthopox PCR approximately 25 when using 5 ul ).\r\nNOTE: This material is not available for commercial purposes, such as contract research services”",
+      "search:taxonLabel": "Monkeypox virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "No RG",
+      "search:collectionName": "ERASMUS-MC",
+      "search:countryOfCollection": "Netherlands (the)",
+      "search:accessionNumber": "ON615424.1",
+      "search:providerName": "ERASMUS-MC",
+      "search:pathogenName": "MPXV_2022_NL001"
+    },
+    {
       "@type": "EVORAO:Virus",
       "EVORAO:provider": {
         "@type": "EVORAO:Provider",
@@ -130407,163 +130533,6 @@
       "search:accessionNumber": "JN189909, JN189936",
       "search:providerName": "IZSVe",
       "search:pathogenName": "RGNNV/SJNNV 24/I05"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "IZSVe"
-      },
-      "EVORAO:refSku": "025V-04270",
-      "@id": "urn:evorao:EVA:IZSVe:025V-04270",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/betanodavirus-rgnnv-459-18i12",
-      "dcterms:issued": "2021-07-01T11:36:14+02:00",
-      "dcterms:modified": "2021-07-12T09:51:56+02:00",
-      "dcterms:title": "Betanodavirus RGNNV 459-18/I12  ",
-      "dcterms:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
-      "EVORAO:unitDefinition": "1 ml of positive cell culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2012-10-09",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Italy"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:identificationTechnique": "RT-PCR",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "Viral titration on SSN-1",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "SSN-1"
-      },
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:specialFeature": "Reference Strain",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:titer": "10^5.3 TCID50/ml",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "Obtained during wild fish surveillance activity",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "IZSVe"
-      },
-      "EVORAO:accessionNumber": "MN163262, MN163263",
-      "EVORAO:isolationConditions": "snakehead fish cell lines (SSN-1) at  25°C",
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Symphodus tinca"
-      },
-      "EVORAO:isolationTechnique": "cell culture",
-      "EVORAO:doi": 31612537,
-      "EVORAO:suspectedEpidemiologicalOrigin": {
-        "@type": "EVORAO:GeographicalOrigin",
-        "dcterms:title": "Ionian Sea"
-      },
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Virus",
-        "IZSVe",
-        "Room Temperature",
-        "31612537",
-        "Animal virus",
-        "Category B",
-        "UN3373",
-        "fish virus",
-        "Ionian Sea",
-        "Italy",
-        "MN163262",
-        "MN163263",
-        "Reference Strain",
-        "RG2",
-        "RGNNV 459-18/I12",
-        "SSN-1",
-        "Symphodus tinca",
-        "VER",
-        "viral encephalo-retinopathy",
-        "viral nervous necrosis",
-        "VNN",
-        "Redspotted grouper nervous necrosis virus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2012-10-09",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">348-3_I02 RNA1\nCGCTGAGAAGAAACAAGTTCTCCGTGATGCGGCCATGATCCGGACTCAGATCCAGCGGGAAATGGAATTGGTGCGCATTT\nCGGTGCGCAAAGGCCATTCCCATCAGGAAGCTGCTACTGAGCGTAACAGCGCCACTGAGACCATGCTCGGTGTGGTGGAG\nAAATGTGGCTATGAGCCATATGTCATTTCACCATCACCCCGTGAGGTTGGGTACCACGGGTCACGTCAGTTCTATAGTCT\nGGCAGATTTTCGCCAAGACTACCGTCGTGATGACATTACCGACCGTCACATCATTGTGATGACTGATGTTGACTACTACG\nTGGACATGCATGAGTTGATTGGTCTGGGTGTTCCGATRTTGCTGTACACCTTCCAGCCAAGTACCGTGTCCGGTGAGGTC\nAAGGATGGTTACTTTACCATCACTGACGACTCCGTTCACTACCGTGTTGCTGGCGGGAAGGATGTGCGCCATCGCATCTG\nGAACTACAACCAAGATACCATGTATGTGTGCTCCCGACCTCGTGGTTTCTGGGCGAATCTGATGCAGATCCTGCGTGACA\nTCACCGGTGTCACCGCGATCTGTGGTTTTCTTTACACCAAGCTCGGTATTGCGCCCTTCGGCGACCCTGTTACCATGTTC\nACCGTTGATCAATTCAAGATGGGTGAGCATCGTAACATCGTCTCGATTGTGCCCTTTGCAACTTGCCGTTCAAACCTGCT\nCAAGATCAGTGAGTATGGTGCTGAGTTGGAGTATATGCGCTATCAACAGCGCAACAACATTGCCAACTTCAACGCAGTCA\nCCTACATCTCTGAGAATGGGCCACTCATCAGTCTGGGTTTGGAAGGCAATTTTGCAAGCGTCCAACTTCCCCTGCAGGAT\nTTTGAGAACATCCGCACTGCATACGAAC\n\n>348-3_I02 RNA2\nCCAATGTGCCCCGCAAACACGGGCGGTGGTTACGTTGCTGGCTTCCTGCCTGATCCAACTGACAACGATCACACCTTCGA\nCGCGCTTCAAGCAACTCGTGGTGCAGTCGTTGCCAAATGGTGGGAAAGCAGAACAGTCCGACCACAGTACACCCGTACGC\nTCCTCTGGACCTCGTCGGGAAAGGAGCAGCGTCTCACGTCACCTGGTCGGCTGATACTCCTGTGTGTCGGCAACAACACT\nGACGTGGTCAACGTGTCGGTGCTGTGTCGCTGGAGTGTTCGACTGAGCGTCCCGTCTCTTGAGACACCTGAAGAGACTAC\nCGCTCCCATCATGACACAGGGTTCCCTGTACAACGATTCCCTTGCTACAAATGACTTCAAGTCCATCCTCCTAGGATCCA\nCACCACTGGACATTGCCCCTGATGGAGCAGTCTTCCAGCTGGACCGTCCGCTGTCTATTGATTACAGCCTTGGAACTGGA\nGATGTTGACCGTGCTGTCTACTGGCACCTCAAGAAGTTTGCTGGAAATGTTACCACACCTGCAGGCTGGTTTCGCTGGG",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "MN163262, MN163263"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "RGNNV 459-18/I12"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Redspotted grouper nervous necrosis virus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:isolate": "459-18/I12",
-        "EVORAO:genotype": "RGNNV",
-        "EVORAO:serotype": "C",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "025V-04270",
-      "search:title": "Betanodavirus RGNNV 459-18/I12  ",
-      "search:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
-      "search:taxonLabel": "Redspotted grouper nervous necrosis virus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Symphodus tinca",
-      "search:collectionName": "IZSVe",
-      "search:countryOfCollection": "Italy",
-      "search:accessionNumber": "MN163262, MN163263",
-      "search:providerName": "IZSVe",
-      "search:pathogenName": "RGNNV 459-18/I12"
     },
     {
       "@type": "EVORAO:Virus",

@@ -1863,6 +1863,12 @@
           "@id": "urn:evorao:ERINHA:Service:9-17-0-2-1-1-52"
         },
         {
+          "@id": "urn:evorao:EVA:IZSVe:025V-04270"
+        },
+        {
+          "@id": "urn:evorao:EVA:CSIRO:024V-05242"
+        },
+        {
           "@id": "urn:evorao:EVA:IP:014S-03056"
         },
         {
@@ -2167,9 +2173,6 @@
         },
         {
           "@id": "urn:evorao:EVA:CSIRO:024V-05241"
-        },
-        {
-          "@id": "urn:evorao:EVA:CSIRO:024V-05242"
         },
         {
           "@id": "urn:evorao:EVA:CSIRO:024V-05243"
@@ -10629,9 +10632,6 @@
           "@id": "urn:evorao:EVA:IZSVe:025V-04265"
         },
         {
-          "@id": "urn:evorao:EVA:IZSVe:025V-04270"
-        },
-        {
           "@id": "urn:evorao:EVA:IZSVe:025V-04271"
         },
         {
@@ -14190,7 +14190,7 @@
           "@id": "urn:evorao:EVA:UL:007S-01703"
         }
       ],
-      "dcterms:modified": "2026-11-28T05:10:10Z"
+      "dcterms:modified": "2026-11-29T03:45:43Z"
     },
     {
       "@id": "urn:evorao:FAIRSHARING:Service:2126",
@@ -166138,6 +166138,510 @@
       ]
     },
     {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "IZSVe"
+      },
+      "EVORAO:refSku": "025V-04270",
+      "@id": "urn:evorao:EVA:IZSVe:025V-04270",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/betanodavirus-rgnnv-459-18i12",
+      "dcterms:issued": "2021-07-01T11:36:14+02:00",
+      "dcterms:modified": "2026-11-28T22:00:32+01:00",
+      "dcterms:title": "Betanodavirus RGNNV 459-18/I12  ",
+      "dcterms:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
+      "EVORAO:unitDefinition": "1 ml of positive cell culture supernatant",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 400,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2012-10-09",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Italy"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category B, UN3373",
+      "EVORAO:identificationTechnique": "RT-PCR",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:infectivityTest": "Viral titration on SSN-1",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG2"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "SSN-1"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:specialFeature": "Reference Strain",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:titer": "10^5.3 TCID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:clinicalInformation": "Obtained during wild fish surveillance activity",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "IZSVe",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "MN163262, MN163263",
+      "EVORAO:isolationConditions": "snakehead fish cell lines (SSN-1) at  25°C",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Symphodus tinca"
+      },
+      "EVORAO:isolationTechnique": "cell culture",
+      "EVORAO:doi": "10.1111/jfd.13088",
+      "EVORAO:suspectedEpidemiologicalOrigin": {
+        "@type": "EVORAO:GeographicalOrigin",
+        "dcterms:title": "Ionian Sea"
+      },
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "IZSVe",
+        "Room Temperature",
+        "10.1111/jfd.13088",
+        "31612537",
+        "Animal virus",
+        "Category B",
+        "UN3373",
+        "fish virus",
+        "Ionian Sea",
+        "Italy",
+        "MN163262",
+        "MN163263",
+        "Reference Strain",
+        "RG2",
+        "RGNNV 459-18/I12",
+        "SSN-1",
+        "Symphodus tinca",
+        "VER",
+        "viral encephalo-retinopathy",
+        "viral nervous necrosis",
+        "VNN",
+        "Redspotted grouper nervous necrosis virus",
+        "Betanodavirus epinepheli",
+        "Betanodavirus",
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Kitrinoviricota",
+        "Magsaviricetes",
+        "Nodamuvirales",
+        "Nodaviridae"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2012-10-09",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": ">348-3_I02 RNA1\nCGCTGAGAAGAAACAAGTTCTCCGTGATGCGGCCATGATCCGGACTCAGATCCAGCGGGAAATGGAATTGGTGCGCATTT\nCGGTGCGCAAAGGCCATTCCCATCAGGAAGCTGCTACTGAGCGTAACAGCGCCACTGAGACCATGCTCGGTGTGGTGGAG\nAAATGTGGCTATGAGCCATATGTCATTTCACCATCACCCCGTGAGGTTGGGTACCACGGGTCACGTCAGTTCTATAGTCT\nGGCAGATTTTCGCCAAGACTACCGTCGTGATGACATTACCGACCGTCACATCATTGTGATGACTGATGTTGACTACTACG\nTGGACATGCATGAGTTGATTGGTCTGGGTGTTCCGATRTTGCTGTACACCTTCCAGCCAAGTACCGTGTCCGGTGAGGTC\nAAGGATGGTTACTTTACCATCACTGACGACTCCGTTCACTACCGTGTTGCTGGCGGGAAGGATGTGCGCCATCGCATCTG\nGAACTACAACCAAGATACCATGTATGTGTGCTCCCGACCTCGTGGTTTCTGGGCGAATCTGATGCAGATCCTGCGTGACA\nTCACCGGTGTCACCGCGATCTGTGGTTTTCTTTACACCAAGCTCGGTATTGCGCCCTTCGGCGACCCTGTTACCATGTTC\nACCGTTGATCAATTCAAGATGGGTGAGCATCGTAACATCGTCTCGATTGTGCCCTTTGCAACTTGCCGTTCAAACCTGCT\nCAAGATCAGTGAGTATGGTGCTGAGTTGGAGTATATGCGCTATCAACAGCGCAACAACATTGCCAACTTCAACGCAGTCA\nCCTACATCTCTGAGAATGGGCCACTCATCAGTCTGGGTTTGGAAGGCAATTTTGCAAGCGTCCAACTTCCCCTGCAGGAT\nTTTGAGAACATCCGCACTGCATACGAAC\n\n>348-3_I02 RNA2\nCCAATGTGCCCCGCAAACACGGGCGGTGGTTACGTTGCTGGCTTCCTGCCTGATCCAACTGACAACGATCACACCTTCGA\nCGCGCTTCAAGCAACTCGTGGTGCAGTCGTTGCCAAATGGTGGGAAAGCAGAACAGTCCGACCACAGTACACCCGTACGC\nTCCTCTGGACCTCGTCGGGAAAGGAGCAGCGTCTCACGTCACCTGGTCGGCTGATACTCCTGTGTGTCGGCAACAACACT\nGACGTGGTCAACGTGTCGGTGCTGTGTCGCTGGAGTGTTCGACTGAGCGTCCCGTCTCTTGAGACACCTGAAGAGACTAC\nCGCTCCCATCATGACACAGGGTTCCCTGTACAACGATTCCCTTGCTACAAATGACTTCAAGTCCATCCTCCTAGGATCCA\nCACCACTGGACATTGCCCCTGATGGAGCAGTCTTCCAGCTGGACCGTCCGCTGTCTATTGATTACAGCCTTGGAACTGGA\nGATGTTGACCGTGCTGTCTACTGGCACCTCAAGAAGTTTGCTGGAAATGTTACCACACCTGCAGGCTGGTTTCGCTGGG",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MN163262, MN163263"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "RGNNV 459-18/I12"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Betanodavirus epinepheli",
+          "EVORAO:taxonomicId": "ICTV19961425",
+          "EVORAO:taxonomy": {
+            "@type": "EVORAO:Taxonomy",
+            "dcterms:title": "ICTV",
+            "dcat:version": "MSL41",
+            "EVORAO:versionDataProvider": {
+              "@type": "EVORAO:DataProvider",
+              "dcterms:title": "ICTV via OLS4",
+              "EVORAO:weight": 1
+            }
+          },
+          "EVORAO:rank": {
+            "@type": "EVORAO:TaxonomicRank",
+            "dcterms:title": "species",
+            "EVORAO:taxonomy": {
+              "@type": "EVORAO:Taxonomy",
+              "dcterms:title": "ICTV",
+              "dcat:version": "MSL41",
+              "EVORAO:versionDataProvider": {
+                "@type": "EVORAO:DataProvider",
+                "dcterms:title": "ICTV via OLS4",
+                "EVORAO:weight": 1
+              }
+            }
+          },
+          "EVORAO:parentTaxon": {
+            "@type": "EVORAO:Taxon",
+            "dcterms:title": "Betanodavirus"
+          },
+          "EVORAO:alternateName": [
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "Redspotted grouper nervous necrosis virus"
+            }
+          ],
+          "EVORAO:lineage": [
+            "Viruses",
+            "Riboviria",
+            "Orthornavirae",
+            "Kitrinoviricota",
+            "Magsaviricetes",
+            "Nodamuvirales",
+            "Nodaviridae",
+            "Betanodavirus"
+          ]
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "459-18/I12",
+        "EVORAO:genotype": "RGNNV",
+        "EVORAO:serotype": "C",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "025V-04270",
+      "search:title": "Betanodavirus RGNNV 459-18/I12  ",
+      "search:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
+      "search:taxonLabel": "Betanodavirus epinepheli",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG2",
+      "search:isolationHostLabel": "Symphodus tinca",
+      "search:collectionName": "IZSVe",
+      "search:countryOfCollection": "Italy",
+      "search:accessionNumber": "MN163262, MN163263",
+      "search:providerName": "IZSVe",
+      "search:pathogenName": "RGNNV 459-18/I12",
+      "search:taxon": [
+        "Betanodavirus epinepheli",
+        "Redspotted grouper nervous necrosis virus",
+        "Betanodavirus",
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Kitrinoviricota",
+        "Magsaviricetes",
+        "Nodamuvirales",
+        "Nodaviridae"
+      ]
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "CSIRO"
+      },
+      "EVORAO:refSku": "024V-05242",
+      "@id": "urn:evorao:EVA:CSIRO:024V-05242",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/influenza-aturkeyvic122020-h5n2",
+      "dcterms:issued": "2023-06-22T07:04:07+02:00",
+      "dcterms:modified": "2026-11-28T21:57:18+01:00",
+      "dcterms:title": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
+      "dcterms:description": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
+      "EVORAO:unitDefinition": "1 vial",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        },
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "antigen"
+        },
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "diagnostic reagent"
+        }
+      ],
+      "EVORAO:unitCost": 550,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2020-08-08",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Australia"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2900",
+      "EVORAO:identificationTechnique": "Genome sequencing",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:infectivityTest": "EID50",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:passage": "ECE x 2",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "Chicken embryonated eggs"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "5.62E7 EID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "CSIRO",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Turkey"
+      },
+      "EVORAO:isolationTechnique": "Inoculation onto the allantoic membrane of 9-11 day old embryonated chicken eggs with clinical tracheal/cloacal swab.",
+      "EVORAO:doi": "10.3390/microorganisms9081639",
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Lethbridge"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Victoria"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Antigen",
+        "Diagnostic reagent",
+        "Virus",
+        "CSIRO",
+        "10.3390/microorganisms9081639",
+        "A/Turkey/VIC/12/2020 (H5N2)",
+        "Animal virus",
+        "Australia",
+        "Category A",
+        "UN2900",
+        "Chicken embryonated eggs",
+        "Lethbridge",
+        "RG3",
+        "Turkey",
+        "turkey",
+        "Victoria",
+        "Dry ice",
+        "Influenza A virus",
+        "Alphainfluenzavirus influenzae",
+        "Influenza virus A",
+        "Influenza virus",
+        "Alphainfluenzavirus",
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Negarnaviricota",
+        "Polyploviricotina",
+        "Insthoviricetes",
+        "Articulavirales",
+        "Orthomyxoviridae"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus",
+        "antigen",
+        "diagnostic reagent"
+      ],
+      "search:collectionDate": "2020-08-08",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "> 024V-05242 | HA\nGGGGTTCATTCTGTCAAAATGGAGAGAGTGGTACTTCTTCTTGCGATAGTCAATATTGTTAAAGGTGATCAGATTTGCAT\nTGGTTACCATGCAAACAACTCAACAGAACAGATTGACACGATAATGGAGAAAAATGTTACTGTCACACATGCTCAAGACA\nTATTGGAAAAAACACACAACGGAAAGCTATGCAGTCTAAATGGAGTGAAACCTCTCATTTTGAGGGATTGTAGTGTAGCT\nGGATGGCTCCTTGGAAATCCTATGTGTGACGAGTTTTTAAATGTACCGGAATGGTCTTACATAATAGAGAAAGACAGTCC\nAGTCCATGGCCTCTGCTACCCAGGGGATTTCAACGACTATGAAGAATTGAAGCACCTGTTAAGCAGCACTAATCATTTAG\nAAAAAATCCAAATCATCCCTAGAAGTTCTTGGTCTAACCATAATGCCTCAGCAGGAGTGAGTTCCGCGTGCTCATATAAT\nGGAAGGTCTTCTTTTTTCAGGAATGTAGTATGGCTTATTAAAAAGAACAATGCATATCCAACAATAAAAAGGAGCTACAA\nCAATACAAACAAAGAAGACCTTTTAGTGATATGGGGGATTCACCATCCTAACGATGCAGCGGAACAAACAAAACTCTATC\nAAAACCCAACTACCTATGTTTCAGTCGGAACATCAACATTAAATCAGAGGTCTATTCCAGAAATAGCCACCAGGCCTAAA\nGTAAATGGGCAAAGCGGAAGAATGGAGTTTTTTTGGACGATTTTGAAACCATATGACACCATAAGTTTCGAGAGTAATGG\nAAATTTTATTGCTCCGGGATATGCATACAAAATTGTCAAAACAGGAGATTCAGCAATCATGAAAAGCGAATTGGAATATG\nGTAATTGCAACACCAAATGTCAAACTCCAGTAGGTGCAATAAATTCAAGTATGCCATTTCACAACATACATCCCCTCACC\nATTGGAGAATGCCCCAAATACGTAAAATCAGACAGATTAGTCCTTGCTACTGGACTCAGAAATGTCCCTCAGAAAGCCAC\nAAGAGGACTATTTGGAGCTATAGCAGGCTTCATAGAGGGAGGATGGCAAGGAATGGTTGATGGATGGTATGGTTATCATC\nATAGCAATGAGCAAGGAAGTGGATATGCTGCAGACAAGGAGTCCACTCAAAAAGCATTAGACGGAATCACCAATAGAGTC\nAATTCAATCATTGACAAAATGAACACTCAATTTGAGGCAGTTGGAAAGGAATTCAATAATTTGGAAAAGAGGATAGAGAA\nCTTAAATAAGAAGATGGAAGACGGATTTCTGGACGTCTGGACATACAATGCTGAACTTCTGGTTCTCATGGAAAATGAGA\nGAACTCTAGACTTTCATGACTCAAATGTCAAAAACCTCTATGACAAGGTTCGATTGCAGCTTAGGGATAATGCGAAAGAA\nTTGGGTAATGGTTGTTTTGAGTTTTATCACAAATGTGATGACGAATGCATGGAAAGTGTCAAAAACGGGACGTACGATTA\nCCCGAAATATTCAGAAGAAGCAAGACTAAACAGAGAAGAAATAAATGGGGTTAAACTGGAATCAATGGGAACTTACCAGA\nTATTATCAATTTATTCAACAGTGGCGAGTTCCCTGGCACTGGCAATCATGGTAGCTGGTCTATCCTTTTGGATGTGCTCG\nAACGGATCATTGCAGTGCAGAATTTGCATTTAAGTTTGTGAGCTCAGATTATAGTTAAAAACAC\n\n> 024V-05242 | NA\nAGTGAAAATGAATCCAAATCAGAAGATAATAACAATTGGCTCTGTCTCTCTAACCATTGCGACAGTATGTTTCCTTATGC\nAGATTGCCATTCTGGCAACAACTATAACACTGCATTTCAAGCAAAATGAATGTAGCATCCCCTCAAACAATCAAGTAGTG\nCCATGTGAGCCAATCATAGTAGAAAGGAATATAACAGAGATAGTGTATTTGAATAATACCACCATAGAAAAAGAACTTTG\nCCCTAAATTAACAGAATACAGAAATTGGTCTAAACCACAGTGTCAGATCACAGGGTTTGCTCCTTTCTCCAAAGACAACT\nCGGTCCGGCTTTCTGCTGGTGGGGACATTTGGGTAACAAGGGAACCTTATGTATCATGCAGCCCCGATAAATGTTATCAG\nTTCGCACTTGGGCAGGGAACAACGCTAGACAACAAACATTCAAATGGCACAATACATGATAGAATTCCCCATCGGACCCT\nTTTGATGAACGAGTTGGGTGTTCCATTTCATTTGGGAACCAAACAGGTGTGCATCGCATGGTCCAGCTCAAGTTGCCATG\nATGGAAGAGCATGGCTACACGTTTGTGTTACTGGGGATGATAGAAATGCAACTGCCAGTTTCATTTATGGTGGAGTGCTT\nGTTGACAGTATTGGTTCATGGTCTCAAAACATTCTCAGAACTCAGGAGTCAGAATGCGTCTGCATCAACGGAACTTGTAC\nAGTAGTAATGACTGATGGAAGTGCATCAGGGAGGGCCGATACTAGAATACTATTCATTAAAGAGGGAAAAATTGTTCATA\nTCAGTCCATTATCAGGAAGTGCCCAGCATATAGAGGAATGTTCCTGTTATCCCCGCTATCCAGACGTCAGATGTGTCTGC\nAGAGACAATTGGAAAGGTTCAAATAGACCCATTATAGATATAAATATGGCAGATTATAGCATTGATTCCAGCTATGTGTG\nCTCAGGGCTTGTTGGAGACACACCAAGAAACGATGACAGCTCTAGTAATAGCAACTGCAAGGATCCCAATAATGAAAGAG\nGGAACCCAGGAGTGAAAGGGTGGGCATTTGACTATGGGAATGATGTTTGGATGGGAAGAACAATCAGCAAGGACTCACGC\nTCAGGTTATGAGACCTTCAGGGTCATTGGCGGTTGGACAACAGCCAATTCCAAATCTCAGACAAATAGACAAGTCATATT\nTGACAATAATAATTGGTCTGGTTATTCTGGAATTTTCTCTGTTGAGGGCAAAAGCTGCATCAACAGGTGTTTTTATGTGG\nAGTTGATAAGAGGAAGGCCACAAGAGACTAGAGTATGGTGGACCTCAAATAGCATTGTCGTATTTTGTGGCACTTCAGGT\nACTTATGGAACAGGCTCATGGCCTGATGGGGCGAATATCAATTTCATGCCTATATAAGCTTTCGCAATTTTAGAAAAAA\n\n> 024V-05242 | PB2\nTCAAATATATTCAATATGGAGAGAATAAAAGAACTAAGAGATTTAATGTCGCAGTCCCGCACTCGCGAGATACTAACAAA\nAACCACTGTGGACCATATGGCCATAATAAAGAAATACACGTCAGGAAGACAGGAGAAGAACCCTGCCCTCAGGATGAAAT\nGGATGATGGCAATGAAATATCCGATTACAGCAGACAAAAGAATAATGGAGATGATCCCTGAGAGAAACGAGCAAGGTCAA\nACCCTCTGGAGCAAAACAAATGATGCTGGATCAGACAGAGTAATGGTGTCGCCTCTGGCTGTGACATGGTGGAATAGAAA\nTGGGCCAACGACAAGTACAGTCCACTATCCAAAGGTCTACAAAACATACTTTGAAAAGGTCGAAAGGTTGAAACATGGAA\nCCTTTGGTCCTGTTCACTTTCGAAATCAGGTTAAAATACGCCGCAGGGTTGACATAAACCCAGGCCATGCAGATCTCAGT\nGCCAAAGAAGCACAGGATGTCATCATGGAGGTCGTTTTCCCAAATGAAGTTGGAGCAAGGATATTGACATCAGAATCACA\nATTAACAATAACAAAGGAAAAGAAGGAGGAACTTCAGGACTGTAAGATTGCTCCTTTGATGGTGGCATACATGTTGGAGA\nGAGAACTGGTCCGCAAAACCAGATTTTTACCAGTAGCTGGTGGGACAAGCAGTGTATATATTGAGGTGTTGCATTTGACT\nCAAGGGACCTGCTGGGAACAAATGTACACACCGGGAGGGGAGGTGAGAAATGATGATGTTGATCAGAGTTTGATCATTGC\nTGCTAGAAATATCGTTAGGAGAGCAACAGTATCAGCAGACCCATTGGCTTCTCTCTTGGAGATGTGCCACAGTACACAAA\nTTGGCGGGGTAAGAATGGTGGACATTCTTAGACAGAACCCAACAGAAGAGCAAGCTGTGGATATATGCAAAGCAGCAATG\nGGTCTGAGGATCAGTTCATCCTTCAGCTTTGGAGGCTTCACTTTCAAAAGAACAAGTGGGTCATCTGTCAAAAGAGAAGA\nAGAAGTGCTCACAGGCAACCTCCAAACACTGAAAATAAGAGTACATGAAGGATACGAGGAATTCACAATGGTTGGGCGAA\nGAGCTACAGCCATTTTGAGGAAAGCAACCAGAAGGCTGATCCAATTAATTGTGAGTGGGAGAGACGAACAGTCAATCGCT\nGAAGCAATCATAGTGGCAATGGTTTTCTCACAAGAGGACTGCATGATAAAAGCAGTACGAGGTGATTTGAATTTTGTTAA\nCAGAGCGAATCAGCGGCTAAATCCTATGCATCAACTTCTGAGGCATTTTCAAAAGGATGCAAAAGTGTTGTTTCAAAACT\nGGGGGATTGAACCAATTGACAATGTAATGGGGATGATCGGAATACTGCCTGACATGACCCCCAGCACAGAGATGTCACTG\nAGAGGAGTGAGAGTCAGCAAAATGGGAGTGGATGAATATTCCAGTACTGAGAGAGTGGTCGTGAGCATTGATCGTTTCTT\nGAGAGTCCGAGATCAGAGGGGAAACGTACTCCTGTCTCCTGAGGAARTTAGTGAAACACAGGGAACAGAGAAACTGACAA\nTAACATATTCATCGTCCATGATGTGGGAAATCAATGGTCCGGAATCAGTGCTAGTCAACACATATCAATGGATCATTAGA\nAATTGGGAGACTGTGAAGATTCAGTGGTCCCAAGACCCTACGATGTTGTACAATAAGATGGACTTTGAACCCTTCCAATC\nCTTGGTGCCCAAGGCTGCCAGAGGCCAGTATAGTGGGTTTGTGAGGACATTATTCCAGCAGATGCGTGATGTGCTGGGGA\nCATTTGACACTGTCCAAATAATAAAGCTCCTACCATTTGCAGCAGCCCCACCGGAACAGAGTAGGATGCAGTTTTCCTCC\nCTGACTGTGAATGTAAGAGGTTCAGGGATGAGAATACTTGTGAGAGGCAATTCACCTGTATTCAACTATAACAAGGCAAC\nCAAGAGGCTCACAGTTCTTGGGAAAGATGCAGGCGCCTTGACAGAAGACCCAGATGAGGGAACAGCAGGAGTGGAATCTG\nCAGTATTAAGAGGATTTCTAATTCTGGGCAAAGAGGACAAAAGATATGGACCAGCATTGAGCATCAACGAATTGAGCAAT\nCTTGCGAAAGGGGAGAAGGCTAATGTGCTGATAGGGCAAGGAGACGTGGTGTTGGTAATGAAACGGAAACGGGACTCTAG\nCATACTTACTGACAGCCAGACAGCGACCAAAAGGATTCGGATGGCCATCAATTAGTGTCGAATTGTTTAAAAACGA\n\n> 024V-05242 | PB1\nCCTGAGGACAACGAACCAAGTGGGTATGCACAAACAGATTGCGTGTTGGAAGCAATGGCTTTCCTTGAAGAGTCCCACCC\nAGGGATCTTTGAAAACTCTTGTATTGAAACAATGGAAGTCGTTCAACAAACAAGAGTGGATAAACTAACTCAAGGTCGCC\nAGACTTATGACTGGACACTGAATAGAAACCAACCAGCTGCAACTGCCCTGGCCAACACTATAGAGGTCTTCAGATCGAAT\nGGTCTAACAGCCAATGAATCGGGAAGACTAATAGATTTCCTCAAGGATGTGATGGACTCAATGGACAAAGAAGAAACGGA\nAATAACAACACATTTCCAGAGAAAGAGAAGAGTAAGGGACAACATGACCAAGAAAATGGTCACACAAAGGACAATAGGGA\nAGAAAAAACAAAGGCTAAATAAGAGGAGCTACTTAATAAGAGCACTGACACTGAACACAATGACAAAAGACGCAGAAAGA\nGGCAAATTAAAGAGACGGGCAATCGCAACACCAGGGATGCAGATTAGAGGGTTTGTGTACTTTGTCGAAACACTGGCAAG\nGAGCATCTGTGAAAAACTTGAGCAGTCTGGACTCCCCGTTGGAGGGAATGAAAAGAAGGCTAAACTGGCAAATGTTGTGA\nGAAAAATGATGACTAACTCACAAGATACAGAGCTCTCCTTCACAATTACTGGAGACAACACCAAATGGAATGAGAATCAA\nAATCCTCGGATGTTTCTGGCAATGATAACATACATCACAAGGGACCAACCTGAATGGTTTAGAAATGTCTTGAGCATTGC\nCCCTATAATGTTCTCGAACAAAATGGCGAGATTGGGAAAAGGATACATGTTTGAAAGTAAGAGCATGAAGCTACGGACAC\nAAATACCTGCAGAAATGCTTGCAAACATCGACTTAAAATATTTCAATGAGTCAACAAGAAAGAAAATCGAGAAAATAAGA\nCCTCTACTAATAGATGGCACCGCCTCATTGAGTCCTGGAATGATGATGGGCATGTTCAATATGCTGAGTACAGTATTAGG\nAGTTTCAATCCTGAATCTTGGGCAGAAGAGGTACACCAAAACCACATACTGGTGGGATGGACTCCAATCCTCTGATGATT\nTCGCCCTCATAGTGAATGCACCGAACCACGAGGGAATACAGGCAGGAGTGGATAGATTCTATAGGACCTGCAAACTGGTT\nGGGATCAACATGAGCAAAAAGAAGTCTTACATAAACCGGACAGGAACATTTGAGTTCACAAGCTTCTTCTATCGCTATGG\nATTTGTGGCTAACTTCAGTATGGAGCTGCCCAGCTTTGGAGTGTCTGGAATCAATGAATCAGCTGACATGAGCATTGGAG\nTTACAGTGATAAAGAACAACATGATAAACAATGACCTTGGACCAGCAACAGCTCAAATGGCCCTTCAATTATTCATCAAG\nGACTACAGGTACACGTACCGATGCCACAGGGGTGACAAACAAATTCAAACGAGGAGATCATTCGAGCTGAAGAAGCTGTG\nGGAGCAGACCCATTCAAARGCAGGACTGTTGGTGTCAGATGGGGGACCAAATCTATACAACATTCGAAATCTCCATATTC\nCAGAGGTCTGTCTGAAGTGGGAGCTGATGGACGAAGACTACCAGGGCAGGTTGTGTAATCCTCTGAATCCATTTGTCAGT\nCATAAAGAAATTGAGTCCGTAAACAATGCTGTGGTAATGCCAGCCCATGGCCCAGCCAAGAGCATGGAATATGATGCTGT\nTGCAACTACACACTCATGGATCCCTAAAAGGAACCGTTCCATTCTCAATACCAGCCAAAGGGGAATTCTTGAGGATGAGC\nAGATGTACCAGAAATGCTGCAGCCTATTCGAGAAATTCTTCCCCAGTAGTTCATACAGGAGACCAGTTGGAATTTCCAGC\nATGGTGGAGGCCATGGTGTCTAGGGCCCGAATCGATGCACGTATTGATTTTGAATCTGGAAGGATTAAGAAGGAAGAGTT\nTGCTGAGATCATGAAGATCTGTTCCACCATTGAAGAGCTCAGACGGCAAAAATAGTGAATTTAGCTTGTCCTTCATGAAA\nAAATG\n\n> 024V-05242 | PA\nACTTTAGAGCCTATGTGGATGGATTCGAACCGAACGGCTGCATTGAGGGCAAGCTTTCTCAAATGTCAAAAGAAGTGAAT\nGCTAGGATTGAGCCATTTCTGAAGACAACACCACGCCCTCTCAGATTACCTGATGGGCCTCCCTGCTCTCAACGATCGAA\nGTTCTTGTTGATGGATGCCCTTAAATTAAGCATCGAGGACCCGAGCCATGAAGGGGAAGGTATACCGCTATATGATGCAA\nTTAAATGCATGAAAACATTTTTCGGTTGGAAAGAGCCCAACATCGTAAAACCGCATGAAAAAGGCATAAATCCCAATTAT\nCTTCTGGCTTGGAAGCAGGTGCTAGCAGAGCTCCAAGATATTGAGAATGAGGAGAAGATTCCAAAAACAAAGAATATGAA\nGAAAACAAGCCAACTGAAGTGGGCACTTGGTGAGAACATGGCACCAGAGAAAGTAGACTTTGAGGACTGCAAGGACATTA\nGCGATCTACGACAATATGACAGTGATGAACCAGAGTCTAGATCGCTAGCAAGCTGGATCCAGAGCGAATTCAACAAAGCA\nTGCGAATTGACAGATTCAAGTTGGATTGAACTTGATGAAATAGGGGAAGACGTTGCTCCAATTGAGCACATTGCGAGTAT\nGAGAAGAAATTATTTCACAGCGGAAGTATCCCATTGCAGGGCCACTGAATACATAATGAAAGGAGTGTACATAAACACAG\nCCCTGTTGAATGCGTCATGTGCAGCCATGGATGACTTCCAACTGATTCCAATGATAAGCAAATGCAGAACCAAAGAAGGA\nAGGCGGAAGACAAACCTGTATGGGTTCATCATAAAAGGAAGATCCCATCTGAGAAATGACACCGATGTGGTAAACTTTGT\nGAGCATGGAATTCTCTCTTACTGACCCGAGACTGGAGCCACACAAATGGGAAAAGTACTGTGTCCTCGAGATAGGAGACA\nTGCTGCTACGGACCGCAATAGGCCAAGTGTCAAGGCCCATGTTCCTGTATGTGAGGACCAATGGGACTTCCAAGATCAAG\nATGAAATGGGGCATGGAAATGAGGCGATGCCTTCTTCAATCCCTCCAACAAATTGAGAGCATGATTGAGGCCGAGTCTTC\nTGTCAAAGAGAAAGACATGACCAAAGAATTCTTTGAAAACAAATCGGAAACATGGCCAATTGGAGAATCCCCCAAAGGGG\nTGGAGGAAGGCTCCATTGGAAAGGTGTGCAGGACATTGCTAGCAAAATCTGTATTCAACAGCCTATATGCATCTCCACAA\nCTCGAGGGGTTTTCGGCTGAATCAAGAAAATTGCTTCTCATTGTTCAGGCACTTAGGGACAACCTGGAACCTGGGACCTT\nCGATCTTGGAGGGCTATATGAAGCAATTGAGGAGTGCCTGATTAACGATCCCTGGGTTTTGCTTAATGCATCTTGGTTCA\nACTCCTTCCTCACACATGCACTGAAATAGTTGTGGCAATGCTACTATTTGCTATCCATACTGTCCAAAAAAGTA\n\n> 024V-05242 | NP\nTAGATAATCACTCACCGAGTGACATCCACATCATGGCGTCTCAAGGCACCAAACGATCTTATGAACAGATGGAAACTGGT\nGGAGAACGCCAGAATGCCACTGAGATCAGGGCATCTGTTGGGAGAATGGTTGGTGGAATCGGGAGATTCTACATCCAGAT\nGTGCACTGAACTCAAACTCAGTGACCATGAAGGAAGACTAATCCAAAACAGCATCACAATAGAGAGAATGGTTCTCTCAG\nCATTTGATGAGAGAAGGAACAAATACCTGGAAGAGCATCCCAGTGCTGGGAAAGACCCTAAGAAAACTGGAGGTCCAATC\nTACAGGAGAAGAGACGGGAAATGGATGAGAGAGTTGATCCTATATGACAAAGAGGAGATCAGAAGGATCTGGCGTCAAGC\nGAATAATGGAGAAGACGCAACTGCTGGTCTCACCCATTTGATGATCTGGCACTCCAATCTGAATGATGCCACCTATCAGA\nGAACGAGAGCACTTGTGCGTACTGGGATGGATCCCAGGATGTGTTCCCTGATGCAAGGTTCAACTCTTCCGAGGAGATCT\nGGAGCTGCTGGAGCAGCAGTAAAAGGGGTTGGAACAATGGTGATGGAATTGATCCGAATGATCAAGCGAGGAATCAATGA\nTCGGAATTTCTGGAGAGGCGAAAATGGGCGAAGGACAAGGATTGCTTATGAGAGAATGTGCAACATCCTCAAAGGGAAGT\nTCCAAACAGCAGCACAGCGAGCAATGATGGACCAGGTGAGAGAAAGCCGAAATCCTGGGAATGCTGAAATTGAAGACCTC\nATCTTTCTTGCACGGTCTGCTCTCATTCTGAGGGGGTCAGTGGCTCACAAGTCTTGCCTGCCCGCTTGTGTGTATGGACT\nTGCTGTGGCCAGTGGATATGACTTCGAAAGGGAGGGATACTCCCTGGTCGGGATTGATCCTTTCCGTCTGCTTCAAAATA\nGCCAGGTCTTCAGTCTCACCAGACCAAACGAAAATCCAGCACATAAGAGCCAGCTGGTATGGATGGCATGCCACTCTGCA\nGCTTTCGAAGATCTGAGAGTGTCAAGCTTCATTAGAGGAACAAGAGTAGTCCCAAGAGGACAACTGTCCACCAGAGGAGT\nCCAGATTGCTTCAAATGAAAACATGGAGACAATGGATTCCAGCACACTTGAACTGAGGAGCAGGTACTGGGCTATAAGGA\nCCAGAAGCGGAGGAAACACTAACCAACAAAGAGCATCCGCAGGGCAAATTAGCGTACAGCCCACGTTCTCCGTACAGAGA\nAACCTCCCATTCGAGAGAGCGACCATCATGGCGGCATTTACAGGGAACACTGAAGGCAGAACTTCAGACATGAGAACAGA\nGATTATAAGGATGATGGAAAATGCCAGACCTGAAGATGTGTCTTTCCAGGGGCGGGGAGTCTTCGAGCTCTCGGACGAAA\nAGGCAACGAACCCGATCGTGCCTTCCTTTGACATGAGTAACGAGGGATCTTATTTCTTCGGAGACAATGCAGAGGAATAT\nGACAATTAAAGAAAAATAC\n\n> 024V-05242 | MP\nTAGATATTGAAAGATGAGTCTTCTAACCGAGGTCGAAACGTACGTTCTCTCTATCGTCCCGTCAGGCCCCCTCAAAGCCG\nAGATCGCGCAGAGACTTGAAGATGTCTTTGCAGGGAAGAACACCGATCTCGAGGCTCTCATGGAATGGCTAAAGACAAGA\nCCAATCCTGTCACCTCTGACTAAGGGGATTTTAGGGTTTGTGTTTACGCTCACCGTGCCCAGTGAGCGAGGACTGCAGCG\nTAGACGCTTTGTCCAAAATGCCCTAAATGGAAATGGAGACCCAAACAACATGGACAGGGCAGTCAAACTATATAGGAAAT\nTGAAGAGAGAGATAACATTCCATGGGGCTAAAGAAGTTGCACTCAGTTACTCAACCGGTGCACTTGCCAGTTGCATGGGT\nCTCATATACAACAGGATGGGGACGGTGACCACAGAAGTGGCGTTTGGTCTAGTGTGTGCCACCTGTGAGCAGATTGCTGA\nCTCACAACATCGGTCTCACAGGCAAATGGTGACTACCACCAACCCACTAATCAGGCATGAAAACAGAATGGTGCTGGCCA\nGCACCACAGCCAAGGCTATGGAGCAGATGGCTGGGTCGAGTGAGCAGGCAGCGGAAGCCATGGAGGTTGCTAGTCAGGCT\nAGGCAGATGGTACAGGCGATGAGGACCATTGGAACTCACCCTAGCTCCAGTGCCGGTCTGAAAGATGATCTTCTTGAAAA\nTTTGCAGGCCTACCAGAAACGGATGGGAGTGCAAATGCAGCGATTCAAGTGATCCTCTCGTTATTGCCGCAAGTATCATT\nGGAATCTTGCACTTGATATTGTGGATTCTTGATCGTCTTTTCTTCAAATGCATTTATCGTCGCCTTAAATACGGTTTGAA\nAAGAGGGCCTTCTACGGAAGGAGTGCCTGAGTCTATGAGGGAAGAGTATCGGCAGGAACAGCAGAGTGCTGTGGATGTTG\nACGATAGTCATTTTGTCAACATAGAGCTGGAGTAAAAAACTA\n\n> 024V-05242 | NS\nGTGACAAAGACATAATGGATTCCAACACTGTGTCAAGCTTTCAGGTAGACTGCTTTCTTTGGCATGTCCGCAAACGATTT\nGCAGACCAAGAACTGGGTGATGCCCCATTCCTAGACCGGCTTCGCCGAGACCAGAAGTCCCTAAGAGGAAGAGGCAGCAC\nTCTTGGTCTGGACATCGAAACAGCTACTCGTGCGGGAAAGCAGATAGTGGAGCGGATTCTGGAGGAAGAGTCCGATGAGG\nCACTTAAGATGACTATTGCTTCAGTGCCGACTTCACGCTATCTAACTGACATGACTCTTGAAGAAATGTCAAGGGACTGG\nTTCATGCTCATGCCCAAACAGAAAGTGGCAGGTTCCCTTTGCATCAGAATGGATCAAGCAATAATGGACAAAAACATCAC\nATTGAAAGCAAACTTCAGTGTGATTTTTGACCGACTGGAGACCCTAATACTACTCAGAGCTTTCACAGAAGAGGGAGCAA\nTTGTGGGAGAAATCTCACCATTACCTTCTCTTCCAGGACATACTGACGAGGATGTCAAAAATGCAATTGGGGTCCTCATC\nGGAGGACTTGAATGGAATGATAACACAGTTCGAGTCTCTGAAATTCTACAGAGATTCGCTTGGAGAAACAGTAATGAGGA\nTGGGAGACCTCCACTCCCTCCAAAACAGAAACGGAAAATGGCGAGAACAATTGAGTCAGAAGTTTGAAGAAATAAGGTGG\nCTGATTGAAGAAGTGAGACATAGATTAAAGATAACGGAAAACAGCTTTGAACAAATAACATTTATGCAAGCCTTACAACT\nATTGCTTGAGGTGGAGCAAGAGATAAGAACTTTCTCGTTTCAGCTTATCTAATGATAAAAAACAC"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "A/Turkey/VIC/12/2020 (H5N2)"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Alphainfluenzavirus influenzae",
+          "EVORAO:taxonomicId": "ICTV19710226",
+          "EVORAO:taxonomy": {
+            "@type": "EVORAO:Taxonomy",
+            "dcterms:title": "ICTV",
+            "dcat:version": "MSL41",
+            "EVORAO:versionDataProvider": {
+              "@type": "EVORAO:DataProvider",
+              "dcterms:title": "ICTV via OLS4",
+              "EVORAO:weight": 1
+            }
+          },
+          "EVORAO:rank": {
+            "@type": "EVORAO:TaxonomicRank",
+            "dcterms:title": "species",
+            "EVORAO:taxonomy": {
+              "@type": "EVORAO:Taxonomy",
+              "dcterms:title": "ICTV",
+              "dcat:version": "MSL41",
+              "EVORAO:versionDataProvider": {
+                "@type": "EVORAO:DataProvider",
+                "dcterms:title": "ICTV via OLS4",
+                "EVORAO:weight": 1
+              }
+            }
+          },
+          "EVORAO:parentTaxon": {
+            "@type": "EVORAO:Taxon",
+            "dcterms:title": "Alphainfluenzavirus"
+          },
+          "EVORAO:alternateName": [
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "Influenza A virus"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "Influenza virus A"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "Influenza virus"
+            }
+          ],
+          "EVORAO:lineage": [
+            "Viruses",
+            "Riboviria",
+            "Orthornavirae",
+            "Negarnaviricota",
+            "Polyploviricotina",
+            "Insthoviricetes",
+            "Articulavirales",
+            "Orthomyxoviridae",
+            "Alphainfluenzavirus"
+          ]
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:strain": "A/Turkey/VIC/12/2020 (H5N2)",
+        "EVORAO:serotype": "H5N2",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "024V-05242",
+      "search:title": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
+      "search:description": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
+      "search:taxonLabel": "Alphainfluenzavirus influenzae",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Turkey",
+      "search:collectionName": "CSIRO",
+      "search:countryOfCollection": "Australia",
+      "search:providerName": "CSIRO",
+      "search:pathogenName": "A/Turkey/VIC/12/2020 (H5N2)",
+      "search:taxon": [
+        "Alphainfluenzavirus influenzae",
+        "Influenza A virus",
+        "Influenza virus A",
+        "Influenza virus",
+        "Alphainfluenzavirus",
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Negarnaviricota",
+        "Polyploviricotina",
+        "Insthoviricetes",
+        "Articulavirales",
+        "Orthomyxoviridae"
+      ]
+    },
+    {
       "@type": "EVORAO:Service",
       "EVORAO:provider": {
         "@type": "EVORAO:Provider",
@@ -191351,261 +191855,6 @@
       "search:accessionNumber": "MN201012.1",
       "search:providerName": "CSIRO",
       "search:pathogenName": "A/swine/QLD/P18-01050-0032-01/2018 (H1N1)",
-      "search:taxon": [
-        "Alphainfluenzavirus influenzae",
-        "Influenza A virus",
-        "Influenza virus A",
-        "Influenza virus",
-        "Alphainfluenzavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Polyploviricotina",
-        "Insthoviricetes",
-        "Articulavirales",
-        "Orthomyxoviridae"
-      ]
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "CSIRO"
-      },
-      "EVORAO:refSku": "024V-05242",
-      "@id": "urn:evorao:EVA:CSIRO:024V-05242",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/influenza-aturkeyvic122020-h5n2",
-      "dcterms:issued": "2023-06-22T07:04:07+02:00",
-      "dcterms:modified": "2026-07-17T08:36:21+02:00",
-      "dcterms:title": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
-      "dcterms:description": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
-      "EVORAO:unitDefinition": "1 vial",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 550,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2020-08-08"
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category A, UN2900",
-      "EVORAO:identificationTechnique": "Genome sequencing",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "EID50",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:passage": "ECE x 2",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG3"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Chicken embryonated eggs"
-      },
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "5.62E7 EID50/ml",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "CSIRO",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Turkey"
-      },
-      "EVORAO:isolationTechnique": "Inoculation onto the allantoic membrane of 9-11 day old embryonated chicken eggs with clinical tracheal/cloacal swab.",
-      "EVORAO:doi": "10.3390/microorganisms9081639",
-      "EVORAO:suspectedEpidemiologicalOrigin": [
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": "Lethbridge"
-        },
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": "Victoria"
-        }
-      ],
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "CSIRO",
-        "10.3390/microorganisms9081639",
-        "A/Turkey/VIC/12/2020 (H5N2)",
-        "Animal virus",
-        "Australia",
-        "Category A",
-        "UN2900",
-        "Chicken embryonated eggs",
-        "Lethbridge",
-        "RG3",
-        "Turkey",
-        "turkey",
-        "Victoria",
-        "Dry ice",
-        "Influenza A virus",
-        "Alphainfluenzavirus influenzae",
-        "Influenza virus A",
-        "Influenza virus",
-        "Alphainfluenzavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Polyploviricotina",
-        "Insthoviricetes",
-        "Articulavirales",
-        "Orthomyxoviridae"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2020-08-08",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "> 024V-05242 | HA\nGGGGTTCATTCTGTCAAAATGGAGAGAGTGGTACTTCTTCTTGCGATAGTCAATATTGTTAAAGGTGATCAGATTTGCAT\nTGGTTACCATGCAAACAACTCAACAGAACAGATTGACACGATAATGGAGAAAAATGTTACTGTCACACATGCTCAAGACA\nTATTGGAAAAAACACACAACGGAAAGCTATGCAGTCTAAATGGAGTGAAACCTCTCATTTTGAGGGATTGTAGTGTAGCT\nGGATGGCTCCTTGGAAATCCTATGTGTGACGAGTTTTTAAATGTACCGGAATGGTCTTACATAATAGAGAAAGACAGTCC\nAGTCCATGGCCTCTGCTACCCAGGGGATTTCAACGACTATGAAGAATTGAAGCACCTGTTAAGCAGCACTAATCATTTAG\nAAAAAATCCAAATCATCCCTAGAAGTTCTTGGTCTAACCATAATGCCTCAGCAGGAGTGAGTTCCGCGTGCTCATATAAT\nGGAAGGTCTTCTTTTTTCAGGAATGTAGTATGGCTTATTAAAAAGAACAATGCATATCCAACAATAAAAAGGAGCTACAA\nCAATACAAACAAAGAAGACCTTTTAGTGATATGGGGGATTCACCATCCTAACGATGCAGCGGAACAAACAAAACTCTATC\nAAAACCCAACTACCTATGTTTCAGTCGGAACATCAACATTAAATCAGAGGTCTATTCCAGAAATAGCCACCAGGCCTAAA\nGTAAATGGGCAAAGCGGAAGAATGGAGTTTTTTTGGACGATTTTGAAACCATATGACACCATAAGTTTCGAGAGTAATGG\nAAATTTTATTGCTCCGGGATATGCATACAAAATTGTCAAAACAGGAGATTCAGCAATCATGAAAAGCGAATTGGAATATG\nGTAATTGCAACACCAAATGTCAAACTCCAGTAGGTGCAATAAATTCAAGTATGCCATTTCACAACATACATCCCCTCACC\nATTGGAGAATGCCCCAAATACGTAAAATCAGACAGATTAGTCCTTGCTACTGGACTCAGAAATGTCCCTCAGAAAGCCAC\nAAGAGGACTATTTGGAGCTATAGCAGGCTTCATAGAGGGAGGATGGCAAGGAATGGTTGATGGATGGTATGGTTATCATC\nATAGCAATGAGCAAGGAAGTGGATATGCTGCAGACAAGGAGTCCACTCAAAAAGCATTAGACGGAATCACCAATAGAGTC\nAATTCAATCATTGACAAAATGAACACTCAATTTGAGGCAGTTGGAAAGGAATTCAATAATTTGGAAAAGAGGATAGAGAA\nCTTAAATAAGAAGATGGAAGACGGATTTCTGGACGTCTGGACATACAATGCTGAACTTCTGGTTCTCATGGAAAATGAGA\nGAACTCTAGACTTTCATGACTCAAATGTCAAAAACCTCTATGACAAGGTTCGATTGCAGCTTAGGGATAATGCGAAAGAA\nTTGGGTAATGGTTGTTTTGAGTTTTATCACAAATGTGATGACGAATGCATGGAAAGTGTCAAAAACGGGACGTACGATTA\nCCCGAAATATTCAGAAGAAGCAAGACTAAACAGAGAAGAAATAAATGGGGTTAAACTGGAATCAATGGGAACTTACCAGA\nTATTATCAATTTATTCAACAGTGGCGAGTTCCCTGGCACTGGCAATCATGGTAGCTGGTCTATCCTTTTGGATGTGCTCG\nAACGGATCATTGCAGTGCAGAATTTGCATTTAAGTTTGTGAGCTCAGATTATAGTTAAAAACAC\n\n> 024V-05242 | NA\nAGTGAAAATGAATCCAAATCAGAAGATAATAACAATTGGCTCTGTCTCTCTAACCATTGCGACAGTATGTTTCCTTATGC\nAGATTGCCATTCTGGCAACAACTATAACACTGCATTTCAAGCAAAATGAATGTAGCATCCCCTCAAACAATCAAGTAGTG\nCCATGTGAGCCAATCATAGTAGAAAGGAATATAACAGAGATAGTGTATTTGAATAATACCACCATAGAAAAAGAACTTTG\nCCCTAAATTAACAGAATACAGAAATTGGTCTAAACCACAGTGTCAGATCACAGGGTTTGCTCCTTTCTCCAAAGACAACT\nCGGTCCGGCTTTCTGCTGGTGGGGACATTTGGGTAACAAGGGAACCTTATGTATCATGCAGCCCCGATAAATGTTATCAG\nTTCGCACTTGGGCAGGGAACAACGCTAGACAACAAACATTCAAATGGCACAATACATGATAGAATTCCCCATCGGACCCT\nTTTGATGAACGAGTTGGGTGTTCCATTTCATTTGGGAACCAAACAGGTGTGCATCGCATGGTCCAGCTCAAGTTGCCATG\nATGGAAGAGCATGGCTACACGTTTGTGTTACTGGGGATGATAGAAATGCAACTGCCAGTTTCATTTATGGTGGAGTGCTT\nGTTGACAGTATTGGTTCATGGTCTCAAAACATTCTCAGAACTCAGGAGTCAGAATGCGTCTGCATCAACGGAACTTGTAC\nAGTAGTAATGACTGATGGAAGTGCATCAGGGAGGGCCGATACTAGAATACTATTCATTAAAGAGGGAAAAATTGTTCATA\nTCAGTCCATTATCAGGAAGTGCCCAGCATATAGAGGAATGTTCCTGTTATCCCCGCTATCCAGACGTCAGATGTGTCTGC\nAGAGACAATTGGAAAGGTTCAAATAGACCCATTATAGATATAAATATGGCAGATTATAGCATTGATTCCAGCTATGTGTG\nCTCAGGGCTTGTTGGAGACACACCAAGAAACGATGACAGCTCTAGTAATAGCAACTGCAAGGATCCCAATAATGAAAGAG\nGGAACCCAGGAGTGAAAGGGTGGGCATTTGACTATGGGAATGATGTTTGGATGGGAAGAACAATCAGCAAGGACTCACGC\nTCAGGTTATGAGACCTTCAGGGTCATTGGCGGTTGGACAACAGCCAATTCCAAATCTCAGACAAATAGACAAGTCATATT\nTGACAATAATAATTGGTCTGGTTATTCTGGAATTTTCTCTGTTGAGGGCAAAAGCTGCATCAACAGGTGTTTTTATGTGG\nAGTTGATAAGAGGAAGGCCACAAGAGACTAGAGTATGGTGGACCTCAAATAGCATTGTCGTATTTTGTGGCACTTCAGGT\nACTTATGGAACAGGCTCATGGCCTGATGGGGCGAATATCAATTTCATGCCTATATAAGCTTTCGCAATTTTAGAAAAAA\n\n> 024V-05242 | PB2\nTCAAATATATTCAATATGGAGAGAATAAAAGAACTAAGAGATTTAATGTCGCAGTCCCGCACTCGCGAGATACTAACAAA\nAACCACTGTGGACCATATGGCCATAATAAAGAAATACACGTCAGGAAGACAGGAGAAGAACCCTGCCCTCAGGATGAAAT\nGGATGATGGCAATGAAATATCCGATTACAGCAGACAAAAGAATAATGGAGATGATCCCTGAGAGAAACGAGCAAGGTCAA\nACCCTCTGGAGCAAAACAAATGATGCTGGATCAGACAGAGTAATGGTGTCGCCTCTGGCTGTGACATGGTGGAATAGAAA\nTGGGCCAACGACAAGTACAGTCCACTATCCAAAGGTCTACAAAACATACTTTGAAAAGGTCGAAAGGTTGAAACATGGAA\nCCTTTGGTCCTGTTCACTTTCGAAATCAGGTTAAAATACGCCGCAGGGTTGACATAAACCCAGGCCATGCAGATCTCAGT\nGCCAAAGAAGCACAGGATGTCATCATGGAGGTCGTTTTCCCAAATGAAGTTGGAGCAAGGATATTGACATCAGAATCACA\nATTAACAATAACAAAGGAAAAGAAGGAGGAACTTCAGGACTGTAAGATTGCTCCTTTGATGGTGGCATACATGTTGGAGA\nGAGAACTGGTCCGCAAAACCAGATTTTTACCAGTAGCTGGTGGGACAAGCAGTGTATATATTGAGGTGTTGCATTTGACT\nCAAGGGACCTGCTGGGAACAAATGTACACACCGGGAGGGGAGGTGAGAAATGATGATGTTGATCAGAGTTTGATCATTGC\nTGCTAGAAATATCGTTAGGAGAGCAACAGTATCAGCAGACCCATTGGCTTCTCTCTTGGAGATGTGCCACAGTACACAAA\nTTGGCGGGGTAAGAATGGTGGACATTCTTAGACAGAACCCAACAGAAGAGCAAGCTGTGGATATATGCAAAGCAGCAATG\nGGTCTGAGGATCAGTTCATCCTTCAGCTTTGGAGGCTTCACTTTCAAAAGAACAAGTGGGTCATCTGTCAAAAGAGAAGA\nAGAAGTGCTCACAGGCAACCTCCAAACACTGAAAATAAGAGTACATGAAGGATACGAGGAATTCACAATGGTTGGGCGAA\nGAGCTACAGCCATTTTGAGGAAAGCAACCAGAAGGCTGATCCAATTAATTGTGAGTGGGAGAGACGAACAGTCAATCGCT\nGAAGCAATCATAGTGGCAATGGTTTTCTCACAAGAGGACTGCATGATAAAAGCAGTACGAGGTGATTTGAATTTTGTTAA\nCAGAGCGAATCAGCGGCTAAATCCTATGCATCAACTTCTGAGGCATTTTCAAAAGGATGCAAAAGTGTTGTTTCAAAACT\nGGGGGATTGAACCAATTGACAATGTAATGGGGATGATCGGAATACTGCCTGACATGACCCCCAGCACAGAGATGTCACTG\nAGAGGAGTGAGAGTCAGCAAAATGGGAGTGGATGAATATTCCAGTACTGAGAGAGTGGTCGTGAGCATTGATCGTTTCTT\nGAGAGTCCGAGATCAGAGGGGAAACGTACTCCTGTCTCCTGAGGAARTTAGTGAAACACAGGGAACAGAGAAACTGACAA\nTAACATATTCATCGTCCATGATGTGGGAAATCAATGGTCCGGAATCAGTGCTAGTCAACACATATCAATGGATCATTAGA\nAATTGGGAGACTGTGAAGATTCAGTGGTCCCAAGACCCTACGATGTTGTACAATAAGATGGACTTTGAACCCTTCCAATC\nCTTGGTGCCCAAGGCTGCCAGAGGCCAGTATAGTGGGTTTGTGAGGACATTATTCCAGCAGATGCGTGATGTGCTGGGGA\nCATTTGACACTGTCCAAATAATAAAGCTCCTACCATTTGCAGCAGCCCCACCGGAACAGAGTAGGATGCAGTTTTCCTCC\nCTGACTGTGAATGTAAGAGGTTCAGGGATGAGAATACTTGTGAGAGGCAATTCACCTGTATTCAACTATAACAAGGCAAC\nCAAGAGGCTCACAGTTCTTGGGAAAGATGCAGGCGCCTTGACAGAAGACCCAGATGAGGGAACAGCAGGAGTGGAATCTG\nCAGTATTAAGAGGATTTCTAATTCTGGGCAAAGAGGACAAAAGATATGGACCAGCATTGAGCATCAACGAATTGAGCAAT\nCTTGCGAAAGGGGAGAAGGCTAATGTGCTGATAGGGCAAGGAGACGTGGTGTTGGTAATGAAACGGAAACGGGACTCTAG\nCATACTTACTGACAGCCAGACAGCGACCAAAAGGATTCGGATGGCCATCAATTAGTGTCGAATTGTTTAAAAACGA\n\n> 024V-05242 | PB1\nCCTGAGGACAACGAACCAAGTGGGTATGCACAAACAGATTGCGTGTTGGAAGCAATGGCTTTCCTTGAAGAGTCCCACCC\nAGGGATCTTTGAAAACTCTTGTATTGAAACAATGGAAGTCGTTCAACAAACAAGAGTGGATAAACTAACTCAAGGTCGCC\nAGACTTATGACTGGACACTGAATAGAAACCAACCAGCTGCAACTGCCCTGGCCAACACTATAGAGGTCTTCAGATCGAAT\nGGTCTAACAGCCAATGAATCGGGAAGACTAATAGATTTCCTCAAGGATGTGATGGACTCAATGGACAAAGAAGAAACGGA\nAATAACAACACATTTCCAGAGAAAGAGAAGAGTAAGGGACAACATGACCAAGAAAATGGTCACACAAAGGACAATAGGGA\nAGAAAAAACAAAGGCTAAATAAGAGGAGCTACTTAATAAGAGCACTGACACTGAACACAATGACAAAAGACGCAGAAAGA\nGGCAAATTAAAGAGACGGGCAATCGCAACACCAGGGATGCAGATTAGAGGGTTTGTGTACTTTGTCGAAACACTGGCAAG\nGAGCATCTGTGAAAAACTTGAGCAGTCTGGACTCCCCGTTGGAGGGAATGAAAAGAAGGCTAAACTGGCAAATGTTGTGA\nGAAAAATGATGACTAACTCACAAGATACAGAGCTCTCCTTCACAATTACTGGAGACAACACCAAATGGAATGAGAATCAA\nAATCCTCGGATGTTTCTGGCAATGATAACATACATCACAAGGGACCAACCTGAATGGTTTAGAAATGTCTTGAGCATTGC\nCCCTATAATGTTCTCGAACAAAATGGCGAGATTGGGAAAAGGATACATGTTTGAAAGTAAGAGCATGAAGCTACGGACAC\nAAATACCTGCAGAAATGCTTGCAAACATCGACTTAAAATATTTCAATGAGTCAACAAGAAAGAAAATCGAGAAAATAAGA\nCCTCTACTAATAGATGGCACCGCCTCATTGAGTCCTGGAATGATGATGGGCATGTTCAATATGCTGAGTACAGTATTAGG\nAGTTTCAATCCTGAATCTTGGGCAGAAGAGGTACACCAAAACCACATACTGGTGGGATGGACTCCAATCCTCTGATGATT\nTCGCCCTCATAGTGAATGCACCGAACCACGAGGGAATACAGGCAGGAGTGGATAGATTCTATAGGACCTGCAAACTGGTT\nGGGATCAACATGAGCAAAAAGAAGTCTTACATAAACCGGACAGGAACATTTGAGTTCACAAGCTTCTTCTATCGCTATGG\nATTTGTGGCTAACTTCAGTATGGAGCTGCCCAGCTTTGGAGTGTCTGGAATCAATGAATCAGCTGACATGAGCATTGGAG\nTTACAGTGATAAAGAACAACATGATAAACAATGACCTTGGACCAGCAACAGCTCAAATGGCCCTTCAATTATTCATCAAG\nGACTACAGGTACACGTACCGATGCCACAGGGGTGACAAACAAATTCAAACGAGGAGATCATTCGAGCTGAAGAAGCTGTG\nGGAGCAGACCCATTCAAARGCAGGACTGTTGGTGTCAGATGGGGGACCAAATCTATACAACATTCGAAATCTCCATATTC\nCAGAGGTCTGTCTGAAGTGGGAGCTGATGGACGAAGACTACCAGGGCAGGTTGTGTAATCCTCTGAATCCATTTGTCAGT\nCATAAAGAAATTGAGTCCGTAAACAATGCTGTGGTAATGCCAGCCCATGGCCCAGCCAAGAGCATGGAATATGATGCTGT\nTGCAACTACACACTCATGGATCCCTAAAAGGAACCGTTCCATTCTCAATACCAGCCAAAGGGGAATTCTTGAGGATGAGC\nAGATGTACCAGAAATGCTGCAGCCTATTCGAGAAATTCTTCCCCAGTAGTTCATACAGGAGACCAGTTGGAATTTCCAGC\nATGGTGGAGGCCATGGTGTCTAGGGCCCGAATCGATGCACGTATTGATTTTGAATCTGGAAGGATTAAGAAGGAAGAGTT\nTGCTGAGATCATGAAGATCTGTTCCACCATTGAAGAGCTCAGACGGCAAAAATAGTGAATTTAGCTTGTCCTTCATGAAA\nAAATG\n\n> 024V-05242 | PA\nACTTTAGAGCCTATGTGGATGGATTCGAACCGAACGGCTGCATTGAGGGCAAGCTTTCTCAAATGTCAAAAGAAGTGAAT\nGCTAGGATTGAGCCATTTCTGAAGACAACACCACGCCCTCTCAGATTACCTGATGGGCCTCCCTGCTCTCAACGATCGAA\nGTTCTTGTTGATGGATGCCCTTAAATTAAGCATCGAGGACCCGAGCCATGAAGGGGAAGGTATACCGCTATATGATGCAA\nTTAAATGCATGAAAACATTTTTCGGTTGGAAAGAGCCCAACATCGTAAAACCGCATGAAAAAGGCATAAATCCCAATTAT\nCTTCTGGCTTGGAAGCAGGTGCTAGCAGAGCTCCAAGATATTGAGAATGAGGAGAAGATTCCAAAAACAAAGAATATGAA\nGAAAACAAGCCAACTGAAGTGGGCACTTGGTGAGAACATGGCACCAGAGAAAGTAGACTTTGAGGACTGCAAGGACATTA\nGCGATCTACGACAATATGACAGTGATGAACCAGAGTCTAGATCGCTAGCAAGCTGGATCCAGAGCGAATTCAACAAAGCA\nTGCGAATTGACAGATTCAAGTTGGATTGAACTTGATGAAATAGGGGAAGACGTTGCTCCAATTGAGCACATTGCGAGTAT\nGAGAAGAAATTATTTCACAGCGGAAGTATCCCATTGCAGGGCCACTGAATACATAATGAAAGGAGTGTACATAAACACAG\nCCCTGTTGAATGCGTCATGTGCAGCCATGGATGACTTCCAACTGATTCCAATGATAAGCAAATGCAGAACCAAAGAAGGA\nAGGCGGAAGACAAACCTGTATGGGTTCATCATAAAAGGAAGATCCCATCTGAGAAATGACACCGATGTGGTAAACTTTGT\nGAGCATGGAATTCTCTCTTACTGACCCGAGACTGGAGCCACACAAATGGGAAAAGTACTGTGTCCTCGAGATAGGAGACA\nTGCTGCTACGGACCGCAATAGGCCAAGTGTCAAGGCCCATGTTCCTGTATGTGAGGACCAATGGGACTTCCAAGATCAAG\nATGAAATGGGGCATGGAAATGAGGCGATGCCTTCTTCAATCCCTCCAACAAATTGAGAGCATGATTGAGGCCGAGTCTTC\nTGTCAAAGAGAAAGACATGACCAAAGAATTCTTTGAAAACAAATCGGAAACATGGCCAATTGGAGAATCCCCCAAAGGGG\nTGGAGGAAGGCTCCATTGGAAAGGTGTGCAGGACATTGCTAGCAAAATCTGTATTCAACAGCCTATATGCATCTCCACAA\nCTCGAGGGGTTTTCGGCTGAATCAAGAAAATTGCTTCTCATTGTTCAGGCACTTAGGGACAACCTGGAACCTGGGACCTT\nCGATCTTGGAGGGCTATATGAAGCAATTGAGGAGTGCCTGATTAACGATCCCTGGGTTTTGCTTAATGCATCTTGGTTCA\nACTCCTTCCTCACACATGCACTGAAATAGTTGTGGCAATGCTACTATTTGCTATCCATACTGTCCAAAAAAGTA\n\n> 024V-05242 | NP\nTAGATAATCACTCACCGAGTGACATCCACATCATGGCGTCTCAAGGCACCAAACGATCTTATGAACAGATGGAAACTGGT\nGGAGAACGCCAGAATGCCACTGAGATCAGGGCATCTGTTGGGAGAATGGTTGGTGGAATCGGGAGATTCTACATCCAGAT\nGTGCACTGAACTCAAACTCAGTGACCATGAAGGAAGACTAATCCAAAACAGCATCACAATAGAGAGAATGGTTCTCTCAG\nCATTTGATGAGAGAAGGAACAAATACCTGGAAGAGCATCCCAGTGCTGGGAAAGACCCTAAGAAAACTGGAGGTCCAATC\nTACAGGAGAAGAGACGGGAAATGGATGAGAGAGTTGATCCTATATGACAAAGAGGAGATCAGAAGGATCTGGCGTCAAGC\nGAATAATGGAGAAGACGCAACTGCTGGTCTCACCCATTTGATGATCTGGCACTCCAATCTGAATGATGCCACCTATCAGA\nGAACGAGAGCACTTGTGCGTACTGGGATGGATCCCAGGATGTGTTCCCTGATGCAAGGTTCAACTCTTCCGAGGAGATCT\nGGAGCTGCTGGAGCAGCAGTAAAAGGGGTTGGAACAATGGTGATGGAATTGATCCGAATGATCAAGCGAGGAATCAATGA\nTCGGAATTTCTGGAGAGGCGAAAATGGGCGAAGGACAAGGATTGCTTATGAGAGAATGTGCAACATCCTCAAAGGGAAGT\nTCCAAACAGCAGCACAGCGAGCAATGATGGACCAGGTGAGAGAAAGCCGAAATCCTGGGAATGCTGAAATTGAAGACCTC\nATCTTTCTTGCACGGTCTGCTCTCATTCTGAGGGGGTCAGTGGCTCACAAGTCTTGCCTGCCCGCTTGTGTGTATGGACT\nTGCTGTGGCCAGTGGATATGACTTCGAAAGGGAGGGATACTCCCTGGTCGGGATTGATCCTTTCCGTCTGCTTCAAAATA\nGCCAGGTCTTCAGTCTCACCAGACCAAACGAAAATCCAGCACATAAGAGCCAGCTGGTATGGATGGCATGCCACTCTGCA\nGCTTTCGAAGATCTGAGAGTGTCAAGCTTCATTAGAGGAACAAGAGTAGTCCCAAGAGGACAACTGTCCACCAGAGGAGT\nCCAGATTGCTTCAAATGAAAACATGGAGACAATGGATTCCAGCACACTTGAACTGAGGAGCAGGTACTGGGCTATAAGGA\nCCAGAAGCGGAGGAAACACTAACCAACAAAGAGCATCCGCAGGGCAAATTAGCGTACAGCCCACGTTCTCCGTACAGAGA\nAACCTCCCATTCGAGAGAGCGACCATCATGGCGGCATTTACAGGGAACACTGAAGGCAGAACTTCAGACATGAGAACAGA\nGATTATAAGGATGATGGAAAATGCCAGACCTGAAGATGTGTCTTTCCAGGGGCGGGGAGTCTTCGAGCTCTCGGACGAAA\nAGGCAACGAACCCGATCGTGCCTTCCTTTGACATGAGTAACGAGGGATCTTATTTCTTCGGAGACAATGCAGAGGAATAT\nGACAATTAAAGAAAAATAC\n\n> 024V-05242 | MP\nTAGATATTGAAAGATGAGTCTTCTAACCGAGGTCGAAACGTACGTTCTCTCTATCGTCCCGTCAGGCCCCCTCAAAGCCG\nAGATCGCGCAGAGACTTGAAGATGTCTTTGCAGGGAAGAACACCGATCTCGAGGCTCTCATGGAATGGCTAAAGACAAGA\nCCAATCCTGTCACCTCTGACTAAGGGGATTTTAGGGTTTGTGTTTACGCTCACCGTGCCCAGTGAGCGAGGACTGCAGCG\nTAGACGCTTTGTCCAAAATGCCCTAAATGGAAATGGAGACCCAAACAACATGGACAGGGCAGTCAAACTATATAGGAAAT\nTGAAGAGAGAGATAACATTCCATGGGGCTAAAGAAGTTGCACTCAGTTACTCAACCGGTGCACTTGCCAGTTGCATGGGT\nCTCATATACAACAGGATGGGGACGGTGACCACAGAAGTGGCGTTTGGTCTAGTGTGTGCCACCTGTGAGCAGATTGCTGA\nCTCACAACATCGGTCTCACAGGCAAATGGTGACTACCACCAACCCACTAATCAGGCATGAAAACAGAATGGTGCTGGCCA\nGCACCACAGCCAAGGCTATGGAGCAGATGGCTGGGTCGAGTGAGCAGGCAGCGGAAGCCATGGAGGTTGCTAGTCAGGCT\nAGGCAGATGGTACAGGCGATGAGGACCATTGGAACTCACCCTAGCTCCAGTGCCGGTCTGAAAGATGATCTTCTTGAAAA\nTTTGCAGGCCTACCAGAAACGGATGGGAGTGCAAATGCAGCGATTCAAGTGATCCTCTCGTTATTGCCGCAAGTATCATT\nGGAATCTTGCACTTGATATTGTGGATTCTTGATCGTCTTTTCTTCAAATGCATTTATCGTCGCCTTAAATACGGTTTGAA\nAAGAGGGCCTTCTACGGAAGGAGTGCCTGAGTCTATGAGGGAAGAGTATCGGCAGGAACAGCAGAGTGCTGTGGATGTTG\nACGATAGTCATTTTGTCAACATAGAGCTGGAGTAAAAAACTA\n\n> 024V-05242 | NS\nGTGACAAAGACATAATGGATTCCAACACTGTGTCAAGCTTTCAGGTAGACTGCTTTCTTTGGCATGTCCGCAAACGATTT\nGCAGACCAAGAACTGGGTGATGCCCCATTCCTAGACCGGCTTCGCCGAGACCAGAAGTCCCTAAGAGGAAGAGGCAGCAC\nTCTTGGTCTGGACATCGAAACAGCTACTCGTGCGGGAAAGCAGATAGTGGAGCGGATTCTGGAGGAAGAGTCCGATGAGG\nCACTTAAGATGACTATTGCTTCAGTGCCGACTTCACGCTATCTAACTGACATGACTCTTGAAGAAATGTCAAGGGACTGG\nTTCATGCTCATGCCCAAACAGAAAGTGGCAGGTTCCCTTTGCATCAGAATGGATCAAGCAATAATGGACAAAAACATCAC\nATTGAAAGCAAACTTCAGTGTGATTTTTGACCGACTGGAGACCCTAATACTACTCAGAGCTTTCACAGAAGAGGGAGCAA\nTTGTGGGAGAAATCTCACCATTACCTTCTCTTCCAGGACATACTGACGAGGATGTCAAAAATGCAATTGGGGTCCTCATC\nGGAGGACTTGAATGGAATGATAACACAGTTCGAGTCTCTGAAATTCTACAGAGATTCGCTTGGAGAAACAGTAATGAGGA\nTGGGAGACCTCCACTCCCTCCAAAACAGAAACGGAAAATGGCGAGAACAATTGAGTCAGAAGTTTGAAGAAATAAGGTGG\nCTGATTGAAGAAGTGAGACATAGATTAAAGATAACGGAAAACAGCTTTGAACAAATAACATTTATGCAAGCCTTACAACT\nATTGCTTGAGGTGGAGCAAGAGATAAGAACTTTCTCGTTTCAGCTTATCTAATGATAAAAAACAC"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "A/Turkey/VIC/12/2020 (H5N2)"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphainfluenzavirus influenzae",
-          "EVORAO:taxonomicId": "ICTV19710226",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphainfluenzavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Influenza A virus"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Influenza virus A"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Influenza virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Negarnaviricota",
-            "Polyploviricotina",
-            "Insthoviricetes",
-            "Articulavirales",
-            "Orthomyxoviridae",
-            "Alphainfluenzavirus"
-          ]
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "A/Turkey/VIC/12/2020 (H5N2)",
-        "EVORAO:serotype": "H5N2",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "024V-05242",
-      "search:title": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
-      "search:description": "Influenza A/Turkey/VIC/12/2020 (H5N2)",
-      "search:taxonLabel": "Alphainfluenzavirus influenzae",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG3",
-      "search:isolationHostLabel": "Turkey",
-      "search:collectionName": "CSIRO",
-      "search:providerName": "CSIRO",
-      "search:pathogenName": "A/Turkey/VIC/12/2020 (H5N2)",
       "search:taxon": [
         "Alphainfluenzavirus influenzae",
         "Influenza A virus",
@@ -846635,248 +846884,6 @@
       "search:accessionNumber": "JN189909, JN189936",
       "search:providerName": "IZSVe",
       "search:pathogenName": "RGNNV/SJNNV 24/I05"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "IZSVe"
-      },
-      "EVORAO:refSku": "025V-04270",
-      "@id": "urn:evorao:EVA:IZSVe:025V-04270",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/betanodavirus-rgnnv-459-18i12",
-      "dcterms:issued": "2021-07-01T11:36:14+02:00",
-      "dcterms:modified": "2021-07-12T09:51:56+02:00",
-      "dcterms:title": "Betanodavirus RGNNV 459-18/I12  ",
-      "dcterms:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
-      "EVORAO:unitDefinition": "1 ml of positive cell culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2012-10-09",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Italy"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:identificationTechnique": "RT-PCR",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "Viral titration on SSN-1",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "SSN-1"
-      },
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:specialFeature": "Reference Strain",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:titer": "10^5.3 TCID50/ml",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "Obtained during wild fish surveillance activity",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "IZSVe",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "MN163262, MN163263",
-      "EVORAO:isolationConditions": "snakehead fish cell lines (SSN-1) at  25°C",
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Symphodus tinca"
-      },
-      "EVORAO:isolationTechnique": "cell culture",
-      "EVORAO:doi": 31612537,
-      "EVORAO:suspectedEpidemiologicalOrigin": {
-        "@type": "EVORAO:GeographicalOrigin",
-        "dcterms:title": "Ionian Sea"
-      },
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Virus",
-        "IZSVe",
-        "Room Temperature",
-        "31612537",
-        "Animal virus",
-        "Category B",
-        "UN3373",
-        "fish virus",
-        "Ionian Sea",
-        "Italy",
-        "MN163262",
-        "MN163263",
-        "Reference Strain",
-        "RG2",
-        "RGNNV 459-18/I12",
-        "SSN-1",
-        "Symphodus tinca",
-        "VER",
-        "viral encephalo-retinopathy",
-        "viral nervous necrosis",
-        "VNN",
-        "Redspotted grouper nervous necrosis virus",
-        "Betanodavirus epinepheli",
-        "Betanodavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Magsaviricetes",
-        "Nodamuvirales",
-        "Nodaviridae"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2012-10-09",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">348-3_I02 RNA1\nCGCTGAGAAGAAACAAGTTCTCCGTGATGCGGCCATGATCCGGACTCAGATCCAGCGGGAAATGGAATTGGTGCGCATTT\nCGGTGCGCAAAGGCCATTCCCATCAGGAAGCTGCTACTGAGCGTAACAGCGCCACTGAGACCATGCTCGGTGTGGTGGAG\nAAATGTGGCTATGAGCCATATGTCATTTCACCATCACCCCGTGAGGTTGGGTACCACGGGTCACGTCAGTTCTATAGTCT\nGGCAGATTTTCGCCAAGACTACCGTCGTGATGACATTACCGACCGTCACATCATTGTGATGACTGATGTTGACTACTACG\nTGGACATGCATGAGTTGATTGGTCTGGGTGTTCCGATRTTGCTGTACACCTTCCAGCCAAGTACCGTGTCCGGTGAGGTC\nAAGGATGGTTACTTTACCATCACTGACGACTCCGTTCACTACCGTGTTGCTGGCGGGAAGGATGTGCGCCATCGCATCTG\nGAACTACAACCAAGATACCATGTATGTGTGCTCCCGACCTCGTGGTTTCTGGGCGAATCTGATGCAGATCCTGCGTGACA\nTCACCGGTGTCACCGCGATCTGTGGTTTTCTTTACACCAAGCTCGGTATTGCGCCCTTCGGCGACCCTGTTACCATGTTC\nACCGTTGATCAATTCAAGATGGGTGAGCATCGTAACATCGTCTCGATTGTGCCCTTTGCAACTTGCCGTTCAAACCTGCT\nCAAGATCAGTGAGTATGGTGCTGAGTTGGAGTATATGCGCTATCAACAGCGCAACAACATTGCCAACTTCAACGCAGTCA\nCCTACATCTCTGAGAATGGGCCACTCATCAGTCTGGGTTTGGAAGGCAATTTTGCAAGCGTCCAACTTCCCCTGCAGGAT\nTTTGAGAACATCCGCACTGCATACGAAC\n\n>348-3_I02 RNA2\nCCAATGTGCCCCGCAAACACGGGCGGTGGTTACGTTGCTGGCTTCCTGCCTGATCCAACTGACAACGATCACACCTTCGA\nCGCGCTTCAAGCAACTCGTGGTGCAGTCGTTGCCAAATGGTGGGAAAGCAGAACAGTCCGACCACAGTACACCCGTACGC\nTCCTCTGGACCTCGTCGGGAAAGGAGCAGCGTCTCACGTCACCTGGTCGGCTGATACTCCTGTGTGTCGGCAACAACACT\nGACGTGGTCAACGTGTCGGTGCTGTGTCGCTGGAGTGTTCGACTGAGCGTCCCGTCTCTTGAGACACCTGAAGAGACTAC\nCGCTCCCATCATGACACAGGGTTCCCTGTACAACGATTCCCTTGCTACAAATGACTTCAAGTCCATCCTCCTAGGATCCA\nCACCACTGGACATTGCCCCTGATGGAGCAGTCTTCCAGCTGGACCGTCCGCTGTCTATTGATTACAGCCTTGGAACTGGA\nGATGTTGACCGTGCTGTCTACTGGCACCTCAAGAAGTTTGCTGGAAATGTTACCACACCTGCAGGCTGGTTTCGCTGGG",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "MN163262, MN163263"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "RGNNV 459-18/I12"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Betanodavirus epinepheli",
-          "EVORAO:taxonomicId": "ICTV19961425",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Betanodavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Redspotted grouper nervous necrosis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Magsaviricetes",
-            "Nodamuvirales",
-            "Nodaviridae",
-            "Betanodavirus"
-          ]
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:isolate": "459-18/I12",
-        "EVORAO:genotype": "RGNNV",
-        "EVORAO:serotype": "C",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "025V-04270",
-      "search:title": "Betanodavirus RGNNV 459-18/I12  ",
-      "search:description": "Betanodavirus RGNNV genotype strain 459-18/I12",
-      "search:taxonLabel": "Betanodavirus epinepheli",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Symphodus tinca",
-      "search:collectionName": "IZSVe",
-      "search:countryOfCollection": "Italy",
-      "search:accessionNumber": "MN163262, MN163263",
-      "search:providerName": "IZSVe",
-      "search:pathogenName": "RGNNV 459-18/I12",
-      "search:taxon": [
-        "Betanodavirus epinepheli",
-        "Redspotted grouper nervous necrosis virus",
-        "Betanodavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Magsaviricetes",
-        "Nodamuvirales",
-        "Nodaviridae"
-      ]
     },
     {
       "@type": "EVORAO:Virus",
