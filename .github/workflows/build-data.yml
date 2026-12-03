@@ -447,13 +447,21 @@ jobs:
           PAYLOAD=$(jq -n --arg id "$EU_ID" --arg secret "$EU_TOKEN" \
             '{client_id: $id, client_secret: $secret}')
           # Keep credential-bearing responses out of logs, including on failure.
-          RESP=$(curl --silent --show-error --fail \
+          RESPONSE_FILE="$(mktemp)"
+          trap 'rm -f "$RESPONSE_FILE"' EXIT
+          
+          curl --silent --show-error --fail \
+            --retry 4 \
+            --retry-delay 30 \
+            --retry-max-time 240 \
             --connect-timeout 30 --max-time 120 \
             --request POST "https://data.europa.eu/auth/middleware/login/service" \
             -H "Accept: application/json" \
             -H "Content-Type: application/json" \
-            --data-binary "$PAYLOAD")
-          TOKEN=$(echo "$RESP" | jq -er '.access_token | select(type == "string" and length > 0)')
+            --data-binary "$PAYLOAD" \
+            --output "$RESPONSE_FILE"
+          
+          TOKEN=$(jq -er '.access_token | select(type == "string" and length > 0)' "$RESPONSE_FILE")
           echo "::add-mask::$TOKEN"
           echo "EU_REPO_BEARER=$TOKEN" >> "$GITHUB_ENV"
 
