@@ -14190,7 +14190,7 @@
           "@id": "urn:evorao:EVA:UL:007S-01703"
         }
       ],
-      "dcterms:modified": "2026-12-04T11:33:29Z"
+      "dcterms:modified": "2026-12-05T05:20:33Z"
     },
     {
       "@id": "urn:evorao:FAIRSHARING:Service:2126",
@@ -94260,6 +94260,7 @@
         "Argentinian mammarenavirus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -94277,6 +94278,7 @@
         "Junin virus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -94397,6 +94399,10 @@
             {
               "@type": "EVORAO:AlternateName",
               "dcterms:title": "Junín virus"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "JUNV"
             }
           ],
           "EVORAO:lineage": [
@@ -153139,6 +153145,7 @@
         "Argentinian mammarenavirus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -153156,6 +153163,7 @@
         "Junin virus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -153289,6 +153297,10 @@
             {
               "@type": "EVORAO:AlternateName",
               "dcterms:title": "Junín virus"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "JUNV"
             }
           ],
           "EVORAO:lineage": [
@@ -154350,6 +154362,7 @@
         "Argentinian mammarenavirus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -154367,6 +154380,7 @@
         "Junin virus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -154501,6 +154515,10 @@
             {
               "@type": "EVORAO:AlternateName",
               "dcterms:title": "Junín virus"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "JUNV"
             }
           ],
           "EVORAO:lineage": [
@@ -385011,16 +385029,7 @@
         "OK058510",
         "Plant virus",
         "RG1",
-        "Turnip vein-clearing virus",
-        "Tobamovirus rapae",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
+        "Turnip vein-clearing virus"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -385050,52 +385059,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Tobamovirus rapae",
-          "EVORAO:taxonomicId": "ICTV19991887",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Tobamovirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Turnip vein-clearing virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Virgaviridae",
-            "Tobamovirus"
-          ]
+          "dcterms:title": "Turnip vein-clearing virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "RMV-Digitalis",
@@ -385104,7 +385068,7 @@
       "search:sku": "027V-04623",
       "search:title": "Turnip vein-clearing virus (TVCV) isolate DSMZ PV-0148",
       "search:description": "Infectious Turnip vein-clearing virus (TVCV) isolate",
-      "search:taxonLabel": "Tobamovirus rapae",
+      "search:taxonLabel": "Turnip vein-clearing virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:isolationHostLabel": "Digitalis sp.",
@@ -385113,19 +385077,7 @@
       "search:accessionNumber": "OK058510",
       "search:providerName": "DSMZ",
       "search:originatorName": "K. Schumann",
-      "search:pathogenName": "Turnip vein-clearing virus",
-      "search:taxon": [
-        "Tobamovirus rapae",
-        "Turnip vein-clearing virus",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
-      ]
+      "search:pathogenName": "Turnip vein-clearing virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -438663,16 +438615,7 @@
         "RG1",
         "Turnip vein-clearing virus",
         "United States of America (the)",
-        "Wetter Collection",
-        "Tobamovirus rapae",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
+        "Wetter Collection"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -438702,52 +438645,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Tobamovirus rapae",
-          "EVORAO:taxonomicId": "ICTV19991887",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Tobamovirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Turnip vein-clearing virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Virgaviridae",
-            "Tobamovirus"
-          ]
+          "dcterms:title": "Turnip vein-clearing virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "RMV-McK",
@@ -438756,7 +438654,7 @@
       "search:sku": "027V-05527",
       "search:title": "Turnip vein-clearing virus (TVCV) isolate DSMZ PV-0151",
       "search:description": "Infectious Turnip vein-clearing virus (TVCV) isolate",
-      "search:taxonLabel": "Tobamovirus rapae",
+      "search:taxonLabel": "Turnip vein-clearing virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:isolationHostLabel": "Plantago major",
@@ -438765,19 +438663,7 @@
       "search:accessionNumber": "OR477265",
       "search:providerName": "DSMZ",
       "search:originatorName": "Wetter Collection",
-      "search:pathogenName": "Turnip vein-clearing virus",
-      "search:taxon": [
-        "Tobamovirus rapae",
-        "Turnip vein-clearing virus",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
-      ]
+      "search:pathogenName": "Turnip vein-clearing virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -452790,16 +452676,7 @@
         "OQ335854",
         "Plant virus",
         "RG1",
-        "Turnip vein-clearing virus",
-        "Tobamovirus rapae",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
+        "Turnip vein-clearing virus"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -452829,52 +452706,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Tobamovirus rapae",
-          "EVORAO:taxonomicId": "ICTV19991887",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Tobamovirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Turnip vein-clearing virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Virgaviridae",
-            "Tobamovirus"
-          ]
+          "dcterms:title": "Turnip vein-clearing virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:hostType": "Plant"
@@ -452882,7 +452714,7 @@
       "search:sku": "027V-05865",
       "search:title": "Turnip vein-clearing virus (TVCV) isolate DSMZ PV-1341",
       "search:description": "Infectious Turnip vein-clearing virus (TVCV) isolate",
-      "search:taxonLabel": "Tobamovirus rapae",
+      "search:taxonLabel": "Turnip vein-clearing virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:isolationHostLabel": "Arabidopsis thaliana",
@@ -452891,19 +452723,7 @@
       "search:accessionNumber": "OQ335854",
       "search:providerName": "DSMZ",
       "search:originatorName": "M. Heupel",
-      "search:pathogenName": "Turnip vein-clearing virus",
-      "search:taxon": [
-        "Tobamovirus rapae",
-        "Turnip vein-clearing virus",
-        "Tobamovirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Virgaviridae"
-      ]
+      "search:pathogenName": "Turnip vein-clearing virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -515858,16 +515678,7 @@
         "No RG",
         "NON DANGEROUS GOODS",
         "viral antigen",
-        "- 20°C",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "- 20°C"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -515898,52 +515709,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "/",
@@ -515955,25 +515721,13 @@
       "search:sku": "014P-03545",
       "search:title": "Eastern equine encephalitis virus recombinant soluble ectodomain of the envelope E2 glycoprotein",
       "search:description": "Purified Recombinant soluble ectodomain of the envelope E2 glycoprotein (C-terminal SNAP-Tagged and His-Tagged) expressed in Drosophila S2 Cells",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "No RG",
       "search:collectionName": "IP",
       "search:accessionNumber": "EF151502.1",
       "search:providerName": "IP",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:Protein",
@@ -523226,17 +522980,7 @@
         "No RG",
         "NON DANGEROUS GOODS",
         "Zaire",
-        "Ebolavirus",
-        "Orthoebolavirus",
-        "Ebola-like viruses",
-        "Filoviridae",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Haploviricotina",
-        "Monjiviricetes",
-        "Mononegavirales"
+        "Ebolavirus"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -523259,56 +523003,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthoebolavirus",
-          "EVORAO:taxonomicId": "ICTV19980158",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "genus",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Filoviridae"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebola-like viruses"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebolavirus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Negarnaviricota",
-            "Haploviricotina",
-            "Monjiviricetes",
-            "Mononegavirales",
-            "Filoviridae"
-          ]
+          "dcterms:title": "Ebolavirus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:hostType": "Animal, Human"
@@ -523316,25 +523011,12 @@
       "search:sku": "001K-05005",
       "search:title": "Lyophilized Primers and Probe for detection of Ebolavirus Zaïre",
       "search:description": "Lyophilized ready-to-use primers and probe (Lyoph-P&P, 96 rxns in the form of 12x8 rxns) for real time PCR of Ebolavirus Zaïre\r\nSOPs in the attached pdf.\r\nDisclaimer: This product does not contain the polymerase.\r\nFor RUO (research use only).",
-      "search:taxonLabel": "Orthoebolavirus",
+      "search:taxonLabel": "Ebolavirus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "No RG",
       "search:collectionName": "AMU",
       "search:providerName": "AMU",
-      "search:pathogenName": "Ebolavirus Zaïre",
-      "search:taxon": [
-        "Orthoebolavirus",
-        "Ebolavirus",
-        "Ebola-like viruses",
-        "Filoviridae",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Haploviricotina",
-        "Monjiviricetes",
-        "Mononegavirales"
-      ]
+      "search:pathogenName": "Ebolavirus Zaïre"
     },
     {
       "@type": "EVORAO:Virus",
@@ -951680,6 +951362,7 @@
         "Mammarenavirus juninense",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -951760,6 +951443,10 @@
             {
               "@type": "EVORAO:AlternateName",
               "dcterms:title": "Junín virus"
+            },
+            {
+              "@type": "EVORAO:AlternateName",
+              "dcterms:title": "JUNV"
             }
           ],
           "EVORAO:lineage": [
@@ -951794,6 +951481,7 @@
         "Junin virus",
         "Junín mammarenavirus",
         "Junín virus",
+        "JUNV",
         "Mammarenavirus",
         "Viruses",
         "Riboviria",
@@ -977709,16 +977397,18 @@
         "trVLP system",
         "No Tag",
         "Sudan ebolavirus",
+        "Orthoebolavirus sudanense",
+        "Ebola virus Sudan",
+        "Sudan Ebola virus",
         "Orthoebolavirus",
-        "Ebola-like viruses",
-        "Filoviridae",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -977740,8 +977430,8 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthoebolavirus",
-          "EVORAO:taxonomicId": "ICTV19980158",
+          "dcterms:title": "Orthoebolavirus sudanense",
+          "EVORAO:taxonomicId": "ICTV19950286",
           "EVORAO:taxonomy": {
             "@type": "EVORAO:Taxonomy",
             "dcterms:title": "ICTV",
@@ -977754,7 +977444,7 @@
           },
           "EVORAO:rank": {
             "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "genus",
+            "dcterms:title": "species",
             "EVORAO:taxonomy": {
               "@type": "EVORAO:Taxonomy",
               "dcterms:title": "ICTV",
@@ -977768,16 +977458,16 @@
           },
           "EVORAO:parentTaxon": {
             "@type": "EVORAO:Taxon",
-            "dcterms:title": "Filoviridae"
+            "dcterms:title": "Orthoebolavirus"
           },
           "EVORAO:alternateName": [
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebola-like viruses"
+              "dcterms:title": "Ebola virus Sudan"
             },
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebolavirus"
+              "dcterms:title": "Sudan Ebola virus"
             },
             {
               "@type": "EVORAO:AlternateName",
@@ -977792,7 +977482,8 @@
             "Haploviricotina",
             "Monjiviricetes",
             "Mononegavirales",
-            "Filoviridae"
+            "Filoviridae",
+            "Orthoebolavirus"
           ]
         },
         "EVORAO:pathogenType": "Virus",
@@ -977801,25 +977492,26 @@
       "search:sku": "022N-03912",
       "search:title": "T7-driven tetracistronic Ebola virus trVLP system expressing a Sudan virus glycoprotein and with a Nano-luciferase reporter (pT7.1-4cis-EBOV-vRNA-SUDV-GP-nluc), recombinant non-infectious system for Ebola virus Mayinga / Sudan virus Gulu (8 Plasmids)",
       "search:description": "Reverse genetics-based life cycle modelling system that allows modelling of Ebola virus genome replication and transcription, viral protein synthesis, virus assembly, budding, and Sudan virus entry into target cells under BSL1 conditions. Consists of 1) a plasmid encoding a T7-driven tetracistronic minigenome encoding a Nano luciferase reporter and the Ebola virus proteins VP40 and VP24, and the Sudan virus protein GP1,2; 2) expression plasmids for the Ebola virus protein NP, VP35, VP30, and L; and 3) expression plasmids for the accessory proteins T7 polymerase (for initial transcription of the minigenome), Tim1 (attachment factor) and firefly luciferase (as control). Access is restricted to non-commercial research institutions only. Further descriptions of the different trVLP systems can be found at https://www.fli.de/en/institutes/institute-of-molecular-virology-and-cell-biology-imvz/laboratories/laboratory-for-molecular-biology-of-filoviruses/",
-      "search:taxonLabel": "Orthoebolavirus",
+      "search:taxonLabel": "Orthoebolavirus sudanense",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "FLI",
       "search:providerName": "FLI",
       "search:pathogenName": "Ebolavirus",
       "search:taxon": [
-        "Orthoebolavirus",
+        "Orthoebolavirus sudanense",
         "Sudan ebolavirus",
-        "Ebola-like viruses",
-        "Ebolavirus",
-        "Filoviridae",
+        "Ebola virus Sudan",
+        "Sudan Ebola virus",
+        "Orthoebolavirus",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ]
     },
     {
@@ -977943,16 +977635,18 @@
         "trVLP system",
         "No Tag",
         "Reston ebolavirus",
+        "Orthoebolavirus restonense",
+        "Ebola virus Reston",
+        "Reston Ebola virus",
         "Orthoebolavirus",
-        "Ebola-like viruses",
-        "Filoviridae",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -977974,8 +977668,8 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthoebolavirus",
-          "EVORAO:taxonomicId": "ICTV19980158",
+          "dcterms:title": "Orthoebolavirus restonense",
+          "EVORAO:taxonomicId": "ICTV19950285",
           "EVORAO:taxonomy": {
             "@type": "EVORAO:Taxonomy",
             "dcterms:title": "ICTV",
@@ -977988,7 +977682,7 @@
           },
           "EVORAO:rank": {
             "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "genus",
+            "dcterms:title": "species",
             "EVORAO:taxonomy": {
               "@type": "EVORAO:Taxonomy",
               "dcterms:title": "ICTV",
@@ -978002,16 +977696,16 @@
           },
           "EVORAO:parentTaxon": {
             "@type": "EVORAO:Taxon",
-            "dcterms:title": "Filoviridae"
+            "dcterms:title": "Orthoebolavirus"
           },
           "EVORAO:alternateName": [
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebola-like viruses"
+              "dcterms:title": "Ebola virus Reston"
             },
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebolavirus"
+              "dcterms:title": "Reston Ebola virus"
             },
             {
               "@type": "EVORAO:AlternateName",
@@ -978026,7 +977720,8 @@
             "Haploviricotina",
             "Monjiviricetes",
             "Mononegavirales",
-            "Filoviridae"
+            "Filoviridae",
+            "Orthoebolavirus"
           ]
         },
         "EVORAO:pathogenType": "Virus",
@@ -978035,25 +977730,26 @@
       "search:sku": "022N-03913",
       "search:title": "T7-driven tetracistronic Ebola virus trVLP system expressing a Reston virus glycoprotein and with a Renilla-luciferase reporter (pT7.1-4cis-EBOV-vRNA-RESTV-GP-hrLuc), recombinant non-infectious system for Ebola virus Mayinga / Reston virus Pennsylvania",
       "search:description": "Reverse genetics-based life cycle modelling system (8 plasmids) that allows modelling of Ebola virus genome replication and transcription, viral protein synthesis, virus assembly, budding, and Reston virus entry into target cells under BSL1 conditions. Consists of 1) a plasmid encoding a T7-driven tetracistronic minigenome encoding a Renilla luciferase reporter and the Ebola virus proteins VP40 and VP24, and the Reston virus protein GP1,2; 2) expression plasmids for the Ebola virus protein NP, VP35, VP30, and L; and 3) expression plasmids for the accessory proteins T7 polymerase (for initial transcription of the minigenome), Tim1 (attachment factor) and firefly luciferase (as control). Access is restricted to non-commercial research institutions only. Further descriptions of the different trVLP systems can be found at https://www.fli.de/en/institutes/institute-of-molecular-virology-and-cell-biology-imvz/laboratories/laboratory-for-molecular-biology-of-filoviruses/",
-      "search:taxonLabel": "Orthoebolavirus",
+      "search:taxonLabel": "Orthoebolavirus restonense",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "FLI",
       "search:providerName": "FLI",
       "search:pathogenName": "Ebolavirus",
       "search:taxon": [
-        "Orthoebolavirus",
+        "Orthoebolavirus restonense",
         "Reston ebolavirus",
-        "Ebola-like viruses",
-        "Ebolavirus",
-        "Filoviridae",
+        "Ebola virus Reston",
+        "Reston Ebola virus",
+        "Orthoebolavirus",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ]
     },
     {
@@ -978177,16 +977873,18 @@
         "trVLP system",
         "No Tag",
         "Reston ebolavirus",
+        "Orthoebolavirus restonense",
+        "Ebola virus Reston",
+        "Reston Ebola virus",
         "Orthoebolavirus",
-        "Ebola-like viruses",
-        "Filoviridae",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -978208,8 +977906,8 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthoebolavirus",
-          "EVORAO:taxonomicId": "ICTV19980158",
+          "dcterms:title": "Orthoebolavirus restonense",
+          "EVORAO:taxonomicId": "ICTV19950285",
           "EVORAO:taxonomy": {
             "@type": "EVORAO:Taxonomy",
             "dcterms:title": "ICTV",
@@ -978222,7 +977920,7 @@
           },
           "EVORAO:rank": {
             "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "genus",
+            "dcterms:title": "species",
             "EVORAO:taxonomy": {
               "@type": "EVORAO:Taxonomy",
               "dcterms:title": "ICTV",
@@ -978236,16 +977934,16 @@
           },
           "EVORAO:parentTaxon": {
             "@type": "EVORAO:Taxon",
-            "dcterms:title": "Filoviridae"
+            "dcterms:title": "Orthoebolavirus"
           },
           "EVORAO:alternateName": [
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebola-like viruses"
+              "dcterms:title": "Ebola virus Reston"
             },
             {
               "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Ebolavirus"
+              "dcterms:title": "Reston Ebola virus"
             },
             {
               "@type": "EVORAO:AlternateName",
@@ -978260,7 +977958,8 @@
             "Haploviricotina",
             "Monjiviricetes",
             "Mononegavirales",
-            "Filoviridae"
+            "Filoviridae",
+            "Orthoebolavirus"
           ]
         },
         "EVORAO:pathogenType": "Virus",
@@ -978269,25 +977968,26 @@
       "search:sku": "022N-03914",
       "search:title": "T7-driven tetracistronic Ebola virus trVLP system expressing a Reston virus glycoprotein and with a Nano-luciferase reporter (pT7.1-4cis-EBOV-vRNA-RESTV-GP-nluc), recombinant non-infectious system of 8 plasmids",
       "search:description": "Reverse genetics-based life cycle modelling system that allows modelling of Ebola virus genome replication and transcription, viral protein synthesis, virus assembly, budding, and Reston virus entry into target cells under BSL1 conditions. Consists of 1) a plasmid encoding a T7-driven tetracistronic minigenome encoding a Nano luciferase reporter and the Ebola virus proteins VP40 and VP24, and the Reston virus protein GP1,2; 2) expression plasmids for the Ebola virus protein NP, VP35, VP30, and L; and 3) expression plasmids for the accessory proteins T7 polymerase (for initial transcription of the minigenome), Tim1 (attachment factor) and firefly luciferase (as control). Access is restricted to non-commercial research institutions only. Further descriptions of the different trVLP systems can be found at https://www.fli.de/en/institutes/institute-of-molecular-virology-and-cell-biology-imvz/laboratories/laboratory-for-molecular-biology-of-filoviruses/",
-      "search:taxonLabel": "Orthoebolavirus",
+      "search:taxonLabel": "Orthoebolavirus restonense",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "FLI",
       "search:providerName": "FLI",
       "search:pathogenName": "Ebolavirus",
       "search:taxon": [
-        "Orthoebolavirus",
+        "Orthoebolavirus restonense",
         "Reston ebolavirus",
-        "Ebola-like viruses",
-        "Ebolavirus",
-        "Filoviridae",
+        "Ebola virus Reston",
+        "Reston Ebola virus",
+        "Orthoebolavirus",
         "Viruses",
         "Riboviria",
         "Orthornavirae",
         "Negarnaviricota",
         "Haploviricotina",
         "Monjiviricetes",
-        "Mononegavirales"
+        "Mononegavirales",
+        "Filoviridae"
       ]
     },
     {
@@ -984801,16 +984501,7 @@
         "Human virus",
         "RG3",
         "United States of America (the)",
-        "Vero E6",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "Vero E6"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -984836,52 +984527,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "EEE2090",
@@ -984891,26 +984537,14 @@
       "search:sku": "008V-03015",
       "search:title": "EEE2090 FD",
       "search:description": "Eastern equine encephalitis virus original isolate. This Eastern equine encephalitis virus[EEE 2090-EEE 2090] is freeze dried. Tests for the presence of mycoplasmae were negative. To confirm its identity the virus has been partly sequenced.",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG3",
       "search:isolationHostLabel": "Horses. Virus was isolated from adults",
       "search:collectionName": "BMC-SAS",
       "search:countryOfCollection": "United States of America (the)",
       "search:providerName": "BMC-SAS",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -988510,16 +988144,7 @@
         "NON DANGEROUS GOODS",
         "RG1",
         "United States of America (the)",
-        "- 20°C",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "- 20°C"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -988541,52 +988166,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "EEE 2090",
@@ -988596,25 +988176,13 @@
       "search:sku": "008N-EVA907",
       "search:title": "EEE2090 cDNA",
       "search:description": "Eastern equine encephalitis virus 2090 cDNA",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "BMC-SAS",
       "search:countryOfCollection": "United States of America (the)",
       "search:providerName": "BMC-SAS",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:NucleicAcid",
@@ -994864,16 +994432,7 @@
         "NON DANGEROUS GOODS",
         "RG1",
         "United States of America (the)",
-        "Dry ice",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "Dry ice"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -994897,52 +994456,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "EEE 2090",
@@ -994952,25 +994466,13 @@
       "search:sku": "008N-EVA908",
       "search:title": "EEE2090 RNA",
       "search:description": "Eastern equine encephalitis virus 2090 RNA",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "BMC-SAS",
       "search:countryOfCollection": "United States of America (the)",
       "search:providerName": "BMC-SAS",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:NucleicAcid",
@@ -1018391,16 +1017893,7 @@
         "RG3",
         "United States of America (the)",
         "Vero E6",
-        "Dry ice",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "Dry ice"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -1018426,52 +1017919,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:isolate": "EEE 2090",
@@ -1018481,26 +1017929,14 @@
       "search:sku": "008v-EVA283",
       "search:title": "EEE2090",
       "search:description": "Eastern equine encephalitis virus original isolate. This Eastern equine encephalitis virus[EEE 2090-EEE 2090] is preserved under Viral Storage Medium -80C.Tests for the presence of mycoplasmae were negative. To confirm its identity the virus has been partly sequenced.",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG3",
       "search:isolationHostLabel": "Horses. Virus was isolated from adults",
       "search:collectionName": "BMC-SAS",
       "search:countryOfCollection": "United States of America (the)",
       "search:providerName": "BMC-SAS",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -1052252,16 +1051688,7 @@
         "nsP3",
         "pDEST",
         "RG1",
-        "x domain",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "x domain"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -1052284,52 +1051711,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:hostType": "Animal"
@@ -1052337,25 +1051719,13 @@
       "search:sku": "100N-EVA9",
       "search:title": "Expression plasmid - EEEV macro domain",
       "search:description": "Expression clone for the Nterminal Domain of nsp3 encoding the macro domain in fusion with a 6-His tag encoding sequence at its 3'.",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "AMU_b",
       "search:accessionNumber": "NP_740651, KJ469566",
       "search:providerName": "AMU_b",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:NucleicAcid",
@@ -1052468,16 +1051838,7 @@
         "nsP3",
         "pDONR",
         "RG1",
-        "x domain",
-        "Alphavirus eastern",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
+        "x domain"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -1052499,52 +1051860,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Alphavirus eastern",
-          "EVORAO:taxonomicId": "ICTV19710075",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "species",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Alphavirus"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Eastern equine encephalitis virus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Kitrinoviricota",
-            "Alsuviricetes",
-            "Martellivirales",
-            "Togaviridae",
-            "Alphavirus"
-          ]
+          "dcterms:title": "Eastern equine encephalitis virus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:hostType": "Animal"
@@ -1052552,25 +1051868,13 @@
       "search:sku": "100N-EVA8",
       "search:title": "Entry plasmid EEEV macro domain",
       "search:description": "Nterminal Domain of nsp3 encoding the macro domain in fusion with a 6-His tag encoding sequence at its 3'.",
-      "search:taxonLabel": "Alphavirus eastern",
+      "search:taxonLabel": "Eastern equine encephalitis virus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "AMU_b",
       "search:accessionNumber": "NP_74065, KJ469566",
       "search:providerName": "AMU_b",
-      "search:pathogenName": "Eastern equine encephalitis virus",
-      "search:taxon": [
-        "Alphavirus eastern",
-        "Eastern equine encephalitis virus",
-        "Alphavirus",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Kitrinoviricota",
-        "Alsuviricetes",
-        "Martellivirales",
-        "Togaviridae"
-      ]
+      "search:pathogenName": "Eastern equine encephalitis virus"
     },
     {
       "@type": "EVORAO:NucleicAcid",
@@ -1066025,21 +1065329,7 @@
         "Seewis",
         "Slovenia",
         "- 20°C",
-        "Seewis orhtohantavirus",
-        "Orthohantavirus",
-        "Orthohantavirus seewisense",
-        "SWSV",
-        "Amga orthohantavirus",
-        "Seewis orthohantavirus",
-        "Mammantavirinae",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Polyploviricotina",
-        "Bunyaviricetes",
-        "Elliovirales",
-        "Hantaviridae"
+        "Seewis orhtohantavirus"
       ],
       "dcterms:publisher": {
         "@type": "EVORAO:ResearchInfrastructure",
@@ -1066063,73 +1065353,7 @@
         },
         "EVORAO:taxon": {
           "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthohantavirus",
-          "EVORAO:taxonomicId": "ICTV19870089",
-          "EVORAO:taxonomy": {
-            "@type": "EVORAO:Taxonomy",
-            "dcterms:title": "ICTV",
-            "dcat:version": "MSL41",
-            "EVORAO:versionDataProvider": {
-              "@type": "EVORAO:DataProvider",
-              "dcterms:title": "ICTV via OLS4",
-              "EVORAO:weight": 1
-            }
-          },
-          "EVORAO:rank": {
-            "@type": "EVORAO:TaxonomicRank",
-            "dcterms:title": "genus",
-            "EVORAO:taxonomy": {
-              "@type": "EVORAO:Taxonomy",
-              "dcterms:title": "ICTV",
-              "dcat:version": "MSL41",
-              "EVORAO:versionDataProvider": {
-                "@type": "EVORAO:DataProvider",
-                "dcterms:title": "ICTV via OLS4",
-                "EVORAO:weight": 1
-              }
-            }
-          },
-          "EVORAO:parentTaxon": {
-            "@type": "EVORAO:Taxon",
-            "dcterms:title": "Mammantavirinae"
-          },
-          "EVORAO:alternateName": [
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Hantavirus"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Seewis orhtohantavirus"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Orthohantavirus seewisense"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "SWSV"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Amga orthohantavirus"
-            },
-            {
-              "@type": "EVORAO:AlternateName",
-              "dcterms:title": "Seewis orthohantavirus"
-            }
-          ],
-          "EVORAO:lineage": [
-            "Viruses",
-            "Riboviria",
-            "Orthornavirae",
-            "Negarnaviricota",
-            "Polyploviricotina",
-            "Bunyaviricetes",
-            "Elliovirales",
-            "Hantaviridae",
-            "Mammantavirinae"
-          ]
+          "dcterms:title": "Seewis orhtohantavirus"
         },
         "EVORAO:pathogenType": "Virus",
         "EVORAO:hostType": "Animal"
@@ -1066137,32 +1065361,14 @@
       "search:sku": "007N-EVA1431",
       "search:title": "Seewis virus RNA from shrews",
       "search:description": "Seewis virus RNA isolated from naturally infected Sorex araneus",
-      "search:taxonLabel": "Orthohantavirus",
+      "search:taxonLabel": "Seewis orhtohantavirus",
       "search:publisherName": "European Virus Archive",
       "search:riskGroupLabel": "RG1",
       "search:collectionName": "UL",
       "search:countryOfCollection": "Slovenia",
       "search:accessionNumber": "KF060936.1",
       "search:providerName": "UL",
-      "search:pathogenName": "Seewis",
-      "search:taxon": [
-        "Orthohantavirus",
-        "Seewis orhtohantavirus",
-        "Hantavirus",
-        "Orthohantavirus seewisense",
-        "SWSV",
-        "Amga orthohantavirus",
-        "Seewis orthohantavirus",
-        "Mammantavirinae",
-        "Viruses",
-        "Riboviria",
-        "Orthornavirae",
-        "Negarnaviricota",
-        "Polyploviricotina",
-        "Bunyaviricetes",
-        "Elliovirales",
-        "Hantaviridae"
-      ]
+      "search:pathogenName": "Seewis"
     },
     {
       "@type": "EVORAO:NucleicAcid",
