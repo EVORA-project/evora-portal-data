@@ -8,7 +8,9 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from urllib.parse import unquote, urlsplit
+from urllib.error import URLError
+from urllib.parse import quote, unquote, urlsplit
+from urllib.request import Request, urlopen
 
 
 if __package__:
@@ -362,7 +364,35 @@ def preserve_fairsharing_provenance(record, changes):
             identify_shared_service_nodes(service, hashlib.sha256(data.encode()).hexdigest())
 
 
-def normalize_source_fields(record, source, changes):
+def crossref_doi(candidate):
+    request = Request("https://api.crossref.org/works/" + quote(candidate, safe=""),
+                      headers={"User-Agent": "EVORA-publication-metadata/1.0", "Accept": "application/json"})
+    with urlopen(request, timeout=10) as response:
+        return json.load(response)["message"]["DOI"]
+
+
+def verified_doi_prefixes(portal, lookup=crossref_doi):
+    # The DOI directory indicator is 10. Only repair a missing initial digit
+    # on an isolated DOI when the exact resulting identifier is registered.
+    originals = {r["EVORAO:doi"].strip() for r in portal["@graph"]
+                 if r.get("search:publisherName") == "European Virus Archive"
+                 and isinstance(r.get("EVORAO:doi"), str)
+                 and re.fullmatch(r"0[.][0-9]{4,9}/[^\s]+", r["EVORAO:doi"].strip())}
+    repairs = {}
+    for original in sorted(originals):
+        candidate = "1" + original
+        if len(re.findall(r"10[.][0-9]{4,9}/", candidate)) != 1:
+            continue
+        try:
+            registered = lookup(candidate)
+        except (URLError, TimeoutError, ValueError, KeyError, TypeError, OSError):
+            continue
+        if isinstance(registered, str) and registered.lower() == candidate.lower():
+            repairs[original] = registered
+    return repairs
+
+
+def normalize_source_fields(record, source, changes, doi_repairs=None):
     if source == "FAIRsharing":
         for org in as_list(record.get("EVORAO:provider")):
             if isinstance(org, dict) and org.get("@type") == "EVORAO:ResearchInfrastructure":
@@ -389,6 +419,9 @@ def normalize_source_fields(record, source, changes):
             changes["costTypedAsDecimal"] += 1
         doi = record.get("EVORAO:doi")
         if isinstance(doi, str):
+            if doi_repairs and doi.strip() in doi_repairs:
+                doi = doi_repairs[doi.strip()]
+                changes["doiPrefixVerifiedWithCrossref"] += 1
             # A comma or semicolon can occur inside a DOI. Split only when the
             # separator is followed by whitespace and another DOI.
             prefix = r"(?:(?:doi:\s*|doi\s+))?(?:(?:https?://)?(?:dx[.])?doi[.]org/)?"
@@ -401,7 +434,7 @@ def normalize_source_fields(record, source, changes):
                 changes["doiTypedAsTerm"] += 1
 
 
-def publication_document(portal, generated=None, cache=None, changes=None):
+def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
     classes, genera = supplied_classes(portal["@graph"], parent_ids)
     eva_types = sorted({"https://w3id.org/evorao/" + value.split(":", 1)[1]
@@ -419,7 +452,7 @@ def publication_document(portal, generated=None, cache=None, changes=None):
     for source in portal["@graph"]:
         record = convert(source, changes)
         if source["@type"] != "dcat:Catalog":
-            normalize_source_fields(record, source.get("search:publisherName"), changes)
+            normalize_source_fields(record, source.get("search:publisherName"), changes, doi_repairs)
             attribute_service_homepages(record, source.get("search:publisherName"), changes)
             if source.get("search:publisherName") == "FAIRsharing":
                 preserve_fairsharing_provenance(record, changes)
@@ -446,19 +479,22 @@ if __name__ == "__main__":
     for arg in ("source", "destination", "evidence"):
         parser.add_argument(arg, type=Path)
     parser.add_argument("--ictv-cache", type=Path)
+    parser.add_argument("--verify-doi-prefixes", action="store_true")
     args = parser.parse_args()
     source_path, destination, evidence = args.source, args.destination, args.evidence
     cache_bytes = args.ictv_cache.read_bytes() if args.ictv_cache else None
     changes = Counter()
     generated = Counter()
     source_bytes = source_path.read_bytes()
-    result = publication_document(json.loads(source_bytes), generated,
-                                  json.loads(cache_bytes) if cache_bytes is not None else None, changes)
+    portal = json.loads(source_bytes)
+    doi_repairs = verified_doi_prefixes(portal) if args.verify_doi_prefixes else {}
+    result = publication_document(portal, generated, json.loads(cache_bytes) if cache_bytes is not None else None,
+                                  changes, doi_repairs)
     destination.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     evidence.parent.mkdir(parents=True, exist_ok=True)
     audit = {"sourceSha256": hashlib.sha256(source_bytes).hexdigest(),
              "cacheSha256": hashlib.sha256(cache_bytes).hexdigest() if cache_bytes is not None else None,
-             "changes": dict(changes)}
+             "changes": dict(changes), "doiPrefixRepairsVerifiedByCrossref": doi_repairs}
     if changes["collectionDateFromCalendarDay"]:
         audit["collectionDatePrecision"] = "Source calendar days are encoded at 00:00:00 without a timezone. The source supplies day precision."
     evidence.with_name("source-reconciliation.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")

@@ -9,7 +9,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from scripts.build_publication_jsonld import publication_document
+from scripts.build_publication_jsonld import publication_document, verified_doi_prefixes
 from scripts.validate_publication_jsonld import check
 from scripts.stage_publication_site import stage_site
 from scripts.ictv_parent_annotations import index_terms, missing_parents, parent_ids_from_cache, update_parent_terms
@@ -140,6 +140,27 @@ class PublicationTests(unittest.TestCase):
         out = publication_document({"@context": {}, "@graph": [r]})["@graph"][0]
         self.assertEqual(out["skos:note"], "Original note\nPreviously known as: Old label")
         self.assertNotIn("EVORAO:previouslyKnownAs", out)
+
+    def test_missing_doi_prefix_requires_registry_confirmation(self):
+        def record(value, publisher="European Virus Archive"):
+            return {"@id": "urn:fixture", "@type": "EVORAO:Service", "search:publisherName": publisher,
+                    "EVORAO:doi": value}
+        rows = [record("0.1234/Item"), record(" 0.1234/Item "), record("123456"), record("0.1234/B", "Other")]
+        doc = {"@graph": rows, "@context": {}}
+        queries = []
+        def lookup(doi):
+            queries.append(doi)
+            return "10.1234/item"
+        repairs = verified_doi_prefixes(doc, lookup)
+        self.assertEqual(queries, ["10.1234/Item"])
+        out = publication_document(doc, doi_repairs=repairs)["@graph"]
+        self.assertEqual(out[0]["EVORAO:doi"], {"@type": "EVORAO:Doi", "dcterms:title": "10.1234/item"})
+        self.assertEqual(rows[1]["EVORAO:doi"], " 0.1234/Item ")
+        self.assertEqual(out[2]["EVORAO:doi"], "123456")
+        self.assertEqual(verified_doi_prefixes(doc, lambda _: "10.1234/another"), {})
+        def unavailable(_):
+            raise TimeoutError()
+        self.assertEqual(verified_doi_prefixes(doc, unavailable), {})
 
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",

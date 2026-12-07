@@ -230,7 +230,7 @@ jobs:
         id: candidate
         run: |
           dest="$RUNNER_TEMP/publication"
-          python scripts/build_publication_jsonld.py "$PORTAL_SOURCE" "$dest/publication.jsonld" "$dest/report/generated-collection-descriptions.csv" --ictv-cache "$PUBLICATION_ICTV_CACHE"
+          python scripts/build_publication_jsonld.py "$PORTAL_SOURCE" "$dest/publication.jsonld" "$dest/report/generated-collection-descriptions.csv" --ictv-cache "$PUBLICATION_ICTV_CACHE" --verify-doi-prefixes
 
       - name: Validate canonical compact index and details
         run: |
