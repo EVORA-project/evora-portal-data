@@ -434,6 +434,46 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
                 changes["doiTypedAsTerm"] += 1
 
 
+# Explicit missing-data marker for required free-text properties in the
+# publication profile. It describes the export; it is never a measured value.
+NOT_REPORTED = "Not reported in the EVA export"
+STORAGE_CLASSES = {"EVORAO:Antibody", "EVORAO:Hybridoma", "EVORAO:Protein", "EVORAO:Bundle",
+                   "EVORAO:DetectionKit", "EVORAO:NucleicAcid", "EVORAO:Virus"}
+REPORTABLE_TEXT = ("EVORAO:storageConditions", "EVORAO:titer")
+
+
+def supplied_text_fields(graph):
+    # JSON-LD merges descriptions of the same subject across separate records.
+    # An embedded description can supply a value absent on its top-level record.
+    supplied = defaultdict(set)
+    pending = list(graph)
+    while pending:
+        node = pending.pop()
+        if isinstance(node, list):
+            pending.extend(node)
+        elif isinstance(node, dict):
+            identifier = node.get("@id")
+            if isinstance(identifier, str):
+                for field in REPORTABLE_TEXT:
+                    if field in node:
+                        supplied[identifier].add(field)
+            pending.extend(value for value in node.values() if isinstance(value, (list, dict)))
+    return supplied
+
+
+def mark_unreported_eva_text(record, supplied, changes):
+    classes = set(as_list(record.get("@type")))
+    fields = []
+    if classes & STORAGE_CLASSES:
+        fields.append("EVORAO:storageConditions")
+    if "EVORAO:Virus" in classes:
+        fields.append("EVORAO:titer")
+    for field in fields:
+        if field not in supplied.get(record["@id"], set()):
+            record[field] = NOT_REPORTED
+            changes["unreported:" + field] += 1
+
+
 def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
     classes, genera = supplied_classes(portal["@graph"], parent_ids)
@@ -445,6 +485,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     if generated is None:
         generated = Counter()
     members = collection_members(portal["@graph"])
+    supplied = supplied_text_fields(portal["@graph"])
     context = dict(portal["@context"])
     for key in URI_LITERALS:
         context[key] = {"@type": "xsd:anyURI"}
@@ -458,6 +499,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                 preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
                 describe_eva_feed(record, eva_types)
+                mark_unreported_eva_text(record, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes)
             for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin")):
                 if isinstance(origin, dict):
@@ -495,6 +537,11 @@ if __name__ == "__main__":
     audit = {"sourceSha256": hashlib.sha256(source_bytes).hexdigest(),
              "cacheSha256": hashlib.sha256(cache_bytes).hexdigest() if cache_bytes is not None else None,
              "changes": dict(changes), "doiPrefixRepairsVerifiedByCrossref": doi_repairs}
+    if any(changes["unreported:" + field] for field in REPORTABLE_TEXT):
+        audit["missingTextConvention"] = {
+            "literal": NOT_REPORTED, "fields": list(REPORTABLE_TEXT),
+            "meaning": "No assertion found for this EVA catalogue record in the merged source. Treat as missing data.",
+            "scope": "Required text on top-level EVA records only. Embedded bundle descriptions are excluded."}
     if changes["collectionDateFromCalendarDay"]:
         audit["collectionDatePrecision"] = "Source calendar days are encoded at 00:00:00 without a timezone. The source supplies day precision."
     evidence.with_name("source-reconciliation.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")

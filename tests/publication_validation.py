@@ -162,6 +162,27 @@ class PublicationTests(unittest.TestCase):
             raise TimeoutError()
         self.assertEqual(verified_doi_prefixes(doc, unavailable), {})
 
+    def test_explicit_missing_text_respects_source_and_linked_assertions(self):
+        def row(i, cls, **extra):
+            return {"@id": f"urn:{i}", "@type": cls, "search:publisherName": "European Virus Archive", **extra}
+        storage, titer = "EVORAO:storageConditions", "EVORAO:titer"
+        embedded = {"@id": "urn:1", storage: "Source text"}
+        stub = {"@type": "EVORAO:Virus", "@id": "urn:stub"}
+        source = [row(1, "EVORAO:Virus"), row(2, "EVORAO:Protein"), row(3, "EVORAO:Service"),
+                  row(4, "EVORAO:Bundle", **{"EVORAO:itemsOfTheBundle": [embedded, stub]}),
+                  row(5, "EVORAO:Virus", **{titer: "Source text", storage: "Source text"}),
+                  {**row(6, "EVORAO:Protein"), "search:publisherName": "Other"}]
+        out = publication_document({"@context": {}, "@graph": source})["@graph"]
+        self.assertNotIn(storage, out[0])
+        self.assertEqual(out[0][titer], "Not reported in the EVA export")
+        self.assertEqual(out[1][storage], "Not reported in the EVA export")
+        self.assertNotIn(titer, out[1])
+        self.assertNotIn(storage, out[2])
+        self.assertEqual(out[3]["EVORAO:itemsOfTheBundle"], [embedded, stub])
+        self.assertEqual(out[4][titer], "Source text")
+        self.assertNotIn(storage, out[5])
+        self.assertNotIn(titer, source[0])
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}
