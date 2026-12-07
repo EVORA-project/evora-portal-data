@@ -22,6 +22,154 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "DEFRA"
       },
+      "EVORAO:refSku": "003v-EVA1069",
+      "@id": "urn:evorao:EVA:DEFRA:003v-EVA1069",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-classical-swine-fever-virus-200071",
+      "dcterms:issued": "2015-09-25T12:39:25+02:00",
+      "dcterms:modified": "2021-06-22T15:17:35+02:00",
+      "dcterms:title": "Live Classical Swine Fever Virus 2000/7.1",
+      "dcterms:description": "Live Classical Swine Fever Virus 2000/7.1 in viral storage medium -80C. This Pestivirus[CSFV-2000/7.1] is preserved under Viral Storage Medium -80C. Tests for the presence of mycoplasmae were not performed. To confirm its identity the virus has been partly sequenced.",
+      "EVORAO:unitDefinition": "1 vial",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 1036.42,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "Available within 4 weeks",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2000-01-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "United Kingdom of Great Britain and Northern Ireland (the)"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2900",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:mycoplasmicContent": "Not tested",
+      "EVORAO:passage": 5,
+      "EVORAO:qualityGrading": "Silver",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "PK15"
+      },
+      "EVORAO:genomeSequencing": "Partial sequence",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "TCID50",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Porcine"
+      },
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "England"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "UK"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "2000/7",
+        "Animal virus",
+        "Category A",
+        "UN2900",
+        "Classical",
+        "Classical Swine Fever",
+        "England",
+        "UK",
+        "Fever",
+        "pestivirus",
+        "PK15",
+        "Porcine",
+        "RG3",
+        "Swine",
+        "United Kingdom of Great Britain and Northern Ireland (the)",
+        "virus",
+        "Dry ice",
+        "Pestivirus C"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2000-01-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "Available upon request"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Classical Swine Fever"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Pestivirus C"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "2000/7.1",
+        "EVORAO:strain": "CSFV",
+        "EVORAO:subspecies": "Classical",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003v-EVA1069",
+      "search:title": "Live Classical Swine Fever Virus 2000/7.1",
+      "search:description": "Live Classical Swine Fever Virus 2000/7.1 in viral storage medium -80C. This Pestivirus[CSFV-2000/7.1] is preserved under Viral Storage Medium -80C. Tests for the presence of mycoplasmae were not performed. To confirm its identity the virus has been partly sequenced.",
+      "search:taxonLabel": "Pestivirus C",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Porcine",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "search:providerName": "DEFRA",
+      "search:pathogenName": "Classical Swine Fever"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
       "EVORAO:refSku": "003v-EVA1071",
       "@id": "urn:evorao:EVA:DEFRA:003v-EVA1071",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-border-disease-virus-s1374",
@@ -39302,180 +39450,6 @@
       "search:providerName": "CNR",
       "search:originatorName": "Vittoria Lisa IVV-CNR",
       "search:pathogenName": "Spinach latent virus (SpLV)"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "CNR"
-      },
-      "EVORAO:refSku": "029V-04113",
-      "@id": "urn:evorao:EVA:CNR:029V-04113",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/epirus-cherry-virus-0",
-      "dcterms:issued": "2021-03-18T17:18:22+01:00",
-      "dcterms:modified": "2021-03-18T17:27:03+01:00",
-      "dcterms:title": "Epirus cherry virus",
-      "dcterms:description": "Epirus cherry virus, infectious isolate",
-      "EVORAO:unitDefinition": "Vial containing infectious freeze dried leaf tissue",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 200,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "Available within 2 weeks",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "1989-01-01",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Greece"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:contaminationWithCoInfectingViruses": "Not tested",
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:identificationTechnique": "bioassay; PCR; sequencing coat protein gene",
-      "EVORAO:infectivity": "Infectivity tested",
-      "EVORAO:infectivityTest": "mechanical inoculation",
-      "EVORAO:letterOfAuthority": "NOT Required",
-      "EVORAO:originator": {
-        "@type": "EVORAO:Originator",
-        "foaf:name": "Massimo Turina IVV-CNR"
-      },
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG1"
-      },
-      "EVORAO:propagationHost": [
-        {
-          "@type": "EVORAO:PropagationHost",
-          "dcterms:title": "Nicotiana benthamiana"
-        },
-        {
-          "@type": "EVORAO:PropagationHost",
-          "dcterms:title": "Nicotiana tabacum"
-        },
-        {
-          "@type": "EVORAO:PropagationHost",
-          "dcterms:title": "Nicotiana clevelandii"
-        }
-      ],
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:specialFeature": "Reference Strain",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:technicalRecommendation": "Mechanical inoculation on leaves of the lab propagation host Nicotiana benthamiana",
-      "EVORAO:transmissionMethod": "Mechanical inoculation",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "CNR"
-      },
-      "EVORAO:accessionNumber": "NC_011065.1, NC_011066.1, NC_011067.1",
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "cherry"
-      },
-      "EVORAO:isolationTechnique": "mechanical inoculation",
-      "EVORAO:doi": "stable/41997871",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Virus",
-        "CNR",
-        "Room Temperature",
-        "19535502",
-        "cherry",
-        "EpCV",
-        "Epirus cherry virus",
-        "genus Ourmiavirus",
-        "Greece",
-        "Massimo Turina IVV-CNR",
-        "Mechanical inoculation",
-        "NC_011065.1",
-        "NC_011066.1",
-        "NC_011067.1",
-        "Nicotiana benthamiana",
-        "Nicotiana clevelandii",
-        "Nicotiana tabacum",
-        "NON DANGEROUS GOODS",
-        "ourmiavirus",
-        "Plant virus",
-        "Reference Strain",
-        "RG1",
-        "stable/41997871"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "search:collectionDate": "1989-01-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "> Epirus cherry virus_ifa175_CP gene\nATGGTCAAT\nCGAAGGAGAGGCATTCGCGTCCGGAGACGCAATCGTCGACAGGGGACGAATCAACAAGCA\nCCTATACCGCGGATTTCGGGTGTACGCTCTTACGACGTTGAAGTCTTTCGAGACTTCACC\nTTCCTTAACCGTCGAAACGGCTGCGCGGTAGGTCAACTGGGACCAGGCACAGGCGTCACA\nCAGATCTCCGGATTGATTATCCCGGACACAGCGATTTCATGGAATATTAAGACCATGTCG\nTTGAATCCGATTAATCTAGTCCCGAGTACTGTGGGCGGCCAGTTCCTGATCTCATTGGTG\nCCGGGTCCTGCACTTTCGGGCCGTGTTCTCGCTGATCTTCAGGCGATCCAAACAGGATCT\nCTGATGAGCAGTCCCTCAACGTTGAGAATCTTTCCAGCGCGTCCCATTCCGGGACAACCA\nTGGCGAGGTTCATTAATCCAACGCGAGATCACGCGATCCAATGACTCCAGGGTGGTAAAC\nCCAGGAGATCGATGGGGCGGGTTCGCAATTGTTTCTGATTCGCGACTACTGAGTGGTCTC\nGCTGACGATGCTCCAGTTTGGTTTGCACGACTTAGGTTAGTCGCAACCATcCGTGAGGGC\nATATGA",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "NC_011065.1, NC_011066.1, NC_011067.1"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": [
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "Epirus cherry virus"
-          },
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "ourmiavirus"
-          }
-        ],
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Epirus cherry virus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:isolate": "IFA175",
-        "EVORAO:hostType": "Plant"
-      },
-      "search:sku": "029V-04113",
-      "search:title": "Epirus cherry virus",
-      "search:description": "Epirus cherry virus, infectious isolate",
-      "search:taxonLabel": "Epirus cherry virus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG1",
-      "search:isolationHostLabel": "cherry",
-      "search:collectionName": "CNR",
-      "search:countryOfCollection": "Greece",
-      "search:accessionNumber": "NC_011065.1, NC_011066.1, NC_011067.1",
-      "search:providerName": "CNR",
-      "search:originatorName": "Massimo Turina IVV-CNR",
-      "search:pathogenName": "Epirus cherry virus, ourmiavirus"
     },
     {
       "@type": "EVORAO:Virus",
