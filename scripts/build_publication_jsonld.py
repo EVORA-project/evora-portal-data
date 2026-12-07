@@ -25,6 +25,12 @@ PREDICATES = {
     "EVORAO:note": "skos:note",
 }
 
+# Administrative labels from the EVORAO 1.2.0 letterOfAuthority enumeration.
+AUTHORITY_LABELS = {label.casefold(): label for label in (
+    "Not applicable", "Not required", "Required for customers in the EU", "Required",
+)}
+
+
 # These paths have a single xsd:anyURI datatype in all released shapes.
 URI_LITERALS = (
     "EVORAO:iri", "dcat:endpointURL", "foaf:homepage", "EVORAO:accessPointUrl",
@@ -160,6 +166,11 @@ def convert(value, changes):
         if key in URI_LITERALS and isinstance(item, dict) and set(item) == {"@id"}:
             item = item["@id"]
         mapped = convert(item, changes)
+        if key == "EVORAO:letterOfAuthority" and isinstance(mapped, str):
+            canonical = AUTHORITY_LABELS.get(" ".join(mapped.split()).casefold())
+            if canonical is not None and canonical != mapped:
+                mapped = canonical
+                changes["authorityLabelSpelling"] += 1
         if key == "EVORAO:alternateName":
             mapped = [alias_node(v, changes) for v in mapped] if isinstance(mapped, list) else alias_node(mapped, changes)
         if key in result and result[key] != mapped:

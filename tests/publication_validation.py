@@ -97,6 +97,18 @@ class PublicationTests(unittest.TestCase):
                                  "2023-02-29", "2024", {"@type": "xsd:dateTime", "@value": "2024-05-01T10:11:12Z"}])
         self.assertEqual(audit["collectionDateFromCalendarDay"], 1)
 
+    def test_administrative_labels_preserve_qualifications_and_absence(self):
+        field = "EVORAO:letterOfAuthority"
+        variants = [{field: " REQUIRED  for customers in the eu "}, {field: "Required"},
+                    {field: "Required with exceptions"}, {}, {field: ""}]
+        nodes = [{"@type": "EVORAO:Service", "@id": f"urn:example:{i}", **v} for i, v in enumerate(variants)]
+        audit = Counter()
+        out = publication_document({"@context": {}, "@graph": nodes}, changes=audit)["@graph"]
+        self.assertEqual([x.get(field) for x in out],
+                         ["Required for customers in the EU", "Required", "Required with exceptions", None, ""])
+        self.assertNotIn(field, out[3])
+        self.assertEqual(audit["authorityLabelSpelling"], 1)
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}
