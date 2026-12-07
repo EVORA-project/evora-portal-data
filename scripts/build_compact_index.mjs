@@ -78,7 +78,11 @@ function project(node, detail) {
   // Older FAIRsharing records identify the publisher via its collection data provider.
   const credited = dataProviders.filter(source => [publisher, publisherFacet].includes(orgName(source)));
   const publisherBranding = branding(publisherOrg || credited, publisherFacet);
-  if (!publisherBranding.homepage) publisherBranding.homepage = branding(credited, publisherFacet).homepage;
+  if (!publisherBranding.homepage) {
+    const organizations = credited.flatMap(source => array(source['dcterms:publisher'] || source['dct:publisher'])
+      .filter(org => orgName(org) === orgName(source)));
+    publisherBranding.homepage = branding([...credited, ...organizations], publisherFacet).homepage;
+  }
   // Use attribution artwork only when the credited data provider matches this publisher.
   if (!publisherBranding.logos.length) {
     const artwork = credited.flatMap(source =>

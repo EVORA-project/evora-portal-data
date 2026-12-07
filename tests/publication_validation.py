@@ -69,6 +69,34 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("/entities/", mapped[5]["dcat:endpointURL"])
         self.assertEqual({k: mapped[5][k] for k in nodes[5]}, nodes[5])
 
+    def test_aliases_calendar_precision_and_publisher_homepages(self):
+        org = {"@type": "EVORAO:ResearchInfrastructure", "foaf:name": "Test",
+               "EVORAO:alternateName": ["Original", {"@type": "EVORAO:AlternateName", "dcterms:title": "Other"}]}
+        def part(day):
+            return {"@type": "EVORAO:NaturalPartOrigin", "EVORAO:collectionDate": day}
+        provider = {"@type": "EVORAO:DataProvider", "dcterms:title": "FAIRsharing",
+                    "EVORAO:homepage": "https://fairsharing.org/"}
+        record = {"@type": "EVORAO:Service", "@id": "urn:fixture", "search:publisherName": "FAIRsharing",
+                  "EVORAO:provider": org, "EVORAO:collection": {"EVORAO:collectionDataProvider": provider},
+                  "EVORAO:biologicalMaterialOrigin": {"EVORAO:biologicalPartOrigin": [
+                      part("2024-02-29"), part("2023-02-29"), part("2024"), part("2024-05-01T10:11:12Z")]}}
+        doc = {"@context": {}, "@graph": [record]}
+        original = copy.deepcopy(doc)
+        audit = Counter()
+        out = publication_document(doc, changes=audit)["@graph"][0]
+        self.assertEqual(doc, original)
+        self.assertEqual(out["EVORAO:provider"]["@type"], ["EVORAO:ResearchInfrastructure", "EVORAO:Provider"])
+        aliases = out["EVORAO:provider"]["EVORAO:alternateName"]
+        self.assertEqual(aliases, [{"@type": "EVORAO:AlternateName", "dcterms:title": "Original"},
+                                   org["EVORAO:alternateName"][1]])
+        service = out["EVORAO:collection"]["EVORAO:collectionDataProvider"]
+        self.assertNotIn("foaf:homepage", service)
+        self.assertEqual(service["dcterms:publisher"]["foaf:homepage"], "https://fairsharing.org/")
+        dates = [p["EVORAO:collectionDate"] for p in out["EVORAO:biologicalMaterialOrigin"]["EVORAO:biologicalPartOrigin"]]
+        self.assertEqual(dates, [{"@type": "xsd:dateTime", "@value": "2024-02-29T00:00:00"},
+                                 "2023-02-29", "2024", {"@type": "xsd:dateTime", "@value": "2024-05-01T10:11:12Z"}])
+        self.assertEqual(audit["collectionDateFromCalendarDay"], 1)
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}
@@ -161,9 +189,12 @@ class PublicationTests(unittest.TestCase):
         output = publication_document({"@context": {}, "@graph": sources})["@graph"]
         self.assertNotIn(field, output[0])
         self.assertNotIn(country, output[0])
-        self.assertEqual(output[0]["EVORAO:biologicalMaterialOrigin"], sources[0]["EVORAO:biologicalMaterialOrigin"])
+        typed_part = {**part, field: {"@type": "xsd:dateTime", "@value": "2001-01-01T00:00:00"}}
+        expected = {"EVORAO:biologicalPartOrigin": [typed_part, {"@type": "EVORAO:SyntheticPartOrigin"}]}
+        self.assertEqual(output[0]["EVORAO:biologicalMaterialOrigin"], expected)
         self.assertEqual(output[1][field], "2002-02-02")
-        self.assertEqual(output[2], sources[2])
+        self.assertEqual(output[2], {**sources[2], "EVORAO:biologicalMaterialOrigin":
+                         {"EVORAO:biologicalPartOrigin": [typed_part, typed_part]}})
 
     def test_ictv_taxonomy_descriptions_use_the_taxonomy_release(self):
         taxonomy = {"@type": "EVORAO:Taxonomy", "dcterms:title": "ICTV", "dcat:version": "MSL41"}

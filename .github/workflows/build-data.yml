@@ -9,6 +9,10 @@ on:
         description: "Run publication checks on the committed snapshot without a rebuild or EU publication"
         type: boolean
         default: false
+      validation_data_commit:
+        description: "Optional full Git commit of the merged export and cache for validate_committed"
+        type: string
+        default: ""
       publish_existing:
         description: "Publish the existing committed export without rebuilding partner data"
         type: boolean
@@ -198,11 +202,20 @@ jobs:
       - name: Select exact merged input
         env:
           REPLAY: ${{ inputs.validate_committed }}
+          DATA_COMMIT: ${{ inputs.validation_data_commit }}
         run: |
           set -euo pipefail
           if [[ "$REPLAY" == "true" ]]; then
-            source="$GITHUB_WORKSPACE/data/portal/evora_portal_all.jsonld"
-            cache="$GITHUB_WORKSPACE/data/ictv_cache.json"
+            commit=${DATA_COMMIT:-$GITHUB_SHA}
+            [[ "$commit" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::Expected a full Git commit SHA"; exit 1; }
+            if ! git cat-file -e "$commit^{commit}" 2>/dev/null; then
+              git fetch --no-tags --depth=1 origin "$commit"
+            fi
+            source="$RUNNER_TEMP/merged-source.jsonld"
+            cache="$RUNNER_TEMP/merged-ictv-cache.json"
+            git show "$commit:data/portal/evora_portal_all.jsonld" > "$source"
+            git show "$commit:data/ictv_cache.json" > "$cache"
+            echo "Validating the export and cache from $commit"
           else
             input="$RUNNER_TEMP/compact-input"
             hash=$(jq -er '.snapshot.id | capture("^sha256:(?<hex>[0-9a-f]{64})$").hex' "$input/parity.json")

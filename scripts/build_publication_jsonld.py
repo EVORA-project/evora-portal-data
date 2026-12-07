@@ -1,6 +1,7 @@
 """Produce EVORAO 1.2.0 publication JSON-LD from the merged portal export."""
 import argparse
 from collections import Counter, defaultdict
+from datetime import date, datetime
 from decimal import Decimal
 import csv
 import hashlib
@@ -105,9 +106,50 @@ def describe_fairsharing_collection_endpoint(collection):
             provider.setdefault("EVORAO:providedEntityType", "https://w3id.org/evorao/Collection")
 
 
-def convert(value):
+def alias_node(alias, changes):
+    if isinstance(alias, str) and alias.strip():
+        changes["aliasTypedAsTerm"] += 1
+        return {"@type": "EVORAO:AlternateName", "dcterms:title": alias}
+    return alias
+
+
+def attribute_service_homepages(record, publisher_name, changes):
+    for collection in as_list(record.get("EVORAO:collection")):
+        if not isinstance(collection, dict):
+            continue
+        for service in as_list(collection.get("EVORAO:collectionDataProvider")):
+            if (not publisher_name or not isinstance(service, dict)
+                    or "EVORAO:DataProvider" not in as_list(service.get("@type"))
+                    or service.get("dcterms:title") != publisher_name
+                    or not isinstance(service.get("foaf:homepage"), str)
+                    or "dcterms:publisher" in service or "dct:publisher" in service):
+                continue
+            service["dcterms:publisher"] = {"@type": "foaf:Organization", "foaf:name": publisher_name,
+                                            "foaf:homepage": service.pop("foaf:homepage")}
+            changes["dataProviderHomepageOnPublisher"] += 1
+
+
+def collection_datetime(value, changes):
+    if not isinstance(value, str):
+        return value
+    try:
+        if re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", value):
+            date.fromisoformat(value)
+            # XML Schema date to dateTime cast. Keep the original day and omit a timezone.
+            value += "T00:00:00"
+            changes["collectionDateFromCalendarDay"] += 1
+        elif re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:[.][0-9]+)?(?:Z|[+-][0-9]{2}:[0-9]{2})?", value):
+            datetime.fromisoformat(value)
+        else:
+            return value
+    except ValueError:
+        return value
+    return {"@value": value, "@type": "xsd:dateTime"}
+
+
+def convert(value, changes):
     if isinstance(value, list):
-        return [convert(item) for item in value]
+        return [convert(item, changes) for item in value]
     if not isinstance(value, dict):
         return value
     result = {}
@@ -117,7 +159,9 @@ def convert(value):
         key = PREDICATES.get(key, key)
         if key in URI_LITERALS and isinstance(item, dict) and set(item) == {"@id"}:
             item = item["@id"]
-        mapped = convert(item)
+        mapped = convert(item, changes)
+        if key == "EVORAO:alternateName":
+            mapped = [alias_node(v, changes) for v in mapped] if isinstance(mapped, list) else alias_node(mapped, changes)
         if key in result and result[key] != mapped:
             raise ValueError(f"Conflicting source values for {key} on {value.get('@id', 'embedded node')}")
         result[key] = mapped
@@ -269,6 +313,10 @@ def reconcile_record(record, parent_ids, classes, genera, changes):
 
 def normalize_source_fields(record, source, changes):
     if source == "FAIRsharing":
+        for org in as_list(record.get("EVORAO:provider")):
+            if isinstance(org, dict) and org.get("@type") == "EVORAO:ResearchInfrastructure":
+                org["@type"] = ["EVORAO:ResearchInfrastructure", "EVORAO:Provider"]
+                changes["infrastructureInProviderRole"] += 1
         identification = record.get("EVORAO:pathogenIdentification")
         if isinstance(identification, dict) and "EVORAO:pathogenType" not in identification:
             taxon = identification.get("EVORAO:taxon")
@@ -311,12 +359,18 @@ def publication_document(portal, generated=None, cache=None, changes=None):
         context[key] = {"@type": "xsd:anyURI"}
     graph = []
     for source in portal["@graph"]:
-        record = convert(source)
+        record = convert(source, changes)
         if source["@type"] != "dcat:Catalog":
             normalize_source_fields(record, source.get("search:publisherName"), changes)
+            attribute_service_homepages(record, source.get("search:publisherName"), changes)
             if source.get("search:publisherName") == "European Virus Archive":
                 describe_eva_feed(record, eva_types)
             reconcile_record(record, parent_ids, classes, genera, changes)
+            for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin")):
+                if isinstance(origin, dict):
+                    for part in as_list(origin.get("EVORAO:biologicalPartOrigin")):
+                        if isinstance(part, dict) and part.get("@type") == "EVORAO:NaturalPartOrigin" and "EVORAO:collectionDate" in part:
+                            part["EVORAO:collectionDate"] = collection_datetime(part["EVORAO:collectionDate"], changes)
             describe_collections(record, source, members, generated)
             add_keyword_nodes(record)
             # Legacy records sometimes carry the publisher name only in the projection.
@@ -345,6 +399,8 @@ if __name__ == "__main__":
     audit = {"sourceSha256": hashlib.sha256(source_bytes).hexdigest(),
              "cacheSha256": hashlib.sha256(cache_bytes).hexdigest() if cache_bytes is not None else None,
              "changes": dict(changes)}
+    if changes["collectionDateFromCalendarDay"]:
+        audit["collectionDatePrecision"] = "Source calendar days are encoded at 00:00:00 without a timezone. The source supplies day precision."
     evidence.with_name("source-reconciliation.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")
     with evidence.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream)

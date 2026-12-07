@@ -92,8 +92,8 @@ def check(source, candidate, model_dir, report_dir):
     for filename, checksum in RELEASE.items():
         if digest(model_dir / filename) != checksum:
             raise ValueError(f"Unexpected EVORAO 1.2.0 bytes for {filename}")
-    shapes = Graph().parse(model_dir / "evora_schema.shacl.ttl")
-    ontology = Graph().parse(model_dir / "evora_ontology.owl.ttl")
+    shapes = Graph().parse(data=(model_dir / "evora_schema.shacl.ttl").read_bytes(), format="turtle")
+    ontology = Graph().parse(data=(model_dir / "evora_ontology.owl.ttl").read_bytes(), format="turtle")
     hierarchy = Graph()
     for s, p, o in ontology.triples((None, RDFS.subClassOf, None)):
         if isinstance(s, URIRef) and isinstance(o, URIRef):
