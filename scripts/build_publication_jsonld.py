@@ -322,6 +322,46 @@ def reconcile_record(record, parent_ids, classes, genera, changes):
             changes["duplicateOriginFieldRemoved:" + field] += 1
 
 
+def identify_shared_service_nodes(node, scope, path=()):
+    if isinstance(node, list):
+        for index, value in enumerate(node):
+            identify_shared_service_nodes(value, scope, (*path, index))
+    elif isinstance(node, dict):
+        if "@type" in node and "@value" not in node and "@id" not in node:
+            key = json.dumps([scope, path], ensure_ascii=True).encode()
+            node["@id"] = "_:publicationService" + hashlib.sha256(key).hexdigest()
+        for key, value in node.items():
+            identify_shared_service_nodes(value, scope, (*path, key))
+
+
+def preserve_fairsharing_provenance(record, changes):
+    source = record.get("dcterms:source")
+    if isinstance(source, dict) and set(source) == {"@id"} and isinstance(source["@id"], str):
+        match = re.fullmatch(r"(https://fairsharing[.]org/)([0-9]+)/", source["@id"])
+        if match:
+            references = list(as_list(record.get("EVORAO:externalRelatedReference")))
+            reference = {"@type": "EVORAO:ExternalRelatedReference",
+                         "EVORAO:referenceLabel": "FAIRsharing source record",
+                         "EVORAO:referenceProviderName": "FAIRsharing",
+                         "EVORAO:referenceProviderPrefix": match[1], "EVORAO:reference": match[2]}
+            if reference not in references:
+                references.append(reference)
+            record["EVORAO:externalRelatedReference"] = references
+            del record["dcterms:source"]
+            changes["fairsharingSourceReference"] += 1
+    for collection in as_list(record.get("EVORAO:collection")):
+        if not isinstance(collection, dict) or not collection.get("@id"):
+            continue
+        for service in as_list(collection.get("EVORAO:collectionDataProvider")):
+            if not isinstance(service, dict) or service.get("@type") != "EVORAO:DataProvider" or "@id" in service:
+                continue
+            # Repeated descriptions in one named collection must denote the same
+            # service, including its embedded licence and publisher. Conflicting
+            # descriptions retain separate identities for the strict validator.
+            data = json.dumps([collection["@id"], service], sort_keys=True, ensure_ascii=True)
+            identify_shared_service_nodes(service, hashlib.sha256(data.encode()).hexdigest())
+
+
 def normalize_source_fields(record, source, changes):
     if source == "FAIRsharing":
         for org in as_list(record.get("EVORAO:provider")):
@@ -336,6 +376,13 @@ def normalize_source_fields(record, source, changes):
                 identification["EVORAO:pathogenType"] = "Virus"
                 changes["classFromDeclaredVirusesTaxon"] += 1
     if source == "European Virus Archive":
+        previous_name = record.get("EVORAO:previouslyKnownAs")
+        note = record.get("skos:note", "")
+        if isinstance(previous_name, str) and previous_name.strip() and isinstance(note, str):
+            history = "Previously known as: " + previous_name
+            record["skos:note"] = note + "\n" + history if note else history
+            del record["EVORAO:previouslyKnownAs"]
+            changes["previousNamePreservedInNote"] += 1
         amount = record.get("EVORAO:unitCost")
         if type(amount) in (int, float) and Decimal(str(amount)).is_finite():
             record["EVORAO:unitCost"] = {"@type": "xsd:decimal", "@value": format(Decimal(str(amount)), "f")}
@@ -374,6 +421,8 @@ def publication_document(portal, generated=None, cache=None, changes=None):
         if source["@type"] != "dcat:Catalog":
             normalize_source_fields(record, source.get("search:publisherName"), changes)
             attribute_service_homepages(record, source.get("search:publisherName"), changes)
+            if source.get("search:publisherName") == "FAIRsharing":
+                preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
                 describe_eva_feed(record, eva_types)
             reconcile_record(record, parent_ids, classes, genera, changes)

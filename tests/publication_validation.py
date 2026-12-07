@@ -109,6 +109,38 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(field, out[3])
         self.assertEqual(audit["authorityLabelSpelling"], 1)
 
+    def test_fairsharing_shared_service_and_source_reference(self):
+        def record(key, licence):
+            return {"@id": f"urn:{key}", "@type": "EVORAO:Service", "search:publisherName": "FAIRsharing",
+                    "dcterms:source": {"@id": f"https://fairsharing.org/{key}/"},
+                    "EVORAO:collection": {"@id": "https://fairsharing.org/10/",
+                        "EVORAO:collectionDataProvider": {"@type": "EVORAO:DataProvider",
+                            "dcterms:title": "FAIRsharing", "EVORAO:license": {
+                                "@type": "EVORAO:License", "dcterms:title": licence}}}}
+        records = [record(1, "A"), record(2, "A"), record(3, "B")]
+        previous = {"@id": "urn:original"}
+        records[0]["EVORAO:externalRelatedReference"] = previous
+        out = publication_document({"@context": {}, "@graph": records})["@graph"]
+        services = [r["EVORAO:collection"]["EVORAO:collectionDataProvider"] for r in out]
+        self.assertEqual(services[0], services[1])
+        self.assertNotEqual(services[0]["@id"], services[2]["@id"])
+        self.assertIn("@id", services[0]["dcterms:license"])
+        self.assertNotIn("dcterms:source", out[0])
+        refs = out[0]["EVORAO:externalRelatedReference"]
+        self.assertEqual(refs[0], previous)
+        self.assertEqual(refs[1]["EVORAO:referenceProviderPrefix"] + refs[1]["EVORAO:reference"] + "/",
+                         records[0]["dcterms:source"]["@id"])
+        records[0]["dcterms:source"]["@id"] = "urn:other"
+        self.assertEqual(publication_document({"@context": {}, "@graph": records})["@graph"][0]["dcterms:source"],
+                         {"@id": "urn:other"})
+
+    def test_eva_older_label_preserves_existing_note(self):
+        r = {"@id": "urn:example", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
+             "EVORAO:previouslyKnownAs": "Old label", "skos:note": "Original note"}
+        out = publication_document({"@context": {}, "@graph": [r]})["@graph"][0]
+        self.assertEqual(out["skos:note"], "Original note\nPreviously known as: Old label")
+        self.assertNotIn("EVORAO:previouslyKnownAs", out)
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}

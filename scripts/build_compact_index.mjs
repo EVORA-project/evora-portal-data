@@ -38,7 +38,13 @@ function branding(orgs, name) {
 
 function sourceMetadata(node) {
   const licenses = [], provenance = [], dataProviders = [];
-  const sources = unique(array(node['dcterms:source'] || node['dct:source']).map(url).filter(Boolean));
+  const directSources = array(node['dcterms:source'] || node['dct:source']).map(url);
+  const fairsharingSources = array(field(node, 'externalRelatedReference'))
+    .filter(ref => field(ref, 'referenceLabel') === 'FAIRsharing source record' &&
+      field(ref, 'referenceProviderPrefix') === 'https://fairsharing.org/' &&
+      field(ref, 'referenceProviderName') === 'FAIRsharing' && /^[0-9]+$/.test(field(ref, 'reference')))
+    .map(ref => `https://fairsharing.org/${field(ref, 'reference')}/`);
+  const sources = unique([...directSources, ...fairsharingSources].filter(Boolean));
   const collections = array(field(node, 'collection'));
   for (const collection of collections) {
     const id = typeof collection === 'string' ? collection : collection['@id'] || '';
