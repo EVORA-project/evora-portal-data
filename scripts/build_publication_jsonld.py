@@ -436,7 +436,7 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
 
 # Explicit missing-data marker for required free-text properties in the
 # publication profile. It describes the export; it is never a measured value.
-NOT_REPORTED = "Not reported in the EVA export"
+NOT_REPORTED = "Not reported"
 STORAGE_CLASSES = {"EVORAO:Antibody", "EVORAO:Hybridoma", "EVORAO:Protein", "EVORAO:Bundle",
                    "EVORAO:DetectionKit", "EVORAO:NucleicAcid", "EVORAO:Virus"}
 REPORTABLE_TEXT = ("EVORAO:storageConditions", "EVORAO:titer")

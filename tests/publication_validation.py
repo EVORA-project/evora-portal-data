@@ -174,8 +174,8 @@ class PublicationTests(unittest.TestCase):
                   {**row(6, "EVORAO:Protein"), "search:publisherName": "Other"}]
         out = publication_document({"@context": {}, "@graph": source})["@graph"]
         self.assertNotIn(storage, out[0])
-        self.assertEqual(out[0][titer], "Not reported in the EVA export")
-        self.assertEqual(out[1][storage], "Not reported in the EVA export")
+        self.assertEqual(out[0][titer], "Not reported")
+        self.assertEqual(out[1][storage], "Not reported")
         self.assertNotIn(titer, out[1])
         self.assertNotIn(storage, out[2])
         self.assertEqual(out[3]["EVORAO:itemsOfTheBundle"], [embedded, stub])
