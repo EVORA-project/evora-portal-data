@@ -21,6 +21,17 @@ class ICTVCacheTests(unittest.TestCase):
         source[0]["search:publisherName"] = "European Virus Archive"
         self.assertEqual(enrichment.collect_labels_for_resolution(source), {"Example name", "Any virus", "Viruses"})
 
+    def test_lookup_falls_back_to_declared_taxon_and_preserves_a_multitaxon_declaration(self):
+        def row(name, title):
+            return {"search:publisherName": "European Virus Archive", "EVORAO:pathogenIdentification": {
+                "EVORAO:pathogenName": {"dcterms:title": name}, "EVORAO:taxon": {"dcterms:title": title}}}
+        single = row("Unknown name", "Declared term")
+        multi = row("Known name", "Declared term, Another term")
+        same = {"status": "current", "current": {"label": "Known result", "ictv_id": "test-id"}}
+        enrichment.enrich_graph_with_cache([single, multi], {"Declared term": same, "Known name": same})
+        self.assertEqual(single["EVORAO:pathogenIdentification"]["EVORAO:taxon"]["EVORAO:taxonomicId"], "test-id")
+        self.assertEqual(multi["EVORAO:pathogenIdentification"]["EVORAO:taxon"], {"dcterms:title": "Declared term, Another term"})
+
     def test_offline_coverage_does_not_resolve_or_rewrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)

@@ -14,8 +14,10 @@ from urllib.request import Request, urlopen
 
 
 if __package__:
+    from .erinha_taxonomy import normalize_service_scope
     from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 else:
+    from erinha_taxonomy import normalize_service_scope
     from ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 
 
@@ -403,6 +405,13 @@ def verified_doi_prefixes(portal, lookup=crossref_doi):
 
 
 def normalize_source_fields(record, source, changes, doi_repairs=None):
+    if source == "ERINHA":
+        identification = record.get("EVORAO:pathogenIdentification")
+        status = normalize_service_scope(identification, record, "skos:note")
+        if status:
+            changes[status] += 1
+            if not identification:
+                del record["EVORAO:pathogenIdentification"]
     if source == "FAIRsharing":
         for org in as_list(record.get("EVORAO:provider")):
             if isinstance(org, dict) and org.get("@type") == "EVORAO:ResearchInfrastructure":

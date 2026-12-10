@@ -86,6 +86,14 @@ def save_cache(cache: Dict[str, Any], cache_path: Path, ols_updated_at: Optional
     print(f" Saved ICTV cache to {cache_path} ({entry_count} entries)")
 
 
+def declared_taxon_labels(node, title):
+    if not isinstance(title, str):
+        return []
+    # Only EVA documents the comma as a separator between taxonomic references.
+    terms = title.split(",") if node.get("search:publisherName") == "European Virus Archive" else [title]
+    return [term.strip() for term in terms if term.strip()]
+
+
 def collect_labels_for_resolution(graph) -> Set[str]:
     """
     Collect all candidate labels to resolve:
@@ -109,10 +117,7 @@ def collect_labels_for_resolution(graph) -> Set[str]:
         tax = pid.get("EVORAO:taxon")
         if isinstance(tax, dict):
             title = tax.get("dcterms:title") or tax.get("dct:title")
-            if isinstance(title, str):
-                # EVA's taxonomy form uses commas between independent references.
-                terms = title.split(",") if node.get("search:publisherName") == "European Virus Archive" else [title]
-                labels.update(term.strip() for term in terms if term.strip())
+            labels.update(declared_taxon_labels(node, title))
 
     return labels
 
@@ -660,6 +665,12 @@ def enrich_graph_with_cache(graph: list, cache: Dict[str, Any]):
                 or existing_taxon.get("dct:title")
             )
 
+        declared = declared_taxon_labels(node, taxon_label)
+        if len(declared) > 1:
+            # Cache each term independently. A single resolved name cannot replace
+            # all declared references or determine how two independent lists pair.
+            continue
+        taxon_label = declared[0] if declared else None
         resolved = None
         ent = None
 

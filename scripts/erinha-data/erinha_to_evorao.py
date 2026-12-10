@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 import csv
 import json
+import sys
 from pathlib import Path
 from typing import Dict, Any, List
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from erinha_taxonomy import normalize_service_scope
 
 # -------------------------------------------------------------------------
 # Paths
@@ -131,7 +135,6 @@ def build_pathogen_identification(row: Dict[str, str], entity: Dict[str, Any]) -
             "@type": "EVORAO:VirusName",
             "dcterms:title": pathogen_name,
         }
-        entity["search:pathogenName"] = pathogen_name
 
     if viral_strain:
         pid["EVORAO:strain"] = viral_strain
@@ -141,9 +144,17 @@ def build_pathogen_identification(row: Dict[str, str], entity: Dict[str, Any]) -
             "@type": "EVORAO:Taxon",
             "dcterms:title": taxon_label,
         }
-        entity["search:taxonLabel"] = taxon_label
 
-    return pid
+    normalize_service_scope(pid, entity, "EVORAO:note")
+    if "EVORAO:pathogenName" in pid:
+        entity["search:pathogenName"] = pid["EVORAO:pathogenName"]["dcterms:title"]
+    else:
+        entity.pop("search:pathogenName", None)
+    if "EVORAO:taxon" in pid:
+        entity["search:taxonLabel"] = pid["EVORAO:taxon"]["dcterms:title"]
+    else:
+        entity.pop("search:taxonLabel", None)
+    return {} if set(pid) == {"@type"} else pid
 
 
 # -------------------------------------------------------------------------

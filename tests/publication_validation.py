@@ -267,6 +267,39 @@ class PublicationTests(unittest.TestCase):
         taxon["dcterms:title"] = "One, Other"
         self.assertEqual(build()["EVORAO:pathogenIdentification"], pid)
 
+    def test_erinha_generic_scope_respects_raw_declarations(self):
+        from scripts.erinha_taxonomy import normalize_service_scope
+        def declaration(name, taxon=""):
+            result = {"@type": "EVORAO:PathogenIdentification"}
+            if name:
+                result["EVORAO:pathogenName"] = {"@type": "EVORAO:VirusName", "dcterms:title": name}
+            if taxon:
+                result["EVORAO:taxon"] = {"@type": "EVORAO:Taxon", "dcterms:title": taxon}
+            return result
+        record = {"skos:note": "Original"}
+        for label in ("Different respiratory viruses", "Access to National Collection of Pathogenic Viruses (NCPV)"):
+            for taxon in ("", label):
+                pid = declaration(label, taxon)
+                self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "genericViralService")
+                self.assertEqual(pid["EVORAO:taxon"]["dcterms:title"], "Viruses")
+                expected = "Any virus" if label.startswith("Access") else label
+                self.assertEqual(pid["EVORAO:pathogenName"]["dcterms:title"], expected)
+        self.assertIn("Original", record["skos:note"])
+        self.assertIn("National Collection", record["skos:note"])
+        pid = declaration("", "Viruses")
+        self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "genericViralService")
+        self.assertEqual(pid["EVORAO:pathogenName"]["dcterms:title"], "Any virus")
+        text = "Pathogen agnostic / trophism to model organ"
+        pid = declaration(text, text)
+        self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "pathogenIndependentService")
+        self.assertFalse(pid)
+        self.assertIn(text, record["skos:note"])
+        for untouched in (declaration("", ""), declaration("Unresolved name"),
+                          declaration("Different respiratory viruses", "Specific declared taxon")):
+            before = copy.deepcopy(untouched)
+            self.assertIsNone(normalize_service_scope(untouched, record, "skos:note"))
+            self.assertEqual(untouched, before)
+
     def test_release_scoped_cache_identifiers(self):
         from scripts.ictv_parent_annotations import parent_ids_from_cache
         base = "http://ictv.global/id/MSL41/"
