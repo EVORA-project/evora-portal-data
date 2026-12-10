@@ -14,9 +14,9 @@ from urllib.request import Request, urlopen
 
 
 if __package__:
-    from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache
+    from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 else:
-    from ictv_parent_annotations import identified_taxa, parent_ids_from_cache
+    from ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 
 
 PREDICATES = {
@@ -284,7 +284,17 @@ def supplied_classes(graph, parent_ids):
     return direct, genera
 
 
-def reconcile_record(record, parent_ids, classes, genera, changes):
+def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=None):
+    if ncbi_root:
+        for identification in as_list(record.get("EVORAO:pathogenIdentification")):
+            if not isinstance(identification, dict):
+                continue
+            taxon = identification.get("EVORAO:taxon")
+            if (isinstance(taxon, dict) and taxon.get("@type") == "EVORAO:Taxon"
+                    and taxon.get("dcterms:title") == "Viruses"
+                    and set(taxon) <= {"@type", "dcterms:title", "EVORAO:alternateName"}):
+                taxon["EVORAO:taxonomicId"] = ncbi_root
+                changes["explicitVirusesRootFromCache"] += 1
     for identification, taxon, key in identified_taxa(record):
         if "EVORAO:pathogenType" not in identification and key in classes:
             identification["EVORAO:pathogenType"] = classes[key]
@@ -543,6 +553,7 @@ def preserve_origin_label(record, changes):
 
 def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
+    ncbi_root = verified_viruses_root(cache or {})
     classes, genera = supplied_classes(portal["@graph"], parent_ids)
     eva_types = sorted({"https://w3id.org/evorao/" + value.split(":", 1)[1]
                         for record in portal["@graph"] if record.get("search:publisherName") == "European Virus Archive"
@@ -571,7 +582,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                 align_bundle_titles(record, catalogue, aliases, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
-            reconcile_record(record, parent_ids, classes, genera, changes)
+            reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root)
             for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin")):
                 if isinstance(origin, dict):
                     for part in as_list(origin.get("EVORAO:biologicalPartOrigin")):

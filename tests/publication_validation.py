@@ -216,6 +216,27 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(linked([kit, a, b, row("C", "K-1", "DetectionKit")]), alias["@id"])
         self.assertEqual(b["EVORAO:itemsOfTheBundle"][0]["@id"], alias["@id"])
 
+    def test_ncbi_root_requires_an_explicit_taxon_and_registered_cache_identity(self):
+        from scripts.ictv_parent_annotations import parent_ids_from_cache
+        root = {"label": "Viruses", "iri": "http://purl.obolibrary.org/obo/NCBITaxon_10239"}
+        child = {"msl": "MSL41", "iri": "urn:child", "ictv_id": "example", "label": "Child",
+                 "direct_parent_iri": root["iri"], "direct_parent_label": "Viruses"}
+        cache = {"Viruses": {"status": "current", "current": root}, "Child": {"current": child}}
+        def target(label, cache):
+            pid = {"EVORAO:pathogenName": {"dcterms:title": "Any virus"},
+                   "EVORAO:taxon": {"@type": "EVORAO:Taxon", "dcterms:title": label}}
+            graph = [{"@id": "urn:s", "@type": "EVORAO:Service", "EVORAO:pathogenIdentification": pid}]
+            out = publication_document({"@context": {}, "@graph": graph}, cache=cache)
+            return out["@graph"][0]["EVORAO:pathogenIdentification"]["EVORAO:taxon"]
+        resolved = target("Viruses", cache)
+        self.assertEqual(resolved["EVORAO:taxonomicId"], "NCBITaxon:10239")
+        self.assertNotIn("EVORAO:taxonomy", resolved)
+        self.assertNotIn("EVORAO:taxonomicId", target("Example, Viruses", cache))
+        self.assertNotIn("EVORAO:taxonomicId", target("Viruses", {}))
+        self.assertEqual(parent_ids_from_cache(cache)[("MSL41", "example", "Child", "Viruses")], "NCBITaxon:10239")
+        cache["Viruses"]["_evora_target"] = {"label": "Other", "iri": "urn:other"}
+        self.assertNotIn("EVORAO:taxonomicId", target("Viruses", cache))
+
     def test_release_scoped_cache_identifiers(self):
         from scripts.ictv_parent_annotations import parent_ids_from_cache
         base = "http://ictv.global/id/MSL41/"

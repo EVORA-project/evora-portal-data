@@ -99,11 +99,12 @@ def collect_labels_for_resolution(graph) -> Set[str]:
         if not isinstance(pid, dict):
             continue
 
-        pn = pid.get("EVORAO:pathogenName")
-        if isinstance(pn, dict):
-            t = pn.get("dcterms:title") or pn.get("dct:title")
-            if t:
-                labels.add(str(t).strip())
+        names = pid.get("EVORAO:pathogenName")
+        for name in names if isinstance(names, list) else [names]:
+            if isinstance(name, dict):
+                title = name.get("dcterms:title") or name.get("dct:title")
+                if isinstance(title, str) and title.strip():
+                    labels.add(title.strip())
 
         tax = pid.get("EVORAO:taxon")
         if isinstance(tax, dict):

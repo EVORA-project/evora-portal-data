@@ -54,15 +54,34 @@ def index_terms(cache):
     return terms, parents
 
 
+VIRUSES_ROOT_IRI = "http://purl.obolibrary.org/obo/NCBITaxon_10239"
+VIRUSES_ROOT_ID = "NCBITaxon:10239"
+
+
+def verified_viruses_root(cache):
+    row = cache.get("Viruses")
+    if not isinstance(row, dict) or row.get("status") != "current":
+        return None
+    current = row.get("current")
+    for term in (current, row.get("_evora_target") or current):
+        if (not isinstance(term, dict) or term.get("label") != "Viruses" or term.get("iri") != VIRUSES_ROOT_IRI
+                or term.get("ictv_id") or term.get("msl")):
+            return None
+    return VIRUSES_ROOT_ID
+
+
 def parent_ids_from_cache(cache):
     terms, parents = index_terms(cache)
     result = {}
+    ncbi_root = verified_viruses_root(cache)
     for key, links in parents.items():
         if len(links) != 1:
             continue
         parent_iri, parent_label = next(iter(links))
         annotated = terms.get((key[0], parent_iri), set())
-        if len(annotated) == 1:
+        if not annotated and ncbi_root and (parent_iri, parent_label) == (VIRUSES_ROOT_IRI, "Viruses"):
+            result[(*key, parent_label)] = ncbi_root
+        elif len(annotated) == 1:
             label, identifier = next(iter(annotated))
             if label == parent_label:
                 result[(*key, label)] = identifier

@@ -12,6 +12,13 @@ spec.loader.exec_module(enrichment)
 
 
 class ICTVCacheTests(unittest.TestCase):
+    def test_name_array_populates_lookup_cache_without_splitting_free_text(self):
+        names = [{"dcterms:title": "Example name"}, {"dct:title": "Any virus"}]
+        source = [{"EVORAO:pathogenIdentification": {"EVORAO:pathogenName": names,
+                   "EVORAO:taxon": {"dcterms:title": "Example name, Viruses"}}}]
+        self.assertEqual(enrichment.collect_labels_for_resolution(source),
+                         {"Example name", "Any virus", "Example name, Viruses"})
+
     def test_offline_coverage_does_not_resolve_or_rewrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             directory = Path(tmp)
