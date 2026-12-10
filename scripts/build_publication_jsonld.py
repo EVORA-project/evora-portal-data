@@ -474,14 +474,49 @@ def mark_unreported_eva_text(record, supplied, changes):
             changes["unreported:" + field] += 1
 
 
-def align_bundle_titles(record, catalogue, changes):
+def eva_kit_member_aliases(graph, catalogue):
+    """Match owner-prefixed kit references to corroborated catalogue identities."""
+    masters = defaultdict(set)
+    references = defaultdict(set)
+    for row in graph:
+        if row.get("search:publisherName") != "European Virus Archive":
+            continue
+        sku = row.get("EVORAO:refSku")
+        if row.get("@type") == "EVORAO:DetectionKit" and isinstance(sku, str) and sku:
+            masters[sku].add(row["@id"])
+        if row.get("@type") != "EVORAO:Bundle":
+            continue
+        prefix, _, owner_sku = row["@id"].rpartition(":")
+        if owner_sku != sku or not re.fullmatch(r"urn:evorao:EVA:[^:]+", prefix):
+            continue
+        for member in as_list(row.get("EVORAO:itemsOfTheBundle")):
+            if not isinstance(member, dict) or member.get("@type") != "EVORAO:DetectionKit":
+                continue
+            member_sku = member.get("EVORAO:refSku")
+            if isinstance(member_sku, str) and member.get("@id") == prefix + ":" + member_sku:
+                references[member_sku].add(member["@id"])
+    aliases = {}
+    for sku, ids in references.items():
+        if len(masters[sku]) == 1:
+            master = next(iter(masters[sku]))
+            if master in ids:
+                aliases.update({alias: master for alias in ids if alias not in catalogue})
+    return aliases
+
+
+def align_bundle_titles(record, catalogue, aliases, changes):
     for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
         if not isinstance(member, dict):
             continue
-        item = catalogue.get(member.get("@id"))
+        identifier = member.get("@id")
+        target = aliases.get(identifier, identifier)
+        item = catalogue.get(target)
         if (item is None or not member.get("EVORAO:refSku") or item.get("EVORAO:refSku") != member["EVORAO:refSku"]
                 or item.get("@type") != member.get("@type")):
             continue
+        if identifier != target:
+            member["@id"] = target
+            changes["bundleKitIdFromCorroboratedCatalogueRecord"] += 1
         current = item.get("dcterms:title")
         if isinstance(current, str) and current.strip() and member.get("dcterms:title") != current:
             member["dcterms:title"] = current
@@ -517,6 +552,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     if generated is None:
         generated = Counter()
     catalogue = {item["@id"]: item for item in portal["@graph"]}
+    aliases = eva_kit_member_aliases(portal["@graph"], catalogue)
     members = collection_members(portal["@graph"])
     supplied = supplied_text_fields(portal["@graph"])
     context = dict(portal["@context"])
@@ -532,7 +568,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                 preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
                 preserve_origin_label(record, changes)
-                align_bundle_titles(record, catalogue, changes)
+                align_bundle_titles(record, catalogue, aliases, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes)

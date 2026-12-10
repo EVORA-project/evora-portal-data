@@ -198,6 +198,24 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("dcterms:description", publication_document({"@context": {}, "@graph": [r]})[
             "@graph"][0]["EVORAO:biologicalMaterialOrigin"])
 
+    def test_kit_alias_requires_unique_corroborated_master(self):
+        def row(owner, sku, typ):
+            return {"@id": f"urn:evorao:EVA:{owner}:{sku}", "@type": "EVORAO:" + typ,
+                    "search:publisherName": "European Virus Archive", "EVORAO:refSku": sku}
+        kit = row("A", "K-1", "DetectionKit")
+        a = row("A", "B-1", "Bundle")
+        b = row("B", "B-2", "Bundle")
+        alias = {**kit, "@id": "urn:evorao:EVA:B:K-1"}
+        a["EVORAO:itemsOfTheBundle"] = [dict(kit)]
+        b["EVORAO:itemsOfTheBundle"] = [dict(alias)]
+        def linked(nodes):
+            output = publication_document({"@context": {}, "@graph": nodes})["@graph"]
+            return next(n for n in output if n["@id"] == b["@id"])["EVORAO:itemsOfTheBundle"][0]["@id"]
+        self.assertEqual(linked([b, a, kit]), kit["@id"])
+        self.assertEqual(linked([kit, b]), alias["@id"])
+        self.assertEqual(linked([kit, a, b, row("C", "K-1", "DetectionKit")]), alias["@id"])
+        self.assertEqual(b["EVORAO:itemsOfTheBundle"][0]["@id"], alias["@id"])
+
     def test_release_scoped_cache_identifiers(self):
         from scripts.ictv_parent_annotations import parent_ids_from_cache
         base = "http://ictv.global/id/MSL41/"
