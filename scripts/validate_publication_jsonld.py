@@ -103,9 +103,10 @@ def write_sku_curation(graph, results, sources, output):
         for item in [row, *(members if isinstance(members, list) else [members])]:
             if not isinstance(item, dict) or not item.get("EVORAO:refSku") or not item.get("@id"):
                 continue
-            if item is not row and item["@id"] in listed:
-                continue
             subject = URIRef(item["@id"])
+            if item is not row and (item["@id"] in listed or
+                    (URIRef(row["@id"]), URIRef(evora + "itemsOfTheBundle"), subject) not in graph):
+                continue
             key = (provider, str(item["EVORAO:refSku"]), "catalogue" if item["@id"] in listed else "bundle_member_only")
             owners[subject].add(key)
             if item["@id"] not in listed:

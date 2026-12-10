@@ -233,7 +233,7 @@ class PublicationTests(unittest.TestCase):
         from scripts.validate_publication_jsonld import write_sku_curation
         owner, member, embedded = URIRef("urn:bundle"), URIRef("urn:member"), BNode()
         data, results = Graph(), Graph()
-        data.add((owner, URIRef("urn:items"), member))
+        data.add((owner, URIRef("https://w3id.org/evorao/itemsOfTheBundle"), member))
         data.add((member, URIRef("urn:metadata"), embedded))
         result = BNode()
         results.add((BNode(), SH.result, result))
@@ -246,6 +246,10 @@ class PublicationTests(unittest.TestCase):
             out = Path(tmp) / "sku-curation.json"
             write_sku_curation(data, results, source, out)
             records = json.loads(out.read_bytes())["records"]
+            # A source alias replaced by a canonical master has no edge in the validated graph.
+            source[0]["EVORAO:itemsOfTheBundle"].append({"@id": "urn:old", "EVORAO:refSku": "Resolved"})
+            write_sku_curation(data, results, source, out)
+            self.assertEqual(json.loads(out.read_bytes())["records"], records)
         self.assertEqual([r["sku"] for r in records], ["Member"])
         self.assertEqual({i["field"] for i in records[0]["issues"]}, {"@id", str(DCTERMS.title)})
 
