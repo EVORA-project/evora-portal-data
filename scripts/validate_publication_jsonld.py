@@ -111,26 +111,53 @@ def write_sku_curation(graph, results, sources, output):
             owners[subject].add(key)
             if item["@id"] not in listed:
                 issues[key].add(("@id", "No full record with this identifier in the snapshot"))
-    by_focus = defaultdict(set)
-    for result in results.objects(None, SH.result):
+    # Keep records without a SKU attributable, including the DCAT catalogue itself.
+    for row in sources:
+        if not row.get("EVORAO:refSku"):
+            owners[URIRef(row["@id"])].add((row.get("search:publisherName", ""), row["@id"], "record_id"))
+
+    by_focus = defaultdict(Counter)
+    for result in set(results.objects(None, SH.result)):
         path = results.value(result, SH.resultPath)
-        if path in fields:
-            component = str(results.value(result, SH.sourceConstraintComponent)).rsplit("#", 1)[-1]
-            by_focus[results.value(result, SH.focusNode)].add((str(path), component))
+        component = str(results.value(result, SH.sourceConstraintComponent)).rsplit("#", 1)[-1]
+        by_focus[results.value(result, SH.focusNode)][(str(path or "@node"), component)] += 1
+    all_issues = defaultdict(Counter)
+    unassigned = Counter()
     for focus, findings in by_focus.items():
         pending = [focus]
         seen = set()
+        keys = set()
         while pending:
             node = pending.pop()
             if node in seen:
                 continue
             seen.add(node)
             if node in owners:
-                for key in owners[node]:
-                    issues[key].update(findings)
+                keys.update(owners[node])
             else:
                 pending.extend(parent for parent, path in graph.subject_predicates(node)
                                if path not in (RDF.type, RDFS.subClassOf, DCAT.dataset))
+        if not keys:
+            unassigned.update(findings)
+        for key in keys:
+            all_issues[key].update(findings)
+            if key[2] != "record_id":
+                selected = {issue for issue in findings if URIRef(issue[0]) in fields}
+                if selected:
+                    issues[key].update(selected)
+
+    def counted(findings):
+        return [{"field": field, "constraint": rule, "results": n}
+                for (field, rule), n in sorted(findings.items())]
+
+    report = {
+        "distinctValidationResults": sum(sum(counts.values()) for counts in by_focus.values()),
+        "counting": "A shared focus can affect multiple records. Each result is counted once per affected record.",
+        "records": [{"source": source, "record": identifier, "scope": scope, "issues": counted(findings)}
+                    for (source, identifier, scope), findings in sorted(all_issues.items())],
+        "unassigned": counted(unassigned),
+    }
+    output.with_name("record-issues.json").write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
     records = [{"source": source, "sku": sku, "scope": scope,
                 "issues": [{"field": field, "constraint": rule} for field, rule in sorted(findings)]}
                for (source, sku, scope), findings in sorted(issues.items())]

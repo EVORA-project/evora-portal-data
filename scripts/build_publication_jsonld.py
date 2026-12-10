@@ -181,6 +181,9 @@ def convert(value, changes):
             raise ValueError(f"Conflicting source values for {key} on {value.get('@id', 'embedded node')}")
         result[key] = mapped
 
+    if result.get("@type") == "EVORAO:GeographicalOrigin" and type(result.get("dcterms:title")) is int:
+        result["dcterms:title"] = str(result["dcterms:title"])
+        changes["geographicalOriginTitleAsText"] += 1
     if result.get("@type") == "EVORAO:Image":
         normalize_eva_image(result)
     elif "EVORAO:Taxonomy" in as_list(result.get("@type")):
@@ -471,7 +474,7 @@ def supplied_text_fields(graph):
         elif isinstance(node, dict):
             identifier = node.get("@id")
             if isinstance(identifier, str):
-                for field in REPORTABLE_TEXT:
+                for field in (*REPORTABLE_TEXT, "dct:description", "dcterms:description"):
                     if field in node:
                         supplied[identifier].add(field)
             pending.extend(value for value in node.values() if isinstance(value, (list, dict)))
@@ -521,11 +524,34 @@ def eva_kit_member_aliases(graph, catalogue):
     return aliases
 
 
-def align_bundle_titles(record, catalogue, aliases, changes):
+def bundle_member_descriptions(graph, catalogue, aliases, supplied):
+    captions = defaultdict(set)
+    for row in graph:
+        if row.get("search:publisherName") != "European Virus Archive" or row.get("@type") != "EVORAO:Bundle":
+            continue
+        for member in as_list(row.get("EVORAO:itemsOfTheBundle")):
+            if not isinstance(member, dict):
+                continue
+            identifier = member.get("@id")
+            if not identifier or identifier in catalogue or identifier in aliases:
+                continue
+            if supplied.get(identifier, set()) & {"dct:description", "dcterms:description"}:
+                continue
+            cls, title = member.get("@type"), member.get("dcterms:title")
+            if isinstance(cls, str) and cls.startswith("EVORAO:") and isinstance(title, str) and title.strip():
+                caption = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cls.split(":", 1)[1])
+                captions[identifier].add(f"{caption.capitalize()} — {title.strip()}")
+    return {identifier: next(iter(texts)) for identifier, texts in captions.items() if len(texts) == 1}
+
+
+def align_bundle_titles(record, catalogue, aliases, descriptions, changes):
     for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
         if not isinstance(member, dict):
             continue
         identifier = member.get("@id")
+        if identifier in descriptions:
+            member["dcterms:description"] = descriptions[identifier]
+            changes["bundleMemberDescriptionFromTypeAndTitle"] += 1
         target = aliases.get(identifier, identifier)
         item = catalogue.get(target)
         if (item is None or not member.get("EVORAO:refSku") or item.get("EVORAO:refSku") != member["EVORAO:refSku"]
@@ -627,6 +653,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     aliases = eva_kit_member_aliases(portal["@graph"], catalogue)
     members = collection_members(portal["@graph"])
     supplied = supplied_text_fields(portal["@graph"])
+    descriptions = bundle_member_descriptions(portal["@graph"], catalogue, aliases, supplied)
     context = dict(portal["@context"])
     for key in URI_LITERALS:
         context[key] = {"@type": "xsd:anyURI"}
@@ -641,7 +668,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             if source.get("search:publisherName") == "European Virus Archive":
                 split_reviewed_scopes(record, taxon_aliases, cache or {}, ncbi_root, changes)
                 preserve_origin_label(record, changes)
-                align_bundle_titles(record, catalogue, aliases, changes)
+                align_bundle_titles(record, catalogue, aliases, descriptions, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root)

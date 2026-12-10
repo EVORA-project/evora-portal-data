@@ -191,7 +191,11 @@ class PublicationTests(unittest.TestCase):
              "EVORAO:biologicalMaterialOrigin": {"@type": "EVORAO:BiologicalMaterialOrigin",
                                                  "dcterms:description": "Natural origin"}, "skos:note": "Original"}
         out = publication_document({"@context": {}, "@graph": [r, item]})["@graph"][0]
-        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, unmatched])
+        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, {**unmatched, "dcterms:description": "Protein — Other"}])
+        other = {**r, "@id": "urn:second", "EVORAO:itemsOfTheBundle": [{**unmatched, "dcterms:description": "Source"}]}
+        rows = publication_document({"@context": {}, "@graph": [r, item, other]})["@graph"]
+        self.assertNotIn("dcterms:description", rows[0]["EVORAO:itemsOfTheBundle"][1])
+        self.assertEqual(rows[2]["EVORAO:itemsOfTheBundle"][0]["dcterms:description"], "Source")
         self.assertEqual(out["skos:note"], "Original\nBiological material origin: Natural origin")
         self.assertNotIn("dcterms:description", out["EVORAO:biologicalMaterialOrigin"])
         r["EVORAO:biologicalMaterialOrigin"]["dcterms:description"] = "Source-specific free text"
@@ -337,12 +341,46 @@ class PublicationTests(unittest.TestCase):
             out = Path(tmp) / "sku-curation.json"
             write_sku_curation(data, results, source, out)
             records = json.loads(out.read_bytes())["records"]
+            complete = json.loads(out.with_name("record-issues.json").read_bytes())
+            self.assertEqual(complete["distinctValidationResults"], 1)
+            self.assertEqual(complete["unassigned"], [])
+            self.assertEqual(complete["records"][0]["record"], "Member")
             # A source alias replaced by a canonical master has no edge in the validated graph.
             source[0]["EVORAO:itemsOfTheBundle"].append({"@id": "urn:old", "EVORAO:refSku": "Resolved"})
             write_sku_curation(data, results, source, out)
             self.assertEqual(json.loads(out.read_bytes())["records"], records)
         self.assertEqual([r["sku"] for r in records], ["Member"])
         self.assertEqual({i["field"] for i in records[0]["issues"]}, {"@id", str(DCTERMS.title)})
+
+    def test_all_shacl_results_include_shared_and_unassigned_findings(self):
+        from rdflib import BNode, Graph, SH, URIRef
+        from scripts.validate_publication_jsonld import write_sku_curation
+        data, results = Graph(), Graph()
+        shared, orphan, report = BNode(), BNode(), BNode()
+        field = URIRef("urn:custom-field")
+        sources = [{"@id": "urn:first", "EVORAO:refSku": "First"}, {"@id": "urn:second"}]
+        for row in sources:
+            data.add((URIRef(row["@id"]), field, shared))
+        for focus in [shared, orphan]:
+            result = BNode()
+            results.add((report, SH.result, result))
+            results.add((result, SH.focusNode, focus))
+            results.add((result, SH.resultPath, field))
+            results.add((result, SH.sourceConstraintComponent, SH.ClassConstraintComponent))
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "sku-curation.json"
+            write_sku_curation(data, results, sources, out)
+            complete = json.loads(out.with_name("record-issues.json").read_bytes())
+            self.assertEqual(complete["distinctValidationResults"], 2)
+            self.assertEqual({r["record"] for r in complete["records"]}, {"First", "urn:second"})
+            self.assertEqual(complete["unassigned"], [{"field": str(field), "constraint": "ClassConstraintComponent", "results": 1}])
+
+    def test_locality_titles_preserve_source_text_and_serialize_numbers(self):
+        row = {"@id": "urn:test", "@type": "EVORAO:Service", "EVORAO:suspectedEpidemiologicalOrigin": [
+            {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": title} for title in ("Locality", 2000, "0030")]}
+        result = publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
+        self.assertEqual([x["dcterms:title"] for x in result["EVORAO:suspectedEpidemiologicalOrigin"]],
+                         ["Locality", "2000", "0030"])
 
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
