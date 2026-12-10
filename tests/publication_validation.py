@@ -290,10 +290,17 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "genericViralService")
         self.assertEqual(pid["EVORAO:pathogenName"]["dcterms:title"], "Any virus")
         text = "Pathogen agnostic / trophism to model organ"
-        pid = declaration(text, text)
-        self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "pathogenIndependentService")
-        self.assertFalse(pid)
-        self.assertIn(text, record["skos:note"])
+        for name in (text, "Pathogen agnostic"):
+            for taxon in ("", "Viruses", name):
+                pid = declaration(name, taxon)
+                self.assertEqual(normalize_service_scope(pid, record, "skos:note"), "genericViralService")
+                self.assertEqual(pid["EVORAO:pathogenName"]["dcterms:title"], "Any virus")
+                self.assertEqual(pid["EVORAO:taxon"]["dcterms:title"], "Viruses")
+                self.assertEqual(pid["EVORAO:pathogenType"], "Virus")
+                self.assertEqual(record["skos:note"].splitlines().count("ERINHA scope: " + name), 1)
+        conflicting = declaration(text)
+        conflicting["EVORAO:pathogenType"] = "Bacterium"
+        self.assertIsNone(normalize_service_scope(conflicting, record, "skos:note"))
         for untouched in (declaration("", ""), declaration("Unresolved name"),
                           declaration("Different respiratory viruses", "Specific declared taxon")):
             before = copy.deepcopy(untouched)

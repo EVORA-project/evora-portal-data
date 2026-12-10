@@ -410,8 +410,6 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
         status = normalize_service_scope(identification, record, "skos:note")
         if status:
             changes[status] += 1
-            if not identification:
-                del record["EVORAO:pathogenIdentification"]
     if source == "FAIRsharing":
         for org in as_list(record.get("EVORAO:provider")):
             if isinstance(org, dict) and org.get("@type") == "EVORAO:ResearchInfrastructure":

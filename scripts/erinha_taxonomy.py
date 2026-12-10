@@ -21,29 +21,23 @@ def normalize_service_scope(pid, record, note_key):
         return None
     value = " ".join(raw.split()).casefold()
     collection = re.fullmatch(r"(?:access to (?:the )?)?(?:national )?collection of (?:pathogenic )?viruses(?: \([a-z0-9 -]+\))?", value)
-    if value == "pathogen agnostic / trophism to model organ":
-        # The source explicitly describes pathogen-independent applicability.
-        # Its service still requires curation under the strict release shape.
-        if declared == "Viruses" or set(pid) - {"@type", "EVORAO:pathogenName", "EVORAO:taxon"}:
-            return None
-        status = "pathogenIndependentService"
-    elif value in {"any virus", "different respiratory viruses"} or collection or (not value and declared == "Viruses"):
-        if pid.get("EVORAO:pathogenType") not in (None, "Virus"):
-            return None
-        status = "genericViralService"
-    else:
+    agnostic = value in {"pathogen agnostic", "pathogen agnostic / trophism to model organ"}
+    generic_names = {"any virus", "different respiratory viruses"}
+    if not (agnostic or collection or value in generic_names or (not value and declared == "Viruses")):
         return None
-    if collection or status == "pathogenIndependentService":
+    if pid.get("EVORAO:pathogenType") not in (None, "Virus"):
+        return None
+    if collection or agnostic:
         note = record.get(note_key, "")
         if not isinstance(note, str):
             return None
         caption = "ERINHA scope: " + raw
-        record[note_key] = note + "\n" + caption if note else caption
-    if status == "pathogenIndependentService":
-        pid.clear()
-    else:
-        pid["EVORAO:pathogenName"] = {"@type": "EVORAO:VirusName",
-                                     "dcterms:title": "Any virus" if collection or not value else raw}
-        pid["EVORAO:taxon"] = {"@type": "EVORAO:Taxon", "dcterms:title": "Viruses"}
-        pid["EVORAO:pathogenType"] = "Virus"
-    return status
+        if caption not in note.splitlines():
+            record[note_key] = note + "\n" + caption if note else caption
+    pid["EVORAO:pathogenName"] = {
+        "@type": "EVORAO:VirusName",
+        "dcterms:title": "Any virus" if agnostic or collection or not value else raw,
+    }
+    pid["EVORAO:taxon"] = {"@type": "EVORAO:Taxon", "dcterms:title": "Viruses"}
+    pid["EVORAO:pathogenType"] = "Virus"
+    return "genericViralService"
