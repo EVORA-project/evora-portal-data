@@ -237,6 +237,36 @@ class PublicationTests(unittest.TestCase):
         cache["Viruses"]["_evora_target"] = {"label": "Other", "iri": "urn:other"}
         self.assertNotIn("EVORAO:taxonomicId", target("Viruses", cache))
 
+    def test_named_and_general_scope_use_source_labels_not_list_position(self):
+        names = [{"@type": "EVORAO:VirusName", "dcterms:title": label}
+                 for label in ("Any virus", "Escherichia virus MS2")]
+        taxon = {"@type": "EVORAO:Taxon", "dcterms:title": "Escherichia virus MS2, Viruses"}
+        pid = {"@type": "EVORAO:PathogenIdentification", "EVORAO:pathogenType": "Virus",
+               "EVORAO:pathogenName": names, "EVORAO:taxon": taxon, "EVORAO:hostType": "Shared source text"}
+        root = {"label": "Viruses", "iri": "http://purl.obolibrary.org/obo/NCBITaxon_10239"}
+        cache = {"Viruses": {"status": "current", "current": root}}
+        row = {"@id": "urn:fixture", "@type": "EVORAO:Bundle", "search:publisherName": "European Virus Archive",
+               "EVORAO:pathogenIdentification": pid, "skos:note": "Original note"}
+        def build():
+            return publication_document({"@context": {}, "@graph": [row]}, cache=cache)["@graph"][0]
+        record = build()
+        general, named = record["EVORAO:pathogenIdentification"]
+        self.assertEqual(general["EVORAO:taxon"]["EVORAO:taxonomicId"], "NCBITaxon:10239")
+        self.assertNotIn("EVORAO:taxonomy", general["EVORAO:taxon"])
+        self.assertEqual(named["EVORAO:taxon"]["dcterms:title"], "Emesvirus zinderi")
+        self.assertEqual(named["EVORAO:taxon"]["EVORAO:taxonomicId"], "ICTV19991070")
+        self.assertEqual(named["EVORAO:taxon"]["EVORAO:taxonomy"]["dcat:version"], "MSL41")
+        self.assertEqual(named["EVORAO:pathogenName"], names[1])
+        self.assertNotIn("EVORAO:hostType", named)
+        self.assertNotIn("EVORAO:hostType", general)
+        self.assertIn("Original note", record["skos:note"])
+        self.assertIn("Shared source text", record["skos:note"])
+        cache["Escherichia virus MS2"] = {"current": {"ictv_id": "Conflicting"}}
+        self.assertEqual(build()["EVORAO:pathogenIdentification"], pid)
+        del cache["Escherichia virus MS2"]
+        taxon["dcterms:title"] = "One, Other"
+        self.assertEqual(build()["EVORAO:pathogenIdentification"], pid)
+
     def test_release_scoped_cache_identifiers(self):
         from scripts.ictv_parent_annotations import parent_ids_from_cache
         base = "http://ictv.global/id/MSL41/"

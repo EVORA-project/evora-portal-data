@@ -18,6 +18,8 @@ class ICTVCacheTests(unittest.TestCase):
                    "EVORAO:taxon": {"dcterms:title": "Example name, Viruses"}}}]
         self.assertEqual(enrichment.collect_labels_for_resolution(source),
                          {"Example name", "Any virus", "Example name, Viruses"})
+        source[0]["search:publisherName"] = "European Virus Archive"
+        self.assertEqual(enrichment.collect_labels_for_resolution(source), {"Example name", "Any virus", "Viruses"})
 
     def test_offline_coverage_does_not_resolve_or_rewrite(self):
         with tempfile.TemporaryDirectory() as tmp:

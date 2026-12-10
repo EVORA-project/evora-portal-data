@@ -551,9 +551,63 @@ def preserve_origin_label(record, changes):
         changes["originCaptionPreservedInNote"] += 1
 
 
+def split_reviewed_scopes(record, aliases, cache, ncbi_root, changes):
+    """Represent EVA's independently declared general and named taxonomic scopes."""
+    pid = record.get("EVORAO:pathogenIdentification")
+    allowed = {"@type", "EVORAO:pathogenName", "EVORAO:taxon", "EVORAO:pathogenType", "EVORAO:hostType"}
+    if (not ncbi_root or not isinstance(pid, dict) or set(pid) - allowed
+            or pid.get("@type") != "EVORAO:PathogenIdentification" or pid.get("EVORAO:pathogenType") != "Virus"):
+        return
+    names, taxon = pid.get("EVORAO:pathogenName"), pid.get("EVORAO:taxon")
+    if (not isinstance(names, list) or len(names) != 2 or not isinstance(taxon, dict)
+            or set(taxon) != {"@type", "dcterms:title"} or taxon["@type"] != "EVORAO:Taxon"
+            or not isinstance(taxon["dcterms:title"], str)):
+        return
+    if not all(isinstance(n, dict) and isinstance(n.get("dcterms:title"), str) for n in names):
+        return
+    labels = [n["dcterms:title"] for n in names]
+    specific = [label for label in labels if label in aliases]
+    if labels.count("Any virus") != 1 or len(specific) != 1:
+        return
+    original = specific[0]
+    terms = [v.strip() for v in taxon["dcterms:title"].split(",")]
+    if sorted(terms) != sorted([original, "Viruses"]):
+        return
+    entry = aliases[original]
+    row = cache.get(original)
+    if isinstance(row, dict):
+        live = row.get("_evora_target") or row.get("current") or row.get("final")
+        if live:
+            if (not isinstance(live, dict) or live.get("ictv_id") != entry["ictv_id"]
+                    or not isinstance(live.get("msl"), str) or not re.fullmatch(r"MSL[0-9]+(?:[.]v[0-9]+)?", live["msl"])
+                    or not live.get("label") or live.get("is_obsolete")
+                    or live.get("iri") != f"http://ictv.global/id/{live['msl']}/{live['ictv_id']}"):
+                return
+            entry = live
+    note = record.get("skos:note", "")
+    shared_host = pid.get("EVORAO:hostType", "")
+    if not isinstance(note, str) or not isinstance(shared_host, str):
+        return
+    release = {"@type": "EVORAO:Taxonomy", "dcterms:title": "ICTV", "dcat:version": entry["msl"],
+               "EVORAO:versionDataProvider": {"@type": "EVORAO:DataProvider", "dcterms:title": "ICTV via OLS4"}}
+    primary = {"@type": "EVORAO:Taxon", "dcterms:title": entry["label"], "EVORAO:taxonomicId": entry["ictv_id"],
+               "EVORAO:iri": entry["iri"], "EVORAO:taxonomy": convert(release, changes)}
+    general = {"@type": "EVORAO:Taxon", "dcterms:title": "Viruses", "EVORAO:taxonomicId": ncbi_root}
+    record["EVORAO:pathogenIdentification"] = [
+        {"@type": pid["@type"], "EVORAO:pathogenType": "Virus", "EVORAO:pathogenName": name,
+         "EVORAO:taxon": general if label == "Any virus" else primary}
+        for name, label in zip(names, labels)]
+    if shared_host:
+        caption = "Host type supplied for the combined source entry: " + shared_host
+        record["skos:note"] = note + "\n" + caption if note else caption
+    changes["separateNamedAndGeneralTaxonScopes"] += 1
+
+
 def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
     ncbi_root = verified_viruses_root(cache or {})
+    aliases_file = Path(__file__).parent / "eva-data" / "verified-taxon-aliases.json"
+    taxon_aliases = json.loads(aliases_file.read_bytes())
     classes, genera = supplied_classes(portal["@graph"], parent_ids)
     eva_types = sorted({"https://w3id.org/evorao/" + value.split(":", 1)[1]
                         for record in portal["@graph"] if record.get("search:publisherName") == "European Virus Archive"
@@ -578,6 +632,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             if source.get("search:publisherName") == "FAIRsharing":
                 preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
+                split_reviewed_scopes(record, taxon_aliases, cache or {}, ncbi_root, changes)
                 preserve_origin_label(record, changes)
                 align_bundle_titles(record, catalogue, aliases, changes)
                 describe_eva_feed(record, eva_types)

@@ -108,9 +108,11 @@ def collect_labels_for_resolution(graph) -> Set[str]:
 
         tax = pid.get("EVORAO:taxon")
         if isinstance(tax, dict):
-            t = tax.get("dcterms:title") or tax.get("dct:title")
-            if t:
-                labels.add(str(t).strip())
+            title = tax.get("dcterms:title") or tax.get("dct:title")
+            if isinstance(title, str):
+                # EVA's taxonomy form uses commas between independent references.
+                terms = title.split(",") if node.get("search:publisherName") == "European Virus Archive" else [title]
+                labels.update(term.strip() for term in terms if term.strip())
 
     return labels
 
