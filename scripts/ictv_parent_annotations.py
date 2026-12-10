@@ -3,6 +3,7 @@ import argparse
 from collections import defaultdict
 import json
 import os
+import re
 from pathlib import Path
 import tempfile
 import time
@@ -30,6 +31,26 @@ def index_terms(cache):
         for iri, term in entries.items():
             if all(isinstance(term.get(k), str) and term[k] for k in ("label", "ictv_id")):
                 terms[version, iri].add((term["label"], term["ictv_id"]))
+    # In the ICTV ontology these release-scoped IRIs contain the stable ICTV
+    # identifier. Verify the convention against explicit annotations for the
+    # same namespace and MSL before reading it from an existing parent link.
+    iri_pattern = re.compile(r"(https?://ictv[.]global/id/(MSL[0-9]+(?:[.]v[0-9]+)?)/)(ICTV[0-9]+)")
+    conventions = defaultdict(set)
+    for (version, iri), annotations in terms.items():
+        match = iri_pattern.fullmatch(iri)
+        if match and match[2] == version:
+            conventions[match[1]].update(identifier == match[3] for _, identifier in annotations)
+    labels = defaultdict(set)
+    for (version, _, _), links in parents.items():
+        for iri, label in links:
+            if isinstance(iri, str) and isinstance(label, str) and label:
+                labels[version, iri].add(label)
+    for (version, iri), parent_labels in labels.items():
+        if (version, iri) in terms or len(parent_labels) != 1:
+            continue
+        match = iri_pattern.fullmatch(iri)
+        if match and match[2] == version and conventions[match[1]] == {True}:
+            terms[version, iri].add((next(iter(parent_labels)), match[3]))
     return terms, parents
 
 

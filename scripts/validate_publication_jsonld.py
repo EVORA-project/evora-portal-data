@@ -87,6 +87,56 @@ def missing_report(graph, sources, shapes, hierarchy, output):
     return dict(totals.most_common())
 
 
+def write_sku_curation(graph, results, sources, output):
+    """Attribute bibliographic/administrative findings to the nearest source SKU."""
+    evora = "https://w3id.org/evorao/"
+    fields = {DCTERMS.title, DCTERMS.description, DCTERMS.identifier, DCTERMS.source, DCTERMS.publisher,
+              DCTERMS.license, DCAT.theme, DCAT.keyword, FOAF.name, FOAF.homepage}
+    fields.update(URIRef(evora + key) for key in ("doi", "refSku", "collection", "collectionDataProvider",
+                                                  "keywords", "provider", "alternateName", "previouslyKnownAs"))
+    owners = defaultdict(set)
+    listed = {row["@id"] for row in sources}
+    issues = defaultdict(set)
+    for row in sources:
+        provider = row.get("search:publisherName", "")
+        members = row.get("EVORAO:itemsOfTheBundle", [])
+        for item in [row, *(members if isinstance(members, list) else [members])]:
+            if not isinstance(item, dict) or not item.get("EVORAO:refSku") or not item.get("@id"):
+                continue
+            if item is not row and item["@id"] in listed:
+                continue
+            subject = URIRef(item["@id"])
+            key = (provider, str(item["EVORAO:refSku"]), "catalogue" if item["@id"] in listed else "bundle_member_only")
+            owners[subject].add(key)
+            if item["@id"] not in listed:
+                issues[key].add(("@id", "No full record with this identifier in the snapshot"))
+    by_focus = defaultdict(set)
+    for result in results.objects(None, SH.result):
+        path = results.value(result, SH.resultPath)
+        if path in fields:
+            component = str(results.value(result, SH.sourceConstraintComponent)).rsplit("#", 1)[-1]
+            by_focus[results.value(result, SH.focusNode)].add((str(path), component))
+    for focus, findings in by_focus.items():
+        pending = [focus]
+        seen = set()
+        while pending:
+            node = pending.pop()
+            if node in seen:
+                continue
+            seen.add(node)
+            if node in owners:
+                for key in owners[node]:
+                    issues[key].update(findings)
+            else:
+                pending.extend(parent for parent, path in graph.subject_predicates(node)
+                               if path not in (RDF.type, RDFS.subClassOf, DCAT.dataset))
+    records = [{"source": source, "sku": sku, "scope": scope,
+                "issues": [{"field": field, "constraint": rule} for field, rule in sorted(findings)]}
+               for (source, sku, scope), findings in sorted(issues.items())]
+    output.write_text(json.dumps({"scope": "Bibliographic and administrative fields; bundle member identity",
+                                  "records": records}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
 def check(source, candidate, model_dir, report_dir):
     report_dir.mkdir(parents=True, exist_ok=True)
     for filename, checksum in RELEASE.items():
@@ -121,6 +171,7 @@ def check(source, candidate, model_dir, report_dir):
                                     abort_on_first=False, inplace=True)
     if not isinstance(results, Graph):
         raise RuntimeError(str(results))
+    write_sku_curation(graph, results, sources, report_dir / "sku-curation.json")
     counts = Counter()
     for result in set(results.objects(None, SH.result)):
         shape = results.value(result, SH.sourceShape)

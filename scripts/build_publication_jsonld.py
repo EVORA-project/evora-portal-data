@@ -474,6 +474,38 @@ def mark_unreported_eva_text(record, supplied, changes):
             changes["unreported:" + field] += 1
 
 
+def align_bundle_titles(record, catalogue, changes):
+    for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
+        if not isinstance(member, dict):
+            continue
+        item = catalogue.get(member.get("@id"))
+        if (item is None or not member.get("EVORAO:refSku") or item.get("EVORAO:refSku") != member["EVORAO:refSku"]
+                or item.get("@type") != member.get("@type")):
+            continue
+        current = item.get("dcterms:title")
+        if isinstance(current, str) and current.strip() and member.get("dcterms:title") != current:
+            member["dcterms:title"] = current
+            changes["bundleTitleFromSameCatalogueRecord"] += 1
+
+
+def preserve_origin_label(record, changes):
+    origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
+    if len(origins) != 1 or not isinstance(origins[0], dict) or origins[0].get("@type") != "EVORAO:BiologicalMaterialOrigin":
+        return
+    origin = origins[0]
+    label = origin.get("dcterms:description")
+    note = record.get("skos:note", "")
+    if not isinstance(label, str) or not isinstance(note, str):
+        return
+    # The EVA export uses these short category captions on the origin object.
+    # Preserve the exact caption on its owner without deriving any new facts.
+    if re.fullmatch(r"(?:natural|synthetic) origin(?:\s*[,;/+&|-]\s*(?:natural|synthetic) origin)?", label, re.I):
+        caption = "Biological material origin: " + label
+        record["skos:note"] = note + "\n" + caption if note else caption
+        del origin["dcterms:description"]
+        changes["originCaptionPreservedInNote"] += 1
+
+
 def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
     classes, genera = supplied_classes(portal["@graph"], parent_ids)
@@ -484,6 +516,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
         changes = Counter()
     if generated is None:
         generated = Counter()
+    catalogue = {item["@id"]: item for item in portal["@graph"]}
     members = collection_members(portal["@graph"])
     supplied = supplied_text_fields(portal["@graph"])
     context = dict(portal["@context"])
@@ -498,6 +531,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             if source.get("search:publisherName") == "FAIRsharing":
                 preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
+                preserve_origin_label(record, changes)
+                align_bundle_titles(record, catalogue, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes)

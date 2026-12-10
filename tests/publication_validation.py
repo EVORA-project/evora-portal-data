@@ -183,6 +183,54 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(storage, out[5])
         self.assertNotIn(titer, source[0])
 
+    def test_caption_and_exact_member_identity(self):
+        item = {"@id": "urn:item", "@type": "EVORAO:Protein", "EVORAO:refSku": "X", "dcterms:title": "Current"}
+        unmatched = {**item, "@id": "urn:other", "dcterms:title": "Other"}
+        r = {"@id": "urn:b", "@type": "EVORAO:Bundle", "search:publisherName": "European Virus Archive",
+             "EVORAO:itemsOfTheBundle": [{**item, "dcterms:title": "Old"}, unmatched],
+             "EVORAO:biologicalMaterialOrigin": {"@type": "EVORAO:BiologicalMaterialOrigin",
+                                                 "dcterms:description": "Natural origin"}, "skos:note": "Original"}
+        out = publication_document({"@context": {}, "@graph": [r, item]})["@graph"][0]
+        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, unmatched])
+        self.assertEqual(out["skos:note"], "Original\nBiological material origin: Natural origin")
+        self.assertNotIn("dcterms:description", out["EVORAO:biologicalMaterialOrigin"])
+        r["EVORAO:biologicalMaterialOrigin"]["dcterms:description"] = "Source-specific free text"
+        self.assertIn("dcterms:description", publication_document({"@context": {}, "@graph": [r]})[
+            "@graph"][0]["EVORAO:biologicalMaterialOrigin"])
+
+    def test_release_scoped_cache_identifiers(self):
+        from scripts.ictv_parent_annotations import parent_ids_from_cache
+        base = "http://ictv.global/id/MSL41/"
+        entry = {"msl": "MSL41", "iri": base + "ICTV100", "label": "Child", "ictv_id": "ICTV100",
+                 "direct_parent_iri": base + "ICTV200", "direct_parent_label": "Parent"}
+        def lookup(entry):
+            return parent_ids_from_cache({"item": {"current": entry}})
+        self.assertEqual(lookup(entry), {("MSL41", "ICTV100", "Child", "Parent"): "ICTV200"})
+        self.assertEqual(lookup({**entry, "ictv_id": "other"}), {})
+        self.assertEqual(lookup({**entry, "direct_parent_iri": base.replace("MSL41", "MSL40") + "ICTV200"}), {})
+
+    def test_curation_assigns_embedded_errors_to_the_member_sku(self):
+        from rdflib import BNode, Graph, SH, URIRef
+        from rdflib.namespace import DCTERMS
+        from scripts.validate_publication_jsonld import write_sku_curation
+        owner, member, embedded = URIRef("urn:bundle"), URIRef("urn:member"), BNode()
+        data, results = Graph(), Graph()
+        data.add((owner, URIRef("urn:items"), member))
+        data.add((member, URIRef("urn:metadata"), embedded))
+        result = BNode()
+        results.add((BNode(), SH.result, result))
+        results.add((result, SH.focusNode, embedded))
+        results.add((result, SH.resultPath, DCTERMS.title))
+        results.add((result, SH.sourceConstraintComponent, SH.MinCountConstraintComponent))
+        source = [{"@id": str(owner), "EVORAO:refSku": "Bundle", "search:publisherName": "Test",
+                   "EVORAO:itemsOfTheBundle": [{"@id": str(member), "EVORAO:refSku": "Member"}]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "sku-curation.json"
+            write_sku_curation(data, results, source, out)
+            records = json.loads(out.read_bytes())["records"]
+        self.assertEqual([r["sku"] for r in records], ["Member"])
+        self.assertEqual({i["field"] for i in records[0]["issues"]}, {"@id", str(DCTERMS.title)})
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}
