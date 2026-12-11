@@ -191,7 +191,8 @@ class PublicationTests(unittest.TestCase):
              "EVORAO:biologicalMaterialOrigin": {"@type": "EVORAO:BiologicalMaterialOrigin",
                                                  "dcterms:description": "Natural origin"}, "skos:note": "Original"}
         out = publication_document({"@context": {}, "@graph": [r, item]})["@graph"][0]
-        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, {**unmatched, "dcterms:description": "Protein — Other"}])
+        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, {**unmatched, "dcterms:description": "Protein — Other",
+            "EVORAO:shippingConditions": "Not reported", "EVORAO:storageConditions": "Not reported"}])
         other = {**r, "@id": "urn:second", "EVORAO:itemsOfTheBundle": [{**unmatched, "dcterms:description": "Source"}]}
         rows = publication_document({"@context": {}, "@graph": [r, item, other]})["@graph"]
         self.assertNotIn("dcterms:description", rows[0]["EVORAO:itemsOfTheBundle"][1])
@@ -385,6 +386,36 @@ class PublicationTests(unittest.TestCase):
         row[field] = {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": "Australia, 2000"}
         single = publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
         self.assertEqual(single[field], row[field])
+
+    def test_source_literal_representation_preserves_existing_values(self):
+        field = "EVORAO:iataClassification"
+        label = "  Example label  "
+        structured = {"@type": "EVORAO:IataClassification", "dcterms:title": "Example"}
+        rows = [{"@id": f"urn:{i}", "@type": "EVORAO:Product", field: v}
+                for i, v in enumerate([label, structured, [label, structured], ""])]
+        rows.append({"@id": "urn:missing", "@type": "EVORAO:Product", "EVORAO:passage": [0, "003", True], "EVORAO:relatedPdb": "Example"})
+        out = publication_document({"@context": {}, "@graph": rows})["@graph"]
+        self.assertEqual(out[0][field], {**structured, "dcterms:title": label})
+        self.assertEqual(out[1][field], structured)
+        self.assertEqual(out[2][field], [out[0][field], structured])
+        self.assertEqual(out[3][field], "")
+        self.assertNotIn(field, out[4])
+        self.assertEqual(out[4]["EVORAO:relatedPdb"], {"@type": "EVORAO:PdbReference", "dcterms:title": "Example"})
+        self.assertEqual(out[4]["EVORAO:passage"], ["0", "003", True])
+
+    def test_collection_fields_move_only_to_one_unambiguous_part(self):
+        country, date = "EVORAO:countryOfCollection", "EVORAO:collectionDate"
+        rel = "EVORAO:biologicalPartOrigin"
+        origin = "EVORAO:biologicalMaterialOrigin"
+        natural = {"@type": "EVORAO:NaturalPartOrigin"}
+        row = {"@id": "urn:1", "@type": "EVORAO:Virus", country: "Example", date: "2014-12-11",
+               origin: {rel: natural}}
+        other = {**row, "@id": "urn:2", origin: {rel: [natural, natural]}}
+        one, many = publication_document({"@context": {}, "@graph": [row, other]})["@graph"]
+        self.assertEqual(one[origin][rel][country]["dcterms:title"], "Example")
+        self.assertEqual(one[origin][rel][date]["@value"], "2014-12-11T00:00:00")
+        self.assertNotIn(country, one)
+        self.assertEqual(many[country], row[country])
 
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",

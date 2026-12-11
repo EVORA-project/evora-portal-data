@@ -157,6 +157,36 @@ def collection_datetime(value, changes):
     return {"@value": value, "@type": "xsd:dateTime"}
 
 
+# Every release shape declaring these predicates expects an xsd:string.
+# JSON numbers sometimes arrive in otherwise textual source fields.
+STRING_PROPERTIES = frozenset("EVORAO:" + name for name in (
+    "accessionNumber", "genotype", "isolate", "isolationConditions", "passage",
+    "serotype", "strain", "subspecies", "titer",
+))
+
+
+def textual_literal(value, changes):
+    if isinstance(value, list):
+        return [textual_literal(item, changes) for item in value]
+    if type(value) in (int, float):
+        changes["numericSourceLiteralAsText"] += 1
+        return str(value)
+    return value
+
+
+LABELLED_REFERENCES = {
+    "EVORAO:iataClassification": "EVORAO:IataClassification",
+    "EVORAO:relatedPdb": "EVORAO:PdbReference",
+}
+
+
+def labelled_reference(label, cls, changes):
+    if isinstance(label, str) and label.strip():
+        changes["sourceLabelAsReference:" + cls] += 1
+        return {"@type": cls, "dcterms:title": label}
+    return label
+
+
 def convert(value, changes):
     if isinstance(value, list):
         return [convert(item, changes) for item in value]
@@ -170,6 +200,12 @@ def convert(value, changes):
         if key in URI_LITERALS and isinstance(item, dict) and set(item) == {"@id"}:
             item = item["@id"]
         mapped = convert(item, changes)
+        if key in STRING_PROPERTIES:
+            mapped = textual_literal(mapped, changes)
+        if key in LABELLED_REFERENCES:
+            cls = LABELLED_REFERENCES[key]
+            mapped = ([labelled_reference(v, cls, changes) for v in mapped]
+                      if isinstance(mapped, list) else labelled_reference(mapped, cls, changes))
         if key == "EVORAO:letterOfAuthority" and isinstance(mapped, str):
             canonical = AUTHORITY_LABELS.get(" ".join(mapped.split()).casefold())
             if canonical is not None and canonical != mapped:
@@ -184,6 +220,8 @@ def convert(value, changes):
     if result.get("@type") == "EVORAO:GeographicalOrigin" and type(result.get("dcterms:title")) is int:
         result["dcterms:title"] = str(result["dcterms:title"])
         changes["geographicalOriginTitleAsText"] += 1
+    if result.get("@type") == "EVORAO:IsolationHost" and "dcterms:title" in result:
+        result["dcterms:title"] = textual_literal(result["dcterms:title"], changes)
     if result.get("@type") == "EVORAO:Image":
         normalize_eva_image(result)
     elif "EVORAO:Taxonomy" in as_list(result.get("@type")):
@@ -334,7 +372,14 @@ def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=Non
         inner = natural[0].get(field)
         if field == "EVORAO:countryOfCollection" and isinstance(inner, dict):
             inner = inner.get("dcterms:title")
-        if isinstance(outer, str) and outer.strip() and outer == inner:
+        if (field not in natural[0] and len(parts) == 1 and isinstance(outer, str) and outer.strip()):
+            if field == "EVORAO:collectionDate" and not isinstance(collection_datetime(outer, Counter()), dict):
+                continue
+            natural[0][field] = ({"@type": "EVORAO:Country", "dcterms:title": outer}
+                                 if field == "EVORAO:countryOfCollection" else outer)
+            del record[field]
+            changes["collectionFieldOnSingleNaturalPart:" + field] += 1
+        elif isinstance(outer, str) and outer.strip() and outer == inner:
             del record[field]
             changes["duplicateOriginFieldRemoved:" + field] += 1
 
@@ -459,7 +504,7 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
 NOT_REPORTED = "Not reported"
 STORAGE_CLASSES = {"EVORAO:Antibody", "EVORAO:Hybridoma", "EVORAO:Protein", "EVORAO:Bundle",
                    "EVORAO:DetectionKit", "EVORAO:NucleicAcid", "EVORAO:Virus"}
-REPORTABLE_TEXT = ("EVORAO:storageConditions", "EVORAO:titer")
+REPORTABLE_TEXT = ("EVORAO:storageConditions", "EVORAO:shippingConditions", "EVORAO:titer")
 
 
 def supplied_text_fields(graph):
@@ -485,7 +530,7 @@ def mark_unreported_eva_text(record, supplied, changes):
     classes = set(as_list(record.get("@type")))
     fields = []
     if classes & STORAGE_CLASSES:
-        fields.append("EVORAO:storageConditions")
+        fields.extend(("EVORAO:storageConditions", "EVORAO:shippingConditions"))
     if "EVORAO:Virus" in classes:
         fields.append("EVORAO:titer")
     for field in fields:
@@ -671,6 +716,10 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                 align_bundle_titles(record, catalogue, aliases, descriptions, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
+                for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
+                    if (isinstance(member, dict) and member.get("EVORAO:refSku") and member.get("@id")
+                            and member["@id"] not in catalogue):
+                        mark_unreported_eva_text(member, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root)
             for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin")):
                 if isinstance(origin, dict):
@@ -712,7 +761,7 @@ if __name__ == "__main__":
         audit["missingTextConvention"] = {
             "literal": NOT_REPORTED, "fields": list(REPORTABLE_TEXT),
             "meaning": "No assertion found for this EVA catalogue record in the merged source. Treat as missing data.",
-            "scope": "Required text on top-level EVA records only. Embedded bundle descriptions are excluded."}
+            "scope": "Required text on EVA catalogue records and identified bundle-only members."}
     if changes["collectionDateFromCalendarDay"]:
         audit["collectionDatePrecision"] = "Source calendar days are encoded at 00:00:00 without a timezone. The source supplies day precision."
     evidence.with_name("source-reconciliation.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")
