@@ -377,10 +377,14 @@ class PublicationTests(unittest.TestCase):
 
     def test_locality_titles_preserve_source_text_and_serialize_numbers(self):
         row = {"@id": "urn:test", "@type": "EVORAO:Service", "EVORAO:suspectedEpidemiologicalOrigin": [
-            {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": title} for title in ("Locality", 2000, "0030")]}
+            {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": title} for title in ("City, Region", "Other locality", 2000, "0030")]}
         result = publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
         self.assertEqual([x["dcterms:title"] for x in result["EVORAO:suspectedEpidemiologicalOrigin"]],
-                         ["Locality", "2000", "0030"])
+                         ["City, Region", "Other locality", "2000", "0030"])
+        field = "EVORAO:suspectedEpidemiologicalOrigin"
+        row[field] = {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": "Australia, 2000"}
+        single = publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
+        self.assertEqual(single[field], row[field])
 
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",

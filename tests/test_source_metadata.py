@@ -2,7 +2,9 @@ import copy
 import importlib.util
 import json
 from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -28,6 +30,25 @@ def sample_collection():
             "name": "Example virology resource", "description": "Resource description", "homepage": "https://example.org/resource",
         }}}}},
     }
+
+
+class EvaMergeTests(unittest.TestCase):
+    def test_merge_preserves_separate_origins_and_commas_within_titles(self):
+        field = "EVORAO:suspectedEpidemiologicalOrigin"
+        origin = {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": "City, Region"}
+        second = {**origin, "dcterms:title": "Other locality"}
+        rows = [{"@id": "urn:one-origin", field: origin},
+                {"@id": "urn:multiple-origins", field: [origin, second]}]
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            for number, row in enumerate(rows, start=1):
+                (directory / f"eva_p{number}.jsonld").write_text(
+                    json.dumps({"@context": {}, "@graph": [row]}), encoding="utf-8")
+            output = directory / "merged.jsonld"
+            with patch.object(eva, "PAGES_DIR", directory), patch.object(eva, "MERGED_PATH", output):
+                self.assertEqual(eva.main(), 0)
+            merged = json.loads(output.read_bytes())["@graph"]
+        self.assertEqual([(r["@id"], r[field]) for r in merged], [(r["@id"], r[field]) for r in rows])
 
 
 class EvaMetadataLicenseTests(unittest.TestCase):
