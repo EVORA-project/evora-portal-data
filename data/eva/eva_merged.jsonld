@@ -20,6 +20,949 @@
       "@type": "EVORAO:Virus",
       "EVORAO:provider": {
         "@type": "EVORAO:Provider",
+        "foaf:name": "CUB"
+      },
+      "EVORAO:refSku": "003V-06243",
+      "@id": "urn:evorao:EVA:CUB:003V-06243",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/oropouche-virus-human-1982",
+      "dcterms:issued": "2025-09-09T11:35:06+02:00",
+      "dcterms:modified": "2026-12-11T11:46:58+01:00",
+      "dcterms:title": "Oropouche virus, human, 1982",
+      "dcterms:description": "Inactivated Oropouche virus",
+      "EVORAO:unitDefinition": "freeze dried and inactivated Oropouche virus, one vial",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "inactivated virus"
+        }
+      ],
+      "EVORAO:unitCost": 6000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1982-02-11",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Unknown"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:mycoplasmicContent": "Not tested",
+      "EVORAO:qualityGrading": "Silver",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "VeroE6"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:specialFeature": "Reference Strain",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:cultivability": "Inactivated virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "CUB",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "dcat:keyword": [
+        "Inactivated virus",
+        "CUB",
+        "Virus",
+        "Room Temperature",
+        "Amarillovirales",
+        "BeAn19991-like",
+        "Flasuviricetes",
+        "Flaviviridae",
+        "Human virus",
+        "Kitrinoviricota",
+        "NON DANGEROUS GOODS",
+        "Oropouche virus",
+        "Orthoflavivirus",
+        "Orthoflavivirus flavi",
+        "Orthornavirae",
+        "Reference Strain",
+        "RG3",
+        "Riboviria",
+        "Unknown",
+        "VeroE6",
+        "Orthobunyavirus",
+        "Oropouche orthobunyavirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "inactivated virus"
+      ],
+      "search:collectionDate": "1982-02-11",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "> 003V-06243 | KP052850.1 Oropouche virus strain BeAn19991 segment L, complete sequence\nAGTAGTGTACTCCTATTTCGAAACAAACAAAAACAATCTCAAAATGTCACAACTGTTGCTCAACCAATATCGGAATAGGA\nTATTGCACTGCCGTGAACCTGAGATAGCAAAGGATATATGGCGAGATCTATTAAATGATCGACACAATTACTTTTCTCGG\nGAATTTTGCAGAGCTGCAAATCTTGAGTACAGAAATGATGTTCCTGCTGAGGATATTTGTGCTGAAGTTCTTGATGGTTA\nTAAAGCAAGGAAAGTTCGCTTTTGTACACCTGATAATTACTTACTACATGATGGAAAGATGTATATAATAGACTTCAAAG\nTGTCTGTAGACGACCGATCTTCTAGAATCACAAGGGAGAAATATAATGAGATTTTTGGAGAGGTATTCAATCCAGAAGGT\nGTAGATTTTGAAATTGTTATTATTAGATTAGATCCTTCAAATATGACTATACATGTGGACTCTCGAGATTTCGTGAATAC\nAATTGGGCCGATTACATTAAACATTAGTATGCAATGGTTTTTTGATATGAAAGACTTCTTGTTCGGGAAATTTCGGGATG\nATGATAAATTCCATGCTATAATAAGTCAAGGAGAATTCACAATGACATTGCCATGGATTGAAGAAGACACCCCAGAATTG\nCTTACTCATCCTATATACAATGAATTCATGAGTTCAATGCCAGAGGCAGAACAGGCCCTATTCAAGGAAGCATTGGAATT\nCAAATCATTTGGGGCAGAAAAATGGAATATCTTTTTGAAGGGGGTGATGTCAAAGTATGGTGAATATTATAAAGAATTTA\nCTAAAGGACATGCTCATTCTATATTTCTGACAACAGGGGACTACCCCAAGCCAGACAAAGACCAAATTTCAGCAGGTTGG\nAGAGAAATGGTAAACAGAGTAAGCTCTGAACGTGACATGTCAAATGACATAAATCAGGAAAAACCAAGCATGCATTTTAT\nATGGGCAAAGAATGATTCAAATAGCAACAATAATATACAAAAGCTAATCAAACTATCTAAATCACTGCAAGCTATGAGCG\nGGACAGGGAGCTATGTAAATGCTTTCAAGTCATTAGGGAGATTAATGGATATATCATCAGATGTTAAAAAATATGAATCA\nTTTTGTGGGAAATTGAAATCTCTGGCAAGGTCTAGTATAAAAAAACTTGACAGGAAAATAGAGCCAATACAAATTGGGAC\nTGCAACTGTCTTATGGGAACAGCAATTTAAACTAGATACAGATGTTATAAAAAGAGAAGACAGAATACATTTAATGAAAG\nATTATTTTGGGATCGGTAAGCACAAATCATTTTCAAAGAAATTAAACAACGACATAAATACTGATAAGCCTAAAATATTA\nAATTTCAACAATGATGATATAGTCAGGAAATGCAAAGATAAATATAATCAAGTCATACATAACCTATCCCAAATCAATGA\nATTAGATAAGATTGGAAACTACCTAGAGCACTTTTCAGCTAAAATTAGTGCCTGCAGTGTAGAAATGTGGGATTTTATAT\nATAATACAACCAAAACTAAATACTGGCAATGCATCAATGACTATTCCACCCTAATGAAAAACATGTTAGCTGTCTCTCAA\nTATAATAGACACAATACGTTTAGAATTGTCTCATGTGCAAACAATAATGTATTTGGTCTAGTAATGCCAAGCTCAGATAT\nAAAGACAAAAAAAGCAACTTTAGTCTATGCAATAATGGCTCTCCATAATGAGGAGGCAGAGATAGCAGAACTTGGCTCAC\nTCTACTCAACTTTTAAGACAGCAACAGGATATATTTCAATATCAAAGGCTTTTAGGCTGGATAAAGAAAGATGCCAACGC\nATAGTATCCTCTCCAGGCTTGTTCCTCATGACAAGCTGCCTATTATTCAACGGTAACAAGAGTTTAGAATTTGATAAATT\nACTAGGATTTTCATTTTTTACGTCAATATCAATTACGAAAGCTATGCTCTCCCTTACTGAGCCTTCACGTTATATGATCA\nTGAACTCGTTAGCAGTTTCCAGCCATGTAAGAGAGTATATATCTGAAAAATTCTCCCCTTATACAAAAACATCATTTTCT\nGTGGTAATGACAGACTTAATCAAGAAGGGTTGCTATTCAGCATATGAACAGAGAAAAAAAGTACAAATAAGAGACATAAA\nATTAACAGATTATGATATAACACAAAAGGGAGTGGATTCCAAAAGAGATCTTAAATCTATTTGGTTCCCAGGAAAGGTAA\nACCTGAAAGAATATTTAAACCAAATTTATCTACCATTTTATTTTAACTCTAAAGGATTACATGAAAAACATCATGTCTTG\nATAGATTTGGCTAAAACAGTACTAGAAATCGAAAAAGAGCAAAGGGAGTCATTACCTGAGCCATGGTCAGAGATACCTGC\nTAAGCAGACTGTCAACTTAAATGTTTTAATTTACTCAATTGCAAGGAACTTGAATTTAGATACTTCAAGACATAATTTTG\nTAAGAAGCCGGGTGGAAAACGCAAATAATTTCAACAGATCTATAACGACAATATCTACTTTTACCAGCTCAAAATCATGC\nATTAAGATTGGTGATTTTGAAGAAGAAAAAAAGAGAAAAACTAAGAATGATACAAAGAAACTTGCAAAGGATATTTCTAA\nATTAACCATAGCCAACCCAGCATTCTTAGATGAGATCACAAACGAACATGAGATAAGGCATTCAACTTATGAGGACTTAA\nAACAATCTATCCCAGATTACACAGATTATATGTCTGTGAAAGTTTTTGACAGATTGTACGAGAAGATTACTACCAATGAA\nATAAATGATAAGGAAACAGTCAAGCTGATTCTAGAGACCATGAAAAAACATAAAATATTTCATTTTGGATTCTTCAATAA\nAGGACAAAAAACAGCCAAAGATAGAGAAATATTTTTAGGTGAATTTGAAGCAAAAATGTGTCTGTACCTTGTCGAAAGAA\nTAGCTAAAGAGAGGTGCAAATTAAACCCTGAAGAAATGATAAGTGAACCAGGCGACTCGAAACTAAGGGTATTAGAGAAG\nCAATCAGAAGACGAAATCAGGTATATTAGCAATACAATAAAGACATTAGGGAATGCCATAGAGGACTTGCAATCTGGATC\nTTTAAATTGGGCAGATATATGCGAAAACAAAGCAAGAGGACTTAAGATAGAAATAAATGCTGATATGTCCAAATGGAGTG\nCCCAAGATGTACTTTTTAAATATTTTTGGTTGATAGTGCTTGATCCCATCTTATATCCTGCTGAGAGGAAAAGGATAATT\nTATTTCCTCTGTAATTATATGCAGAAAAGGCTTATAATGCCCGATGAATTGCTCACTACTATATTGGATCAAAGAGTTCC\nTTATTCAAATGACATAATTGGATTAATGACAAACAATTATAGGTCTAATACAGTAGAAATAAAGCGTAACTGGCTTCAAG\nGCAACTTAAATTATACAAGCAGTTACTTACACAGCTGTAGTATGTCTGTGTACAAAGATATAATAAGAGAAGCAGCAATA\nTTATTAGAAGGAGAAGCCCTTGTGAACTCAATGGTACATTCTGATGATAATCAAACATCTATATGTATGGTGCAGAATAA\nATTACCAGATGACAATATAATTGAATTTTGCATTAAGATATTCGAGAAGATATGCTTAACTTTTGGCAATCAGGCAAATA\nTGAAGAAGACATATCTAACTAACTTCATCAAAGAGTTTGTTTCTTTATTTAATATACATGGAGAACCATTTTCTATATAT\nGGGAGATTTCTACTCACAGCAGTAGGAGACTGTGCCTATCTAGGGCCTTATGAAGATTTAGCAAGTAGGCTATCTGCAAC\nACAAACTGCTATAAAGCATGGTTGCCCACCATCACTTGCATGGGTATCTATCGCTCTAAATCACTGGATAACCCACACTA\nCATATAATATGTTGCCTGGCCAAAATAATGACCCGTTACCATTCTTCCCTACTAACAATAGAAGTGAAATACCAGTAGAG\nATGTGCGGAATACTAGAAAGTGATTTATCAACAATTGCACTAACTGGTTTAGAAGCAGGGAATGTCACGTTTCTAACAAA\nTATAGCAAGGAAGTTATCATCCCCAATCTTACAAAGAGAAAGTATTCAAGATCAATACAATTCTATAGAAAAGTGGGATC\nTGAGCAAATTATCACAGATCGACATTCTAAGGCTTAAAATGCTCAGGTATATATCTCTTGATAGTTCAGTCACATCTGAT\nGATGGTATGGGGGAGACTAGTGAAATGAGATCTCGATCACTTTTAACACCTCGTAAATTCACAACAAGTGGGTCACTTAA\nTAGGTTGAAATCATATAAAGACTTTCAAGATATAATAGCAGATGAGGACAAGACAAACGAACTATTTGAGAATTTCATTA\nGACACCCAGAGTTACTGGTTACAAAAGGCGAAACATTTGAAGAATTTGTTAATACGATATTATTTAGGTACAATTCAAAG\nAAATTTAAAGAATCTTTGTCAATACAAAACCCAGCACAGCTTTTTATTGAGCAAATATTATTTTCCAATAAACCAGTAAT\nTGACTACACTAGCATACATGACAAGATTTTTGGATTACAAGACATGCCAGGAATTGAAGAACTAGATACAATTATAGGTC\nGCAAAACATTTGTTGAGAGTTATGTTCAAATCGTAGATGACTTAAGCAATTTAACATTGGATATAAACGATGTCAAGACT\nATATTTGCCTTTTGTCTTATGAATGACCCACTACTGATCACATCTGCTAACAATATAATAATGTCTGTTAAGGGACATAG\nTCAAGAAAGAATAGGTCAATCAGCATGCAAAATGCCAGAGGTCCGAAGTCTAAAACTCATACATTATTCACCAGCAGTTG\nTTTTGAGAGCCTATGTGAGAGGGCCAACAAATGTACCGAATGTAGATATAGATGAACTTGCAAGGGATCTATCTCATTTA\nGAAGACTTCATACAAAGTACAAAACTCAGAGAAAATATGAGAGAGAGAATAGAAATAAATGAGAAGCGGCACTTAGGAAG\nGGATTTCAAATTTGAAATCAAAGAACTAACTAGATTTTACCAAGTGTGTTATGATTACATAAAGTCTACAGAACATAAAG\nTCAAGGTATTCATATTGCCATACAAAGTTTTCACATCAATAGAATTCTGCGGGGCACTGACAGGTAACTTGATAAATGAC\nAAATTATGGTACATAACGCATTATTTGAAAAATATAGTGTCTACTACACATAAGGCACAAATTTCTTCTTCACCTGAATT\nGGAATTGCAAATAGCTGATGAGGCACTAAGACTAGTAGCACATTTTGCTGATACTTTCTTGGCATCAGAATCAAGAATAC\nAATTTCTGAAGAAAATTATTGAAGAATTCACATACAAAGGGATACCTGTAAAACATTTATACTCAAAAATAAAGAACTCC\nAAGTTGAGGGTTAAATTTCTAGGGATTCTTTTATGGTTAGATGATCTAACACAGAATGATCTGGATAAATTTGATGCAGA\nTAAATCAGATGAAAAGATTATATGGAATAACTGGCAAGTGTCAAGAGATATGAATACTGGACCAATAGACTTAATGATAA\nGCGGTTACTCTAGACAGCTGCGGATCACTGGGGAAGATGACAAATTGATTGCTGCTGAATTGCAGGTTACTAGATTGTCA\nGAAGATTTAATTTATAGACACGGTCAGGCAATGTTGAATAAGCCACACGGCTTAAAGCTTGAAAAAATGCAACCTGTGAC\nTGAGATGTCTAAACGATTACATTATATCGTTTTCCAGCAAAGATCACGGAAACGATACTTCTATTCTATATTACCCACCC\nAAGTAATTGAGGACCATAATTCTAGAGTTGAATCATCTAGGCTAAGCAGAGATTCAAAATGGGTTCCTGTATGCCCTGTT\nGCAATATCAAAACTCTACCAACAAGGACGGCCTATACTTTCCAAAGTTAGAAATCTGAATATGCAGACTCATTCGCTTTC\nCAGAATACAAGTTAATGTAGATGAATATGCCATCACGAGAAGAGCACATTTTCAGAAAATGCCTTTCTTCGAAGGACCAT\nCAATCCCTTCTGGTGGTATGGATTTGTCTGAGTTGATGAAATCTACATCCCTATTAAGCTTGAATTATGATAACATAAAA\nAATGCATCCTTATTGGACATGTCTAGGGTATTTAAGTGCAATGGCAGTGAAGATGACCAAATGGCTTTCGAATTTCTATC\nGGACGAAATTTTGGAGCAAGATGTAGTTGAAGAAATAGAATGCAACCCTATATTTTCTATTAGTTATACAAAAAGAGGAG\nAATCCAATATGACTTATAAAAATGCTTTCCACAAAGCCTTAATCTCAGAATGTGACAAATTTGAAGAAGCATTTGACTTC\nCTCGACATGGGATTTTGCTCGAATGAAAATCTTAGTATTCTGGAGGAAATACATTGGATAATCAGTTATTTAAAAACAAA\nTCAATGGTCTACGGAACTAGACAATTGTATTCACATGTGCATGTACAGGAATGGATATGATGCAGAATATCATAAATTTG\nATATACCCTCTAAATTCCTCAAAGACCCAATAAACCGAACAATAAATTGGACTGAAGTCATTGAATTTATATTATTAATT\nGAAGATTTCCAAACAAAAATTGAGCCATGGTCTAGTATGAAGTCACACTTCTGTTCAAAAGCACACAGTGTAGCACTAGA\nGTGTATGAAAAATGAGAAAAGATCATTGGCAGAATTTGTAGACAAAAGTAAGAAAACTGGCAAATCCAAATTTGACTTCT\nAAGGTATACACATGTAAAAGTAGTGTTTGTTTCTAAATAGGAGCACACTACT"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": [
+          {
+            "@type": "EVORAO:VirusName",
+            "dcterms:title": "Oropouche virus"
+          },
+          {
+            "@type": "EVORAO:VirusName",
+            "dcterms:title": "BeAn19991-like"
+          }
+        ],
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Orthobunyavirus, Oropouche orthobunyavirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:strain": "BeAn19991-like",
+        "EVORAO:hostType": "Human"
+      },
+      "search:sku": "003V-06243",
+      "search:title": "Oropouche virus, human, 1982",
+      "search:description": "Inactivated Oropouche virus",
+      "search:taxonLabel": "Orthobunyavirus, Oropouche orthobunyavirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:collectionName": "CUB",
+      "search:countryOfCollection": "Unknown",
+      "search:providerName": "CUB",
+      "search:pathogenName": "Oropouche virus, BeAn19991-like"
+    },
+    {
+      "@type": "EVORAO:NucleicAcid",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "BNI"
+      },
+      "EVORAO:refSku": "002N-05983",
+      "@id": "urn:evorao:EVA:BNI:002N-05983",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/nucleic-acid/t7-polymerase-rescue-system-recombinant-mopeia-virus-wt",
+      "dcterms:issued": "2024-07-26T09:50:16+02:00",
+      "dcterms:modified": "2026-12-11T11:40:13+01:00",
+      "dcterms:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
+      "dcterms:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
+      "EVORAO:unitDefinition": "4x 100 ng",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "nucleic acid"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "derived product"
+        },
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cloned nucleic acid"
+        },
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "expression plasmid"
+        },
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "DNA template for recombinant virus or replicon"
+        }
+      ],
+      "EVORAO:unitCost": 1000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2011-11-09",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Mozambique"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:biosafetyRestrictions": "BSL2",
+      "EVORAO:canBeUsedToProduceGmo": true,
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:clonedNucleicAcid": true,
+      "EVORAO:clonedIntoPlasmid": {
+        "@type": "EVORAO:ExpressionVector",
+        "dcterms:title": "pCAGGS (NP and L) and pDP (S and L segment)"
+      },
+      "EVORAO:plasmidSelection": {
+        "@type": "EVORAO:PlasmidSelection",
+        "dcterms:title": "Ampicillin"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/nucleic-acid-163710j.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "No RG"
+      },
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "JN561685, JN561684"
+        }
+      },
+      "EVORAO:regionEncompassedInThisProduct": "S segment, L segment, NP L protein",
+      "EVORAO:sequenceChecked": true,
+      "EVORAO:sequencing": "Fully sequenced",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "TE Buffer -20C",
+      "EVORAO:tagSequence": "No Tag",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "BNI",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "JN561685, JN561684",
+      "EVORAO:doi": "DOI: 10.3390/v14091869",
+      "dcat:keyword": [
+        "Expression plasmid",
+        "Nucleic Acid",
+        "BNI",
+        "DNA template for recombinant virus or replicon",
+        "Cloned nucleic acid",
+        "Derived product",
+        "Room Temperature",
+        "Ampicillin",
+        "Animal virus",
+        "DOI: 10.3390/v14091869",
+        "JN561684",
+        "JN561685",
+        "L and NP expression plasmids",
+        "Mopeia mammarenavirus",
+        "mopeia virus",
+        "Mozambique",
+        "No RG",
+        "NON DANGEROUS GOODS",
+        "pCAGGS (NP and L) and pDP (S and L segment)",
+        "S and L segment",
+        "T7 Polymerase",
+        "No Tag"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "nucleic acid",
+      "search:additionalCategory": [
+        "derived product",
+        "cloned nucleic acid",
+        "expression plasmid",
+        "DNA template for recombinant virus or replicon"
+      ],
+      "search:collectionDate": "2011-11-09",
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Mopeia mammarenavirus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Mopeia mammarenavirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "002N-05983",
+      "search:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
+      "search:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
+      "search:taxonLabel": "Mopeia mammarenavirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "No RG",
+      "search:collectionName": "BNI",
+      "search:countryOfCollection": "Mozambique",
+      "search:accessionNumber": "JN561685, JN561684",
+      "search:providerName": "BNI",
+      "search:pathogenName": "Mopeia mammarenavirus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "AMU"
+      },
+      "EVORAO:refSku": "001v-EVA960",
+      "@id": "urn:evorao:EVA:AMU:001v-EVA960",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/chikungunya-virus-strain-uvechikv2011cdbrazzamrs1",
+      "dcterms:issued": "2015-09-25T12:39:17+02:00",
+      "dcterms:modified": "2026-12-10T21:45:47+01:00",
+      "dcterms:title": "Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 ",
+      "dcterms:description": "Freeze-dried Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 , Congo 2011, complete coding sequence",
+      "EVORAO:unitDefinition": "1 vial",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 1000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2011-01-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Congo (the Democratic Republic of the)"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2814",
+      "EVORAO:identificationTechnique": "qRT-PCR   sequencing",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:infectivityTest": "checked by qRT-PCR on culture supernatant",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "Laboratoire National de Santé Publique"
+      },
+      "EVORAO:passage": "P3",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "Vero E6"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:titer": "10E6,57 TCID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "AMU",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "KP003813",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Human blood and mosquitoes.Virus was isolated from adults"
+      },
+      "EVORAO:isolationTechnique": "cell culture",
+      "EVORAO:suspectedEpidemiologicalOrigin": {
+        "@type": "EVORAO:GeographicalOrigin",
+        "dcterms:title": "republic of congo"
+      },
+      "dcat:keyword": [
+        "AMU",
+        "Cultivable virus",
+        "Virus",
+        "Room Temperature",
+        "25541718",
+        "alphavirus",
+        "Animal virus",
+        "Category A",
+        "UN2814",
+        "chikungunya",
+        "Chikungunya virus",
+        "CHIKV",
+        "Congo (the Democratic Republic of the)",
+        "Human blood and mosquitoes.Virus was isolated from adults",
+        "Human virus",
+        "KP003813",
+        "Laboratoire National de Santé Publique",
+        "republic of congo",
+        "RG3",
+        "Vero E6"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2011-01-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "KP003813"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Chikungunya virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Chikungunya virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:genotype": "ECSA",
+        "EVORAO:strain": "UVE/CHIKV/2011/CD/Brazza_MRS1",
+        "EVORAO:hostType": "Animal, Human"
+      },
+      "search:sku": "001v-EVA960",
+      "search:title": "Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 ",
+      "search:description": "Freeze-dried Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 , Congo 2011, complete coding sequence",
+      "search:taxonLabel": "Chikungunya virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Human blood and mosquitoes.Virus was isolated from adults",
+      "search:collectionName": "AMU",
+      "search:countryOfCollection": "Congo (the Democratic Republic of the)",
+      "search:accessionNumber": "KP003813",
+      "search:providerName": "AMU",
+      "search:originatorName": "Laboratoire National de Santé Publique",
+      "search:pathogenName": "Chikungunya virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "AMU"
+      },
+      "EVORAO:refSku": "001v-EVA1015",
+      "@id": "urn:evorao:EVA:AMU:001v-EVA1015",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/edge-hill-virus-strain-uveehv2000auymp-48",
+      "dcterms:issued": "2015-09-25T12:39:17+02:00",
+      "dcterms:modified": "2026-12-10T21:43:15+01:00",
+      "dcterms:title": "Edge Hill virus, strain UVE/EHV/2000/AU/YMP 48",
+      "dcterms:description": "Freeze-dried Edge hill virus, strain UVE/EHV/2000/AU/YMP 48, complete ORF sequenced.",
+      "EVORAO:unitDefinition": "1 vial",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 750,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2000-08-08",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Australia"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category B, UN3373",
+      "EVORAO:identificationTechnique": "qRT-PCR   + sequencing",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:infectivityTest": "checked by qRT-PCR on culture supernatant",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "Oxford Institute of Virology"
+      },
+      "EVORAO:passage": "P>=5",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG2"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "C6/36"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:titer": "10E2.82 TCID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "AMU",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "EU073985",
+      "EVORAO:suspectedEpidemiologicalOrigin": {
+        "@type": "EVORAO:GeographicalOrigin",
+        "dcterms:title": "Australia"
+      },
+      "dcat:keyword": [
+        "AMU",
+        "Cultivable virus",
+        "Virus",
+        "Room Temperature",
+        "Animal virus",
+        "Australia",
+        "C6/36",
+        "Category B",
+        "UN3373",
+        "Edge",
+        "Edge Hill virus",
+        "EHV",
+        "EU073985",
+        "Flavivirus",
+        "Oxford Institute of Virology",
+        "RG2"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2000-08-08",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "> 001v-EVA1015 | Edge_hill_virus_YMP48\nATGCCTGTTCGCCCTAGGAATAAGCCTAAGGGCGTCAATGTAATGGCGGCTGGGAAAGTCGCCCAAAAAATAAAAAACAA\nGTTGAAGAGTAAGGCCAAGGCTATTGGTAACATCAGCAAAGGCTTGCGTGGCTTTATTCTTTTCATCCTGGCTCAAATAT\nTTTGGGCTAGGAAACTCACTCCAAGGGTCCGGACGATGTGGAAAAAGGTTGACAAAGCAAAAGCCACAAGGGTTCTGAAA\nGGCATCCGTAACATAGCCACCCAGCTGATTACCGGATTGGCCGGGAGGAAGAAAAGGAGGTCAATGACACATGGAATCAT\nACTGAGCTTGGGAGTCACCATGGTGATTGGAGCTAGTTTACACCATCATGGAGGGAGATATTTGCTCAATGTTACTCATG\nCTGACTTGGGGAAAACATTCACTATTGGGAGTGGGAACTGCACAGCCAACATAGTAGAAGCTGGTTCCTGGTGTTCCGAT\nTCCATGGAATATGAGTGTGTCACACTGGCTGAAGCTGAGGAACCTGACGACATCGACTGCTGGTGTAGAGGCGTGGAGCG\nTGTGAGAGTGACATATGGACGATGCAAGAATGGACTTGATTCCAGAAGATCACGGAGAGCGGCAGTTATCACAGCTCACA\nTTGACAAGGGACTCACCACAAGACAGGAGAAATGGTTGTCAACGAGCATGGGCGAAAGGCAGATCCAGAGGATAGAGAGA\nTGGATGATGAGAAACCCTTTTTATGCAGCAATTTCGCTGCTACTGGCATGGTGGGTTGGATCAGACATTAAGCAGAAGGT\nGCTCATAGCATTCTTGGTATTGGCAATTGGACCTGCTTACTCTACACACTGTGTGGGCATTCCAAAAAGGGATTTTGTCC\nAAGGTGTTCAAGGTAACACATGGGTGAACTTGGTCTTGGACCAGGGCTCATGCGTGACTTTGTCGAGTGACAACAAACCC\nAGTGTGGACATATGGCTAGACAGCATCTTCATTTCAAGCCCTGTGTTGGTACGCAGAGTGAGTCATACCGCTACCATCAG\nTGACACGAAGGTCCAAACAGCATGCCCTACAAATGGTGAAGCCAAGCTAGAAGAGGAGGCTTCGGCTGAGTATGAGTGTA\nAGAAGACGTACTCAGACAGAGGCTGGGGGAATGGATGTGGACTTTTTGGGAAAGGCAGTATCGTGGCGTGTGCCAAGTAC\nACCTCCACTGGTCATATGGACGTGTATGAGATCGACTCAACAAAGATTGAGTATGTCACAAAAGCACAAGTCCACGCTGG\nAATGAAACATGATGACACGACCATGGTCAAAGAAGTGAAGTTTGAACCCACCACAGGATCAATGGATGTTGAGTTCACTG\nGCTATGGAACCCTGGGTCTTGAATGCCATGTGCAGACAATGGTTGACATGGCTAACTACTACTTAGTGGTGATGGGACAG\nGAAGCATGGCTTGTACACAAACAGTGGGTGGAAGACATCACGCTCCCTTGGAAGATAGGAGAAGGTGGGTTTTGGAGAGA\nTAAACACTACATGGTAGAGTTTACTGAACCTCATGCCACAACGATGACTGTGATGGTGTTGGGAGCTCAAGAGGGTGCCC\nTGAGGACGGCTTTGGCAGGAGCGATGGTGGTCACCTACACAGATAGCAGTGGAACCAAAAAGTTTTCCTTGAAAGGAGGT\nCATGTCAGTTGCAAAGCCAGAATGAATGGATTAGTTTTGAAGGGATCAACCTACACCATGTGTAAGGGCGGATTCTCTTT\nTGTTAAGACACCAACTGACACGGGACATGGAACGGCTGTGATGCAGGTGAAAGTCTCTAAAGGAACTCCCTGCAGAATTC\nCCGTCCAAGCAGTGGATTCTAGCAATGGGGGCACAAATAGGGCCACACTGATCACAGCGAATCCCATAGCAGCTACAACT\nGAGGATGAGGTTATGATAGAGTTGAGTCCACCATACGGGGAGAGTTACATCATGATTGGAACTGGTGATGATAAGTTGAC\nATATCACTGGCACAAATCAGGCAGTACAATAGGCTCGCTGTTTACTGAGACATACAAAGGAGCACAAAGAATGGCAATCA\nTAGGAGATGATGCCTGGGACTTCAGTAGTTCCAGCAACTTCTTCAACTCCATAGGAAAGGCTTTGCATACTGTTTTTGGT\nAATGTGTTTCACTCCATATTCGGAGGTCTCAGTTGGATAACAAAGATCATTCTTGGGGGAATGTTTCTGTGGTTGGGAGT\nCAACTCAAGAAATCAGACCATGTGCATGGTCCTCATGGCTGTTGGCGGTATCTTGTTGTTCATGACCCTGGGAGTGTCTG\nGAGAAGTAGGATGCTCCCTTGACATCAAGAGGAGGGAGCTAAAGTGTGGTGACGGACTTTTTCTGTTCAATGATGTGAAT\nGATTGGACACACAAGTATAAGTTTCATCCCGAGGACCCAAAATTATTGGCATCCCTCATTAAGAAGAGTCACCAGGAAGG\nGAGATGTGGATTAAGCTCCGTCAATGAAGTAGAGCACAGAATGTGGAATTCCATCAAGACCGAGATCAATGCAATGTTTG\nAGGAAAATGGAGTTGATCTGAGTGTGGTTGTGAAGGATAGCAAGCTTCACTATAAAATGGGAAGTCATGCTTTTCCCAAA\nGTTGAGGAAGGACTGAGTCTGGGATGGAAAAACTGGGGAAAATCACTAGTCTTTGAACCTAAACAGAGCAATGTGTCTTT\nCATCATCGATGGAACTAGTGAGGATTGTCCTTTCACAAATAGGATTTGGAACGCATTTGTGGTGGAAGAATTTGGAATAG\nGCATGTTCACTACAAATGTGTTTTTGACACACAAGGTGGACTTCACAAAGCAGTGTGATGCATCTCTTCTCGGGGCAGGA\nGTCAAGGGCGACGTTGCAGTCCATGGAGACCCTACCTTGTGGATGGAAAGTAGGAAGGAGAATGGCACTTGGCAGTTGCA\nTACCATACAGATGAATGGTCTAAGGGAATGTTTCTGGCCACAAACACACACCATTCATGGGTCGTCAGTAATGGAATCGG\nCCATGTTCTTGCCTAAACAGTATGGCGGACCAGTGAGCCACCACAACCATTACACTGGGTATGCTGTTCAGACAGCAGGG\nCCATGGAATGTTCAGCCATTGATAGTCAAGAGGGAGACATGCCCAGGGACCCAGGTACGAGTGGATGAACAATGCAGGGA\nCAGAGGAAATTCAGTGCGCTCAACAACATCAGAAGGGAAGATAATACCAGAATGGTGTTGCAGGTCATGCACTCTGCCGC\nCGGTGAGTTTCTGGGGCCCAGATAGTTGCTGGTATGCAATGGAAATTCGACCTCAGAACGTTCATGAGGAGCATTTGGTG\nAGATCATGGGCTTCAGCGGGCACGGGAATGGCCGAGAGCAGCCTAGGTCTTGTGGCCCTGTTTCTATTTACTGACATCTT\nTGCCCGGAAACGCATGACTAGAAAGTTCATGGTAATAGGATGTTTGGGAGTGCTGAGTGTTATGATAGTTGGAGGTTTCA\nCCGCCTTAGACTTGATAAGGTACATCATAGTGGTTGGACAGCACTTTGCTTCCATGAACCATGGAGGAGATGTGGCATAC\nTTGGCTATCATAGCAGTAGGGAAACTTAGACCTGGATTGCTGATGATGTATTCTTTCAAAGCGGCATGGAGTCCAAAAGA\nAAGAGTGATGGTTGCTTTGGGACTGCTTGTGTTCCAAGCTGTGTTAGGTGATTTCGTTCACACAGGCCTTTGGGAATGGG\nCCGACGCGGCAGGAATGTGCATTCTCATAATCCAAGGAATGGCGACACGAAAGGAAAAGACATACATCATGCCAATACTG\nGCCCTGCTTACCCCATTAAGTATGGAAATCATACGTAAGACTGGAATTTTTGCATGTGTTGGATTGCTAGGCTTAAGCCT\nTTGGAGAGGAGGTGACACAACTATGAGGAAGGGGATGCCATTGTTGGCTGGAGCAGCTACGGCTGCATCTGGACTGACAA\nGGGCTAGCCTGAGTGTTGTGTTCATCCTTTGCGCCACAGCGGCGAGTAGGAGGTCTTGGCCAATAGGAGAAATTATGGCA\nATTGTTGGAATAGTGGGGACAGGTTTTGGCATGGCTGTGAACGACCAGGCATCATTGGCTGGTCCCATGCTTGTGTTTGG\nTCTAATCATGATAGTTTATGCCACACTTGGAAGAGCCGATGGTTTGACTCTTAAAAGAGTTGGGGACATCACCTGGGAAG\nAAGAGGCAGTTCACAGTGGTTCAAGCACACGCTATGATGTCACTCTGAATGAAGCTGGAGAATTCAAGCTGGTACATGAA\nGAACCCGTTGTCTGGAGCCATGTTGTGTTTCTAGTAGTTGCACTCATAGCAGCTTCTGTGCACCCAATCGCCTTAGTGGT\nGGTCACAATAATCTGGACATATGGCAAGAAGCATCTCAGGGGTGGTGTGCTGTGGGACATCCCAATAGCACCACCGGTTG\nAAGAAGCAGAACCCCTGGAAGACGGTGTTTACGCGATTCTCCAGAGTGGACTTATGGGAAAAGCCCAAGCTGGAGTTGGA\nGTGGCCCAAGAGGGCGTCTTCCACACCATGTGGCATGTGACTCGTGGAGGATTCCTAATGGTTGGGGGAAAGAGACTTAC\nACCACACTGGGCATCAGTGAAAAGAGATCTAATTTGCTATGGAGGAAATTGGAAATTGGATGGAAAATGGGATGGTGTTG\nAAGAGGTCCAGCTTATAGCGGTGGCACCTGGGAAGGCCCCAACCAATGTCCAGACGAAACCAGGAGTTTTTAGGATGGCT\nGATGGGACAGAGATTGGAGCAGTAGCCCTTGACTATCCTAGTGGAACATCGGGATCACCCATTGTCAATGAGAAAGGACA\nGGTGATTGGGCTCTATGGAAACGGAATTGTGATTGGTGGATCTGGATACGTCTCATCAATTGCTCAGATTGCAGGAGGAG\nAAGGAGTTACTGAAGAACCCTTGCTCGACACTGCCACCATGTTGCGAAAAGGCAAGTTGACAGTCTTGGATTATCATCCT\nGGAGCAGGGAAAACAAGAATCTTCCTACCATACATCCTCAAAGAATGTGTGAGAAGAAAGCTCAGAACTCTCGTCTTAGC\nACCCACCAGGGTTGTCCTGAGTGAAATGAGGGAGGCCTTGAGAGATGTTGCAGTCAAATATCACACACAAGCATTTCAAG\nCGGCTGGAACAGGAAGGGAACTTGTAGACGCCATGTGCCACGCAACTCTCAGCCATAGGATGTTGGAGAGCTCCCGTTCA\nGTCAACTGGGAGGTCATAATAATGGATGAAGCCCATTACATGGATCCAACCAGTATAGCAGCGCGAGGGTGGGCAGCTCA\nTAAAGCTAATAATCATGAAAGTGCAGTCATATTCATGACAGCCACCCCACCTGGCAGCGCTAATGAGTTCCCTGAGTCTA\nATGGAGAAATTGAAGATCTTAGAAGAGACATTCCAACAGAACCTTGGAACAAGGGACATGAGTGGATTTTGGAAGACAGG\nAGACCCACAGTTTGGTTTTTGCCTTCAATCCGGGCAGCTAATAATATTGCAGCATGCCTTAGAAGGTCAGAACGTTCAGT\nGGTTGTGCTGAATAGACAGACATTTGAAACTGTGTACCCTACTATCAAGACAAAAAAGCCAGACTTCATTCTAGCAACCG\nACATTGCTGAGATGGGAGCCAACCTAGGGGTGGAGAGGGTGATTGATTGTAGGACCAGCTACAAACCTGTGTTGACAACC\nGATGGAAGAGTTGTCATAAAGGGGCCCCTAAGGATACCAGCATCAGCGGCAGCTCAGAGAAGAGGGAGAGTGGGCCGGTG\nCAAAGATAGAGATACTGACTCGTATGTGTATTCGGAAGAGACCAGCGAAGATAATGGGCACTATGTTTGCTGGACTGAAG\nCCTCAATGCTATTGGACAATATGGAGGTGAAAGGAGGCATGGTGGCTCCCTTGTATGATGTTGAAGCTCAAAAGACTGAG\nATGGTGCCTGGTGAAGCTAGGCTGAGAGATGATCAGAGGAAGGTTTTTCGGACTCTGATAAAGAGGTATGACCTTCCAGT\nGTGGGTTTCATGGCAGGTTGCCAAATCAGGTCTCATGCTGGAGGATAGGAAATGGTGCTTTGATGGAGATGATGAGAACA\nCAATATTGAATGACAACGGGGAGAAAATCTTGGCCCGCAGTCCAGGAGGCCAACGTAAATTCCTCTGTCCAAGATGGAAT\nGACTCCAGACTCTATTATGACAATGCCTCACTGATGAGTTTCCTAGCTTTTGCAGAGGGACGTAGGAGCTATTTGGGAGT\nGTGGCATGCCGTGCAAATGGCGCCATTGAAGCTTGGCGAAAAGTTGACAGAATCCTTGGACACAATGGTAATGTTAATGC\nGTTCAGAGGAAGGAACACGGGCGTACAAATTGGCATCAACTAATGCCCCTGAGGCTGTCACCATTCTCTTGATGACTGGA\nATAGTGGTTGCTTGTACTCTGGGAGTCGGTTTAGCTTTCATGTGGCCAAAGGGGGTGGATAAAATGTCAATGGGGATGAT\nCACCATGAGCATAGCTGGATATCTGATGCTGCAAGGAGGGTTGACACCAGTTCAAGTGGCAAGTGTTTTGTTGATCTTCT\nTCATATTCATGGTGGTCCTGATTCCGGAGGCAGGGACACAGCGTTCAATCAATGACAACAAAACGTTGTATGTCCTGTTG\nGGAGTTGCCCTGCTGATTGGAGCAATCACAGCCAATGAGATGGGATATCTGGAAAAGACCAAGAGAGACCTCCTTGGAGA\nGAGAGTTCAAAATGAGTGGAAATTAGAGCTTCCCATGTTTGATCTACGACCCGGAGCAGCATGGTCCATATATGTTGGAT\nTGGCTACATTGGTCATGCCTGTCCTTGACCACTGGATTAGAACAGAGTATGGGAGTTTGTCTCTTACAGGGATAGCGCAG\nCAGGCCAGCATACTCCAGGCTATGGACAAAGGAGTCCCATTTTTCAAACTCAACATGTCAGTGATTGTGCTGTTGGTGAG\nTGTGTGGAACAACTTTTCCATGCTTAGCGTGCTGTGTGGTGTTGGGCTTTTAGGGGTGCACTGCGCCTTTGTCCTCCCGG\nGCCTTAGAGCCCAGGCAGCTAAACAAGCTCAAAGGAGAGTCTACCATGGTGTGGCAAAGAATCCTGTGGTTGATGGACAG\nACAACAGCAGAAATAGAAACAGCACCTGAAATGCCACCTTTGTATGAAAAGAAACTGGCTTTGGTGCTGCTAGGAGTGGT\nTGCCATAGCCAATGGGGTCATGGTCCGGTCAGCCTTTAGCATGGCTGAGACAGTAGTGTTGCTCAGCGCGGCAGTCGGAC\nCACTGTTGGAGGGTAACACCAGTGCTATCTGGAATGGACCAATGGCCGTGGCAATGGCTGGAATAATGAGAGGCAACTAT\nTATGCAGGAATTGGGTTGGCCTACAACCTGTGGATTCTCCAAAGTCCGAAAAGAGGAAGATCTACTACTATGACTCTCGG\nAGAGCTCTGGAAAAGACAGTTGAACCTCATGGGCAAACGGGAGTTTGAGCTGTACAAGATCACTGACATACATGAAGTGG\nACAGAAGTCAGGCTCAGGCTGTTATGAAGGCCGGGATAGACAATGTGGGCATCAGTGTGTCCCGCGGCACCTCTAAACTC\nAAATGGATGGTGGACAGAAACTACGTTGAACCTCTTGGAAGGGTGGTTGACCTTGGGTGTGGCAGAGGAGGCTGGAGCTA\nCTTGTGTGCTGCTAGCAAGAGGGTGTCGTCAGTCAAGGCTTACACCCTAGGTATTACAGGACATGAGAAACCGGTCAATG\nTGCAGAGTTTAGGCTGGAATATAATAAAATTCAAGGATAAGACTGATGTTTTCAAAATGGAGCCTCATGCATGTGAAACA\nCTGTTGTGTGACATTGGTGAATCCTCATCAAACCCATTGGTGGAGATGGAGAGGACTCTGAAAGTGATTGATAACGTTGA\nGAGATGGATGTCTCCGACTACGGAATCATACTGTTTCAAAGTCTTAGCCCCGTACCGGCCAGAGGTGATTGAAAGATTGG\nAACGTTTCCAGCTGAAGTACGGAGGAGGTATTGTGAGGGTTCCATTTTCAAGAAACTCAACCCATGAAATGTATTACGTC\nTCAGGAGTCAAGAATAACTTAACACACATGGTTTCGTGTGTGTCCAGACTACTCTTGAGGCGGATGACACATCCAGATGG\nAAGATGCAAAGTGGAAGCTGACGTTGTCTTTCCAACAGGCACACGTAATGTGGCTTCTGACCTAGGTCCTATGGACCTCA\nGCAAAGTGAAGGATAGGGTCAACCGCTTAAGATCTGAACAGGGAACGTGGTTCCAGGATGATTCTCATCCTTACCGTACA\nTGGCACTATTTAGGGAGTTATGTCGCAAAGCAGAGTGGAAGCGCAGCTACAATGGTAAATGGTGTGGTTAAGATGTTGAG\nTATGCCATGGGATCGAATTGAAAATGTGACTCAACTAGCCATGACAGACACCACACCATATGGACAGCAAAGGGTTTTCA\nAGGAGAAAGTCGACACACGCGCTCCACCACCTCCTCCTGGAACAAGAGCTATCATGGAGGTTGTTAACAAATGGATGTTT\nGATTTTCTAGCAAGAGAAAAGGCACCCAGAATCTGCACAAAGGAGGAGTTTATCAACAAAGTGAGATCAAATGCAGCCTT\nGGGCAACATGCTTGAAGAGCAGGATGGATGGAAAGATGCAGCTACAGCAGTGCAAGACCCACGGTTCTGGGCTCTAGTTG\nATAGAGAAAGACAGGTCCATCTGGAAGGGAGATGTGAGACATGCATTTACAACATGATGGGAAAGAGAGAGAAAAAACCA\nGCCGAGTTCGGCAAGGCCAAAGGTAGTAGAGCCATCTGGTACATGTGGTTGGGAGCAAGATTCCTTGAATTTGAAGCCTT\nGGGATTTTTGAATGAAGACCATTGGTTTGGGAGAGAGAACTCATTGGCTGGTGTTGAGGGAGTTGGGCTTCAATACTTGG\nGATATGTGGTCAAGAATGTATGGGAGAAATCCAACGGAATCATGTATGCCGATGACACAGCAGGATGGGACACTAGAGTC\nACTGAGGCCGATTTGGATGACGAGCAATACCTGCTTTCCAAGATGGAAGGGTATCACAAAAAGCTGGCCAGTGCAGTGAT\nGAACATGACTTACAAATACAAGGTTGTGAAGGTCCCGAGACCAGGTCCAGGCGGGAAGGTGTTCATGGACGTCATCGCCC\nGCCAAGATCAAAGAGGGTCAGGGCAAGTTGTGACATACCCGCTGAACACAGGAACTAACATGAAGGTCCAGCTCATTCGC\nATGGCTGAGGGTGAGGGAGTGATCTCAAGACACGACATTGAACGGGTCACCATAAAAACCCTTAATGCGTTGAGAGTGTG\nGTTAGCAGAGAATGGAGCTGAGAGACTTTCACGCATGGCGGTGAGTGGTGATGATTGTGTGGTTGCCCCTCTGGATGAAA\nGGTTTGGTTTGGCTCTTCACCACCTGAATGCAATGTCCAAGATCAGGAAGGATATTGATGACTGGACTGAAAGTATTCCA\nTGGAGGAGTTGGGAGAGTGTCCCTTTTTGTTCACACCATTTCCACCAACTATTTCTGAAAGATGGAAGAAGCATTGTGGT\nTCCATGTAGAGATCAAGATGAGCTGGTGGGAAGGGCTAGAGTGTCACCCGGCAATGGTTGGAAGTTGAAGGAAACAGCTT\nGCCTGAGCAAAGCGTATGCTCAAATGTGGCTCTTAATGTACTTCCACAAGAGAGATTTGAGACTAATGGGGAATGCCATT\nTGCTCCTCGGTTCCAGCTCACTGGGTGCCGACTGGAAGGACGACCTGGTCCATACACGCCCACAATGAATGGATATCCAG\nTGAGAGGATGTTGGATGTGTGGAACAAGGTGTGGATAGTTGACAATCCCCACATGCCAGACAAGACATGTATAGATGACT\nGGAGAGACGTGCCATATTTGCCAAAAAGTCAAGACAGACTTTGTGGCTCCCTCATAGGTATCACGGCCCGTGCATCATGG\nGCAGAGAACATCAGAGCTGTGGTTAACAAAATCAGGGGAATGATTGGAAACGAAGTGTATAGTGACCATTTGTCAGTCAT\nGGGCAGGTACACGTACTCAGTGCAAGAAGTTGGAACAGTTTTGTAA",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "EU073985"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Edge Hill virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Edge Hill virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:strain": "UVE/EHV/2000/AU/YMP 48",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "001v-EVA1015",
+      "search:title": "Edge Hill virus, strain UVE/EHV/2000/AU/YMP 48",
+      "search:description": "Freeze-dried Edge hill virus, strain UVE/EHV/2000/AU/YMP 48, complete ORF sequenced.",
+      "search:taxonLabel": "Edge Hill virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG2",
+      "search:collectionName": "AMU",
+      "search:countryOfCollection": "Australia",
+      "search:accessionNumber": "EU073985",
+      "search:providerName": "AMU",
+      "search:originatorName": "Oxford Institute of Virology",
+      "search:pathogenName": "Edge Hill virus"
+    },
+    {
+      "@type": "EVORAO:Protein",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "RIVM"
+      },
+      "EVORAO:refSku": "014P-04670",
+      "@id": "urn:evorao:EVA:RIVM:014P-04670",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv1-ns1-recombinant-protein",
+      "dcterms:issued": "2022-04-25T14:30:04+02:00",
+      "dcterms:modified": "2026-12-10T15:33:23+01:00",
+      "dcterms:title": "DENV1 NS1 recombinant protein",
+      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
+      "EVORAO:unitDefinition": "100 ug",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "protein"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "derived product"
+        }
+      ],
+      "EVORAO:unitCost": 400,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Synthetic origin",
+        "EVORAO:recombinantMaterial": false
+      },
+      "EVORAO:domain": "Full length",
+      "EVORAO:expressedAs": "Soluble",
+      "EVORAO:expressionSystem": "Mammalian cells",
+      "EVORAO:functionalCharacterization": "Functionally characterized",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "No RG"
+      },
+      "EVORAO:proteinPurification": ">95%",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:tagSequence": "His Cterm",
+      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
+      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "RIVM",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "KT279761.2",
+      "dcat:keyword": [
+        "Protein",
+        "Derived product",
+        "RIVM",
+        "His Cterm",
+        "Antigen",
+        "Dengue virus 1",
+        "Diagnostic reagent",
+        "EURLs",
+        "Human virus",
+        "KT279761.2",
+        "No RG",
+        "NON DANGEROUS GOODS",
+        "recombinant protein",
+        "Dry ice",
+        "Dengue virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "protein",
+      "search:additionalCategory": [
+        "derived product"
+      ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "KT279761.2"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Dengue virus 1"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Dengue virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Human"
+      },
+      "search:sku": "014P-04670",
+      "search:title": "DENV1 NS1 recombinant protein",
+      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
+      "search:taxonLabel": "Dengue virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "No RG",
+      "search:collectionName": "RIVM",
+      "search:accessionNumber": "KT279761.2",
+      "search:providerName": "RIVM",
+      "search:pathogenName": "Dengue virus 1"
+    },
+    {
+      "@type": "EVORAO:Protein",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "RIVM"
+      },
+      "EVORAO:refSku": "014P-04671",
+      "@id": "urn:evorao:EVA:RIVM:014P-04671",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv2-ns1-recombinant-protein",
+      "dcterms:issued": "2022-04-25T14:40:34+02:00",
+      "dcterms:modified": "2026-12-10T15:31:36+01:00",
+      "dcterms:title": "DENV2 NS1 recombinant protein",
+      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
+      "EVORAO:unitDefinition": "100 ug",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "protein"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "derived product"
+        }
+      ],
+      "EVORAO:unitCost": 400,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "Available within 4 weeks",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Synthetic origin",
+        "EVORAO:recombinantMaterial": false
+      },
+      "EVORAO:domain": "Full length",
+      "EVORAO:expressedAs": "Soluble",
+      "EVORAO:expressionSystem": "Mammalian cells",
+      "EVORAO:functionalCharacterization": "Functionally characterized",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "No RG"
+      },
+      "EVORAO:proteinPurification": ">95%",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:tagSequence": "His Cterm",
+      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
+      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "RIVM",
+        "EVORAO:collectionDataProvider": {
+          "@type": "EVORAO:DataProvider",
+          "dcterms:title": "European Virus Archive",
+          "EVORAO:homepage": "https://www.european-virus-archive.com/",
+          "EVORAO:license": {
+            "@id": "https://creativecommons.org/licenses/by/4.0/",
+            "@type": "EVORAO:License",
+            "dcterms:title": "CC-BY 4.0",
+            "EVORAO:logo": {
+              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "@type": "EVORAO:Image",
+              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
+              "EVORAO:format": "image/svg+xml",
+              "foaf:name": "European Virus Archive - AISBL"
+            },
+            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
+            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
+          }
+        }
+      },
+      "EVORAO:accessionNumber": "AII99332.1",
+      "dcat:keyword": [
+        "Protein",
+        "Derived product",
+        "RIVM",
+        "His Cterm",
+        "AII99332.1",
+        "Antigen",
+        "Dengue virus 2",
+        "Diagnostic reagent",
+        "EURLs",
+        "Human virus",
+        "No RG",
+        "NON DANGEROUS GOODS",
+        "recombinant protein",
+        "Dry ice",
+        "Dengue virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "protein",
+      "search:additionalCategory": [
+        "derived product"
+      ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "AII99332.1"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Dengue virus 2"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Dengue virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Human"
+      },
+      "search:sku": "014P-04671",
+      "search:title": "DENV2 NS1 recombinant protein",
+      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
+      "search:taxonLabel": "Dengue virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "No RG",
+      "search:collectionName": "RIVM",
+      "search:accessionNumber": "AII99332.1",
+      "search:providerName": "RIVM",
+      "search:pathogenName": "Dengue virus 2"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
         "foaf:name": "CNR"
       },
       "EVORAO:refSku": "029V-04113",
@@ -45690,177 +46633,6 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "AMU"
       },
-      "EVORAO:refSku": "001v-EVA1015",
-      "@id": "urn:evorao:EVA:AMU:001v-EVA1015",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/edge-hill-virus-strain-uveehv2000auymp-48",
-      "dcterms:issued": "2015-09-25T12:39:17+02:00",
-      "dcterms:modified": "2026-05-18T10:01:35+02:00",
-      "dcterms:title": "Edge Hill virus, strain UVE/EHV/2000/AU/YMP 48",
-      "dcterms:description": "Freeze-dried Edge hill virus, strain UVE/EHV/2000/AU/YMP 48, complete ORF sequenced.",
-      "EVORAO:unitDefinition": "1 vial",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 750,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2000-08-08",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Australia"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:identificationTechnique": "qRT-PCR   + sequencing",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "checked by qRT-PCR on culture supernatant",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:originator": {
-        "@type": "EVORAO:Originator",
-        "foaf:name": "Oxford Institute of Virology"
-      },
-      "EVORAO:passage": "P>=5",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "C6/36"
-      },
-      "EVORAO:genomeSequencing": "Complete coding sequence",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:titer": "10E2.82 TCID50/ml",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "AMU",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "EU073985",
-      "EVORAO:suspectedEpidemiologicalOrigin": [
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": "Australia"
-        },
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": 2000
-        }
-      ],
-      "dcat:keyword": [
-        "AMU",
-        "Cultivable virus",
-        "Virus",
-        "Room Temperature",
-        "Animal virus",
-        "Australia",
-        "2000",
-        "C6/36",
-        "Category B",
-        "UN3373",
-        "Edge",
-        "Edge Hill virus",
-        "EHV",
-        "EU073985",
-        "Flavivirus",
-        "Oxford Institute of Virology",
-        "RG2"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2000-08-08",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "> 001v-EVA1015 | Edge_hill_virus_YMP48\nATGCCTGTTCGCCCTAGGAATAAGCCTAAGGGCGTCAATGTAATGGCGGCTGGGAAAGTCGCCCAAAAAATAAAAAACAA\nGTTGAAGAGTAAGGCCAAGGCTATTGGTAACATCAGCAAAGGCTTGCGTGGCTTTATTCTTTTCATCCTGGCTCAAATAT\nTTTGGGCTAGGAAACTCACTCCAAGGGTCCGGACGATGTGGAAAAAGGTTGACAAAGCAAAAGCCACAAGGGTTCTGAAA\nGGCATCCGTAACATAGCCACCCAGCTGATTACCGGATTGGCCGGGAGGAAGAAAAGGAGGTCAATGACACATGGAATCAT\nACTGAGCTTGGGAGTCACCATGGTGATTGGAGCTAGTTTACACCATCATGGAGGGAGATATTTGCTCAATGTTACTCATG\nCTGACTTGGGGAAAACATTCACTATTGGGAGTGGGAACTGCACAGCCAACATAGTAGAAGCTGGTTCCTGGTGTTCCGAT\nTCCATGGAATATGAGTGTGTCACACTGGCTGAAGCTGAGGAACCTGACGACATCGACTGCTGGTGTAGAGGCGTGGAGCG\nTGTGAGAGTGACATATGGACGATGCAAGAATGGACTTGATTCCAGAAGATCACGGAGAGCGGCAGTTATCACAGCTCACA\nTTGACAAGGGACTCACCACAAGACAGGAGAAATGGTTGTCAACGAGCATGGGCGAAAGGCAGATCCAGAGGATAGAGAGA\nTGGATGATGAGAAACCCTTTTTATGCAGCAATTTCGCTGCTACTGGCATGGTGGGTTGGATCAGACATTAAGCAGAAGGT\nGCTCATAGCATTCTTGGTATTGGCAATTGGACCTGCTTACTCTACACACTGTGTGGGCATTCCAAAAAGGGATTTTGTCC\nAAGGTGTTCAAGGTAACACATGGGTGAACTTGGTCTTGGACCAGGGCTCATGCGTGACTTTGTCGAGTGACAACAAACCC\nAGTGTGGACATATGGCTAGACAGCATCTTCATTTCAAGCCCTGTGTTGGTACGCAGAGTGAGTCATACCGCTACCATCAG\nTGACACGAAGGTCCAAACAGCATGCCCTACAAATGGTGAAGCCAAGCTAGAAGAGGAGGCTTCGGCTGAGTATGAGTGTA\nAGAAGACGTACTCAGACAGAGGCTGGGGGAATGGATGTGGACTTTTTGGGAAAGGCAGTATCGTGGCGTGTGCCAAGTAC\nACCTCCACTGGTCATATGGACGTGTATGAGATCGACTCAACAAAGATTGAGTATGTCACAAAAGCACAAGTCCACGCTGG\nAATGAAACATGATGACACGACCATGGTCAAAGAAGTGAAGTTTGAACCCACCACAGGATCAATGGATGTTGAGTTCACTG\nGCTATGGAACCCTGGGTCTTGAATGCCATGTGCAGACAATGGTTGACATGGCTAACTACTACTTAGTGGTGATGGGACAG\nGAAGCATGGCTTGTACACAAACAGTGGGTGGAAGACATCACGCTCCCTTGGAAGATAGGAGAAGGTGGGTTTTGGAGAGA\nTAAACACTACATGGTAGAGTTTACTGAACCTCATGCCACAACGATGACTGTGATGGTGTTGGGAGCTCAAGAGGGTGCCC\nTGAGGACGGCTTTGGCAGGAGCGATGGTGGTCACCTACACAGATAGCAGTGGAACCAAAAAGTTTTCCTTGAAAGGAGGT\nCATGTCAGTTGCAAAGCCAGAATGAATGGATTAGTTTTGAAGGGATCAACCTACACCATGTGTAAGGGCGGATTCTCTTT\nTGTTAAGACACCAACTGACACGGGACATGGAACGGCTGTGATGCAGGTGAAAGTCTCTAAAGGAACTCCCTGCAGAATTC\nCCGTCCAAGCAGTGGATTCTAGCAATGGGGGCACAAATAGGGCCACACTGATCACAGCGAATCCCATAGCAGCTACAACT\nGAGGATGAGGTTATGATAGAGTTGAGTCCACCATACGGGGAGAGTTACATCATGATTGGAACTGGTGATGATAAGTTGAC\nATATCACTGGCACAAATCAGGCAGTACAATAGGCTCGCTGTTTACTGAGACATACAAAGGAGCACAAAGAATGGCAATCA\nTAGGAGATGATGCCTGGGACTTCAGTAGTTCCAGCAACTTCTTCAACTCCATAGGAAAGGCTTTGCATACTGTTTTTGGT\nAATGTGTTTCACTCCATATTCGGAGGTCTCAGTTGGATAACAAAGATCATTCTTGGGGGAATGTTTCTGTGGTTGGGAGT\nCAACTCAAGAAATCAGACCATGTGCATGGTCCTCATGGCTGTTGGCGGTATCTTGTTGTTCATGACCCTGGGAGTGTCTG\nGAGAAGTAGGATGCTCCCTTGACATCAAGAGGAGGGAGCTAAAGTGTGGTGACGGACTTTTTCTGTTCAATGATGTGAAT\nGATTGGACACACAAGTATAAGTTTCATCCCGAGGACCCAAAATTATTGGCATCCCTCATTAAGAAGAGTCACCAGGAAGG\nGAGATGTGGATTAAGCTCCGTCAATGAAGTAGAGCACAGAATGTGGAATTCCATCAAGACCGAGATCAATGCAATGTTTG\nAGGAAAATGGAGTTGATCTGAGTGTGGTTGTGAAGGATAGCAAGCTTCACTATAAAATGGGAAGTCATGCTTTTCCCAAA\nGTTGAGGAAGGACTGAGTCTGGGATGGAAAAACTGGGGAAAATCACTAGTCTTTGAACCTAAACAGAGCAATGTGTCTTT\nCATCATCGATGGAACTAGTGAGGATTGTCCTTTCACAAATAGGATTTGGAACGCATTTGTGGTGGAAGAATTTGGAATAG\nGCATGTTCACTACAAATGTGTTTTTGACACACAAGGTGGACTTCACAAAGCAGTGTGATGCATCTCTTCTCGGGGCAGGA\nGTCAAGGGCGACGTTGCAGTCCATGGAGACCCTACCTTGTGGATGGAAAGTAGGAAGGAGAATGGCACTTGGCAGTTGCA\nTACCATACAGATGAATGGTCTAAGGGAATGTTTCTGGCCACAAACACACACCATTCATGGGTCGTCAGTAATGGAATCGG\nCCATGTTCTTGCCTAAACAGTATGGCGGACCAGTGAGCCACCACAACCATTACACTGGGTATGCTGTTCAGACAGCAGGG\nCCATGGAATGTTCAGCCATTGATAGTCAAGAGGGAGACATGCCCAGGGACCCAGGTACGAGTGGATGAACAATGCAGGGA\nCAGAGGAAATTCAGTGCGCTCAACAACATCAGAAGGGAAGATAATACCAGAATGGTGTTGCAGGTCATGCACTCTGCCGC\nCGGTGAGTTTCTGGGGCCCAGATAGTTGCTGGTATGCAATGGAAATTCGACCTCAGAACGTTCATGAGGAGCATTTGGTG\nAGATCATGGGCTTCAGCGGGCACGGGAATGGCCGAGAGCAGCCTAGGTCTTGTGGCCCTGTTTCTATTTACTGACATCTT\nTGCCCGGAAACGCATGACTAGAAAGTTCATGGTAATAGGATGTTTGGGAGTGCTGAGTGTTATGATAGTTGGAGGTTTCA\nCCGCCTTAGACTTGATAAGGTACATCATAGTGGTTGGACAGCACTTTGCTTCCATGAACCATGGAGGAGATGTGGCATAC\nTTGGCTATCATAGCAGTAGGGAAACTTAGACCTGGATTGCTGATGATGTATTCTTTCAAAGCGGCATGGAGTCCAAAAGA\nAAGAGTGATGGTTGCTTTGGGACTGCTTGTGTTCCAAGCTGTGTTAGGTGATTTCGTTCACACAGGCCTTTGGGAATGGG\nCCGACGCGGCAGGAATGTGCATTCTCATAATCCAAGGAATGGCGACACGAAAGGAAAAGACATACATCATGCCAATACTG\nGCCCTGCTTACCCCATTAAGTATGGAAATCATACGTAAGACTGGAATTTTTGCATGTGTTGGATTGCTAGGCTTAAGCCT\nTTGGAGAGGAGGTGACACAACTATGAGGAAGGGGATGCCATTGTTGGCTGGAGCAGCTACGGCTGCATCTGGACTGACAA\nGGGCTAGCCTGAGTGTTGTGTTCATCCTTTGCGCCACAGCGGCGAGTAGGAGGTCTTGGCCAATAGGAGAAATTATGGCA\nATTGTTGGAATAGTGGGGACAGGTTTTGGCATGGCTGTGAACGACCAGGCATCATTGGCTGGTCCCATGCTTGTGTTTGG\nTCTAATCATGATAGTTTATGCCACACTTGGAAGAGCCGATGGTTTGACTCTTAAAAGAGTTGGGGACATCACCTGGGAAG\nAAGAGGCAGTTCACAGTGGTTCAAGCACACGCTATGATGTCACTCTGAATGAAGCTGGAGAATTCAAGCTGGTACATGAA\nGAACCCGTTGTCTGGAGCCATGTTGTGTTTCTAGTAGTTGCACTCATAGCAGCTTCTGTGCACCCAATCGCCTTAGTGGT\nGGTCACAATAATCTGGACATATGGCAAGAAGCATCTCAGGGGTGGTGTGCTGTGGGACATCCCAATAGCACCACCGGTTG\nAAGAAGCAGAACCCCTGGAAGACGGTGTTTACGCGATTCTCCAGAGTGGACTTATGGGAAAAGCCCAAGCTGGAGTTGGA\nGTGGCCCAAGAGGGCGTCTTCCACACCATGTGGCATGTGACTCGTGGAGGATTCCTAATGGTTGGGGGAAAGAGACTTAC\nACCACACTGGGCATCAGTGAAAAGAGATCTAATTTGCTATGGAGGAAATTGGAAATTGGATGGAAAATGGGATGGTGTTG\nAAGAGGTCCAGCTTATAGCGGTGGCACCTGGGAAGGCCCCAACCAATGTCCAGACGAAACCAGGAGTTTTTAGGATGGCT\nGATGGGACAGAGATTGGAGCAGTAGCCCTTGACTATCCTAGTGGAACATCGGGATCACCCATTGTCAATGAGAAAGGACA\nGGTGATTGGGCTCTATGGAAACGGAATTGTGATTGGTGGATCTGGATACGTCTCATCAATTGCTCAGATTGCAGGAGGAG\nAAGGAGTTACTGAAGAACCCTTGCTCGACACTGCCACCATGTTGCGAAAAGGCAAGTTGACAGTCTTGGATTATCATCCT\nGGAGCAGGGAAAACAAGAATCTTCCTACCATACATCCTCAAAGAATGTGTGAGAAGAAAGCTCAGAACTCTCGTCTTAGC\nACCCACCAGGGTTGTCCTGAGTGAAATGAGGGAGGCCTTGAGAGATGTTGCAGTCAAATATCACACACAAGCATTTCAAG\nCGGCTGGAACAGGAAGGGAACTTGTAGACGCCATGTGCCACGCAACTCTCAGCCATAGGATGTTGGAGAGCTCCCGTTCA\nGTCAACTGGGAGGTCATAATAATGGATGAAGCCCATTACATGGATCCAACCAGTATAGCAGCGCGAGGGTGGGCAGCTCA\nTAAAGCTAATAATCATGAAAGTGCAGTCATATTCATGACAGCCACCCCACCTGGCAGCGCTAATGAGTTCCCTGAGTCTA\nATGGAGAAATTGAAGATCTTAGAAGAGACATTCCAACAGAACCTTGGAACAAGGGACATGAGTGGATTTTGGAAGACAGG\nAGACCCACAGTTTGGTTTTTGCCTTCAATCCGGGCAGCTAATAATATTGCAGCATGCCTTAGAAGGTCAGAACGTTCAGT\nGGTTGTGCTGAATAGACAGACATTTGAAACTGTGTACCCTACTATCAAGACAAAAAAGCCAGACTTCATTCTAGCAACCG\nACATTGCTGAGATGGGAGCCAACCTAGGGGTGGAGAGGGTGATTGATTGTAGGACCAGCTACAAACCTGTGTTGACAACC\nGATGGAAGAGTTGTCATAAAGGGGCCCCTAAGGATACCAGCATCAGCGGCAGCTCAGAGAAGAGGGAGAGTGGGCCGGTG\nCAAAGATAGAGATACTGACTCGTATGTGTATTCGGAAGAGACCAGCGAAGATAATGGGCACTATGTTTGCTGGACTGAAG\nCCTCAATGCTATTGGACAATATGGAGGTGAAAGGAGGCATGGTGGCTCCCTTGTATGATGTTGAAGCTCAAAAGACTGAG\nATGGTGCCTGGTGAAGCTAGGCTGAGAGATGATCAGAGGAAGGTTTTTCGGACTCTGATAAAGAGGTATGACCTTCCAGT\nGTGGGTTTCATGGCAGGTTGCCAAATCAGGTCTCATGCTGGAGGATAGGAAATGGTGCTTTGATGGAGATGATGAGAACA\nCAATATTGAATGACAACGGGGAGAAAATCTTGGCCCGCAGTCCAGGAGGCCAACGTAAATTCCTCTGTCCAAGATGGAAT\nGACTCCAGACTCTATTATGACAATGCCTCACTGATGAGTTTCCTAGCTTTTGCAGAGGGACGTAGGAGCTATTTGGGAGT\nGTGGCATGCCGTGCAAATGGCGCCATTGAAGCTTGGCGAAAAGTTGACAGAATCCTTGGACACAATGGTAATGTTAATGC\nGTTCAGAGGAAGGAACACGGGCGTACAAATTGGCATCAACTAATGCCCCTGAGGCTGTCACCATTCTCTTGATGACTGGA\nATAGTGGTTGCTTGTACTCTGGGAGTCGGTTTAGCTTTCATGTGGCCAAAGGGGGTGGATAAAATGTCAATGGGGATGAT\nCACCATGAGCATAGCTGGATATCTGATGCTGCAAGGAGGGTTGACACCAGTTCAAGTGGCAAGTGTTTTGTTGATCTTCT\nTCATATTCATGGTGGTCCTGATTCCGGAGGCAGGGACACAGCGTTCAATCAATGACAACAAAACGTTGTATGTCCTGTTG\nGGAGTTGCCCTGCTGATTGGAGCAATCACAGCCAATGAGATGGGATATCTGGAAAAGACCAAGAGAGACCTCCTTGGAGA\nGAGAGTTCAAAATGAGTGGAAATTAGAGCTTCCCATGTTTGATCTACGACCCGGAGCAGCATGGTCCATATATGTTGGAT\nTGGCTACATTGGTCATGCCTGTCCTTGACCACTGGATTAGAACAGAGTATGGGAGTTTGTCTCTTACAGGGATAGCGCAG\nCAGGCCAGCATACTCCAGGCTATGGACAAAGGAGTCCCATTTTTCAAACTCAACATGTCAGTGATTGTGCTGTTGGTGAG\nTGTGTGGAACAACTTTTCCATGCTTAGCGTGCTGTGTGGTGTTGGGCTTTTAGGGGTGCACTGCGCCTTTGTCCTCCCGG\nGCCTTAGAGCCCAGGCAGCTAAACAAGCTCAAAGGAGAGTCTACCATGGTGTGGCAAAGAATCCTGTGGTTGATGGACAG\nACAACAGCAGAAATAGAAACAGCACCTGAAATGCCACCTTTGTATGAAAAGAAACTGGCTTTGGTGCTGCTAGGAGTGGT\nTGCCATAGCCAATGGGGTCATGGTCCGGTCAGCCTTTAGCATGGCTGAGACAGTAGTGTTGCTCAGCGCGGCAGTCGGAC\nCACTGTTGGAGGGTAACACCAGTGCTATCTGGAATGGACCAATGGCCGTGGCAATGGCTGGAATAATGAGAGGCAACTAT\nTATGCAGGAATTGGGTTGGCCTACAACCTGTGGATTCTCCAAAGTCCGAAAAGAGGAAGATCTACTACTATGACTCTCGG\nAGAGCTCTGGAAAAGACAGTTGAACCTCATGGGCAAACGGGAGTTTGAGCTGTACAAGATCACTGACATACATGAAGTGG\nACAGAAGTCAGGCTCAGGCTGTTATGAAGGCCGGGATAGACAATGTGGGCATCAGTGTGTCCCGCGGCACCTCTAAACTC\nAAATGGATGGTGGACAGAAACTACGTTGAACCTCTTGGAAGGGTGGTTGACCTTGGGTGTGGCAGAGGAGGCTGGAGCTA\nCTTGTGTGCTGCTAGCAAGAGGGTGTCGTCAGTCAAGGCTTACACCCTAGGTATTACAGGACATGAGAAACCGGTCAATG\nTGCAGAGTTTAGGCTGGAATATAATAAAATTCAAGGATAAGACTGATGTTTTCAAAATGGAGCCTCATGCATGTGAAACA\nCTGTTGTGTGACATTGGTGAATCCTCATCAAACCCATTGGTGGAGATGGAGAGGACTCTGAAAGTGATTGATAACGTTGA\nGAGATGGATGTCTCCGACTACGGAATCATACTGTTTCAAAGTCTTAGCCCCGTACCGGCCAGAGGTGATTGAAAGATTGG\nAACGTTTCCAGCTGAAGTACGGAGGAGGTATTGTGAGGGTTCCATTTTCAAGAAACTCAACCCATGAAATGTATTACGTC\nTCAGGAGTCAAGAATAACTTAACACACATGGTTTCGTGTGTGTCCAGACTACTCTTGAGGCGGATGACACATCCAGATGG\nAAGATGCAAAGTGGAAGCTGACGTTGTCTTTCCAACAGGCACACGTAATGTGGCTTCTGACCTAGGTCCTATGGACCTCA\nGCAAAGTGAAGGATAGGGTCAACCGCTTAAGATCTGAACAGGGAACGTGGTTCCAGGATGATTCTCATCCTTACCGTACA\nTGGCACTATTTAGGGAGTTATGTCGCAAAGCAGAGTGGAAGCGCAGCTACAATGGTAAATGGTGTGGTTAAGATGTTGAG\nTATGCCATGGGATCGAATTGAAAATGTGACTCAACTAGCCATGACAGACACCACACCATATGGACAGCAAAGGGTTTTCA\nAGGAGAAAGTCGACACACGCGCTCCACCACCTCCTCCTGGAACAAGAGCTATCATGGAGGTTGTTAACAAATGGATGTTT\nGATTTTCTAGCAAGAGAAAAGGCACCCAGAATCTGCACAAAGGAGGAGTTTATCAACAAAGTGAGATCAAATGCAGCCTT\nGGGCAACATGCTTGAAGAGCAGGATGGATGGAAAGATGCAGCTACAGCAGTGCAAGACCCACGGTTCTGGGCTCTAGTTG\nATAGAGAAAGACAGGTCCATCTGGAAGGGAGATGTGAGACATGCATTTACAACATGATGGGAAAGAGAGAGAAAAAACCA\nGCCGAGTTCGGCAAGGCCAAAGGTAGTAGAGCCATCTGGTACATGTGGTTGGGAGCAAGATTCCTTGAATTTGAAGCCTT\nGGGATTTTTGAATGAAGACCATTGGTTTGGGAGAGAGAACTCATTGGCTGGTGTTGAGGGAGTTGGGCTTCAATACTTGG\nGATATGTGGTCAAGAATGTATGGGAGAAATCCAACGGAATCATGTATGCCGATGACACAGCAGGATGGGACACTAGAGTC\nACTGAGGCCGATTTGGATGACGAGCAATACCTGCTTTCCAAGATGGAAGGGTATCACAAAAAGCTGGCCAGTGCAGTGAT\nGAACATGACTTACAAATACAAGGTTGTGAAGGTCCCGAGACCAGGTCCAGGCGGGAAGGTGTTCATGGACGTCATCGCCC\nGCCAAGATCAAAGAGGGTCAGGGCAAGTTGTGACATACCCGCTGAACACAGGAACTAACATGAAGGTCCAGCTCATTCGC\nATGGCTGAGGGTGAGGGAGTGATCTCAAGACACGACATTGAACGGGTCACCATAAAAACCCTTAATGCGTTGAGAGTGTG\nGTTAGCAGAGAATGGAGCTGAGAGACTTTCACGCATGGCGGTGAGTGGTGATGATTGTGTGGTTGCCCCTCTGGATGAAA\nGGTTTGGTTTGGCTCTTCACCACCTGAATGCAATGTCCAAGATCAGGAAGGATATTGATGACTGGACTGAAAGTATTCCA\nTGGAGGAGTTGGGAGAGTGTCCCTTTTTGTTCACACCATTTCCACCAACTATTTCTGAAAGATGGAAGAAGCATTGTGGT\nTCCATGTAGAGATCAAGATGAGCTGGTGGGAAGGGCTAGAGTGTCACCCGGCAATGGTTGGAAGTTGAAGGAAACAGCTT\nGCCTGAGCAAAGCGTATGCTCAAATGTGGCTCTTAATGTACTTCCACAAGAGAGATTTGAGACTAATGGGGAATGCCATT\nTGCTCCTCGGTTCCAGCTCACTGGGTGCCGACTGGAAGGACGACCTGGTCCATACACGCCCACAATGAATGGATATCCAG\nTGAGAGGATGTTGGATGTGTGGAACAAGGTGTGGATAGTTGACAATCCCCACATGCCAGACAAGACATGTATAGATGACT\nGGAGAGACGTGCCATATTTGCCAAAAAGTCAAGACAGACTTTGTGGCTCCCTCATAGGTATCACGGCCCGTGCATCATGG\nGCAGAGAACATCAGAGCTGTGGTTAACAAAATCAGGGGAATGATTGGAAACGAAGTGTATAGTGACCATTTGTCAGTCAT\nGGGCAGGTACACGTACTCAGTGCAAGAAGTTGGAACAGTTTTGTAA",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "EU073985"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Edge Hill virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Edge Hill virus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "UVE/EHV/2000/AU/YMP 48",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "001v-EVA1015",
-      "search:title": "Edge Hill virus, strain UVE/EHV/2000/AU/YMP 48",
-      "search:description": "Freeze-dried Edge hill virus, strain UVE/EHV/2000/AU/YMP 48, complete ORF sequenced.",
-      "search:taxonLabel": "Edge Hill virus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "AMU",
-      "search:countryOfCollection": "Australia",
-      "search:accessionNumber": "EU073985",
-      "search:providerName": "AMU",
-      "search:originatorName": "Oxford Institute of Virology",
-      "search:pathogenName": "Edge Hill virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "AMU"
-      },
       "EVORAO:refSku": "001v-EVA982",
       "@id": "urn:evorao:EVA:AMU:001v-EVA982",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/toscana-virus-strain-uvetosv2005frar-france",
@@ -60090,187 +60862,6 @@
       "search:providerName": "AMU",
       "search:originatorName": "UTMB collection",
       "search:pathogenName": "Dengue virus 2"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "AMU"
-      },
-      "EVORAO:refSku": "001v-EVA960",
-      "@id": "urn:evorao:EVA:AMU:001v-EVA960",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/chikungunya-virus-strain-uvechikv2011cdbrazzamrs1",
-      "dcterms:issued": "2015-09-25T12:39:17+02:00",
-      "dcterms:modified": "2026-05-13T17:25:25+02:00",
-      "dcterms:title": "Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 ",
-      "dcterms:description": "Freeze-dried Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 , Congo 2011, complete coding sequence",
-      "EVORAO:unitDefinition": "1 vial",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 1000,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2011-01-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Congo (the Democratic Republic of the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category A, UN2814",
-      "EVORAO:identificationTechnique": "qRT-PCR   sequencing",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "checked by qRT-PCR on culture supernatant",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:originator": {
-        "@type": "EVORAO:Originator",
-        "foaf:name": "Laboratoire National de Santé Publique"
-      },
-      "EVORAO:passage": "P3",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG3"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Vero E6"
-      },
-      "EVORAO:genomeSequencing": "Complete coding sequence",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:titer": "10E6,57 TCID50/ml",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "AMU",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "KP003813",
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Human blood and mosquitoes.Virus was isolated from adults"
-      },
-      "EVORAO:isolationTechnique": "cell culture",
-      "EVORAO:suspectedEpidemiologicalOrigin": [
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": "republic of congo"
-        },
-        {
-          "@type": "EVORAO:GeographicalOrigin",
-          "dcterms:title": 2011
-        }
-      ],
-      "dcat:keyword": [
-        "AMU",
-        "Cultivable virus",
-        "Virus",
-        "Room Temperature",
-        "25541718",
-        "alphavirus",
-        "Animal virus",
-        "Category A",
-        "UN2814",
-        "chikungunya",
-        "Chikungunya virus",
-        "CHIKV",
-        "Congo (the Democratic Republic of the)",
-        "Human blood and mosquitoes.Virus was isolated from adults",
-        "Human virus",
-        "KP003813",
-        "Laboratoire National de Santé Publique",
-        "republic of congo",
-        "2011",
-        "RG3",
-        "Vero E6"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2011-01-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "KP003813"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Chikungunya virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Chikungunya virus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:genotype": "ECSA",
-        "EVORAO:strain": "UVE/CHIKV/2011/CD/Brazza_MRS1",
-        "EVORAO:hostType": "Animal, Human"
-      },
-      "search:sku": "001v-EVA960",
-      "search:title": "Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 ",
-      "search:description": "Freeze-dried Chikungunya virus, strain UVE/CHIKV/2011/CD/Brazza_MRS1 , Congo 2011, complete coding sequence",
-      "search:taxonLabel": "Chikungunya virus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG3",
-      "search:isolationHostLabel": "Human blood and mosquitoes.Virus was isolated from adults",
-      "search:collectionName": "AMU",
-      "search:countryOfCollection": "Congo (the Democratic Republic of the)",
-      "search:accessionNumber": "KP003813",
-      "search:providerName": "AMU",
-      "search:originatorName": "Laboratoire National de Santé Publique",
-      "search:pathogenName": "Chikungunya virus"
     },
     {
       "@type": "EVORAO:Virus",
@@ -214509,276 +215100,6 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "RIVM"
       },
-      "EVORAO:refSku": "014P-04670",
-      "@id": "urn:evorao:EVA:RIVM:014P-04670",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv1-ns1-recombinant-protein",
-      "dcterms:issued": "2022-04-25T14:30:04+02:00",
-      "dcterms:modified": "2026-02-13T13:27:54+01:00",
-      "dcterms:title": "DENV1 NS1 recombinant protein",
-      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "EVORAO:unitDefinition": "100 ug",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "protein"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:recombinantMaterial": false
-      },
-      "EVORAO:domain": "Full length",
-      "EVORAO:expressedAs": "Soluble",
-      "EVORAO:expressionSystem": "Mammalian cells",
-      "EVORAO:functionalCharacterization": "Functionally characterized",
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:proteinPurification": ">95%",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:tagSequence": "His Cterm",
-      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
-      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "RIVM",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "KT279761.2",
-      "dcat:keyword": [
-        "Protein",
-        "Derived product",
-        "RIVM",
-        "His Cterm",
-        "Antigen",
-        "Dengue virus 1",
-        "Diagnostic reagent",
-        "EURLs",
-        "Human virus",
-        "KT279761.2",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "recombinant protein",
-        "Dry ice",
-        "Riboviria"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "protein",
-      "search:additionalCategory": [
-        "derived product"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "KT279761.2"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Dengue virus 1"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Riboviria"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "014P-04670",
-      "search:title": "DENV1 NS1 recombinant protein",
-      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "search:taxonLabel": "Riboviria",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "RIVM",
-      "search:accessionNumber": "KT279761.2",
-      "search:providerName": "RIVM",
-      "search:pathogenName": "Dengue virus 1"
-    },
-    {
-      "@type": "EVORAO:Protein",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "RIVM"
-      },
-      "EVORAO:refSku": "014P-04671",
-      "@id": "urn:evorao:EVA:RIVM:014P-04671",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv2-ns1-recombinant-protein",
-      "dcterms:issued": "2022-04-25T14:40:34+02:00",
-      "dcterms:modified": "2026-02-13T13:27:39+01:00",
-      "dcterms:title": "DENV2 NS1 recombinant protein",
-      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "EVORAO:unitDefinition": "100 ug",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "protein"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "Available within 4 weeks",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:recombinantMaterial": false
-      },
-      "EVORAO:domain": "Full length",
-      "EVORAO:expressedAs": "Soluble",
-      "EVORAO:expressionSystem": "Mammalian cells",
-      "EVORAO:functionalCharacterization": "Functionally characterized",
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:proteinPurification": ">95%",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:tagSequence": "His Cterm",
-      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
-      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "RIVM",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "AII99332.1",
-      "dcat:keyword": [
-        "Protein",
-        "Derived product",
-        "RIVM",
-        "His Cterm",
-        "AII99332.1",
-        "Antigen",
-        "Dengue virus 2",
-        "Diagnostic reagent",
-        "EURLs",
-        "Human virus",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "recombinant protein",
-        "Dry ice",
-        "Riboviria"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "protein",
-      "search:additionalCategory": [
-        "derived product"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "AII99332.1"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Dengue virus 2"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Riboviria"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "014P-04671",
-      "search:title": "DENV2 NS1 recombinant protein",
-      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "search:taxonLabel": "Riboviria",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "RIVM",
-      "search:accessionNumber": "AII99332.1",
-      "search:providerName": "RIVM",
-      "search:pathogenName": "Dengue virus 2"
-    },
-    {
-      "@type": "EVORAO:Protein",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "RIVM"
-      },
       "EVORAO:refSku": "014P-04672",
       "@id": "urn:evorao:EVA:RIVM:014P-04672",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv3-ns1-recombinant-protein",
@@ -241252,162 +241573,6 @@
       "search:countryOfCollection": "France",
       "search:providerName": "IP",
       "search:pathogenName": "Influenza B virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "CUB"
-      },
-      "EVORAO:refSku": "003V-06243",
-      "@id": "urn:evorao:EVA:CUB:003V-06243",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/oropouche-virus-human-1982",
-      "dcterms:issued": "2025-09-09T11:35:06+02:00",
-      "dcterms:modified": "2025-09-09T11:35:06+02:00",
-      "dcterms:title": "Oropouche virus, human, 1982",
-      "dcterms:description": "Inactivated Oropouche virus",
-      "EVORAO:unitDefinition": "freeze dried and inactivated Oropouche virus, one vial",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "inactivated virus"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "inactivated virus"
-        }
-      ],
-      "EVORAO:unitCost": 6000,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "1982-02-11"
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:infectivity": "Infectivity tested",
-      "EVORAO:mycoplasmicContent": "Not tested",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG3"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "VeroE6"
-      },
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:specialFeature": "Reference Strain",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:cultivability": "Inactivated virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "CUB",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "dcat:keyword": [
-        "Inactivated virus",
-        "CUB",
-        "Virus",
-        "Room Temperature",
-        "Amarillovirales",
-        "BeAn19991-like",
-        "Flasuviricetes",
-        "Flaviviridae",
-        "Human virus",
-        "Kitrinoviricota",
-        "NON DANGEROUS GOODS",
-        "Oropouche virus",
-        "Orthoflavivirus",
-        "Orthoflavivirus flavi",
-        "Orthornavirae",
-        "Reference Strain",
-        "RG3",
-        "Riboviria",
-        "VeroE6",
-        "Orthobunyavirus",
-        "Oropouche orthobunyavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "inactivated virus",
-        "inactivated virus"
-      ],
-      "search:collectionDate": "1982-02-11",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "> 003V-06243 | KP052850.1 Oropouche virus strain BeAn19991 segment L, complete sequence\nAGTAGTGTACTCCTATTTCGAAACAAACAAAAACAATCTCAAAATGTCACAACTGTTGCTCAACCAATATCGGAATAGGA\nTATTGCACTGCCGTGAACCTGAGATAGCAAAGGATATATGGCGAGATCTATTAAATGATCGACACAATTACTTTTCTCGG\nGAATTTTGCAGAGCTGCAAATCTTGAGTACAGAAATGATGTTCCTGCTGAGGATATTTGTGCTGAAGTTCTTGATGGTTA\nTAAAGCAAGGAAAGTTCGCTTTTGTACACCTGATAATTACTTACTACATGATGGAAAGATGTATATAATAGACTTCAAAG\nTGTCTGTAGACGACCGATCTTCTAGAATCACAAGGGAGAAATATAATGAGATTTTTGGAGAGGTATTCAATCCAGAAGGT\nGTAGATTTTGAAATTGTTATTATTAGATTAGATCCTTCAAATATGACTATACATGTGGACTCTCGAGATTTCGTGAATAC\nAATTGGGCCGATTACATTAAACATTAGTATGCAATGGTTTTTTGATATGAAAGACTTCTTGTTCGGGAAATTTCGGGATG\nATGATAAATTCCATGCTATAATAAGTCAAGGAGAATTCACAATGACATTGCCATGGATTGAAGAAGACACCCCAGAATTG\nCTTACTCATCCTATATACAATGAATTCATGAGTTCAATGCCAGAGGCAGAACAGGCCCTATTCAAGGAAGCATTGGAATT\nCAAATCATTTGGGGCAGAAAAATGGAATATCTTTTTGAAGGGGGTGATGTCAAAGTATGGTGAATATTATAAAGAATTTA\nCTAAAGGACATGCTCATTCTATATTTCTGACAACAGGGGACTACCCCAAGCCAGACAAAGACCAAATTTCAGCAGGTTGG\nAGAGAAATGGTAAACAGAGTAAGCTCTGAACGTGACATGTCAAATGACATAAATCAGGAAAAACCAAGCATGCATTTTAT\nATGGGCAAAGAATGATTCAAATAGCAACAATAATATACAAAAGCTAATCAAACTATCTAAATCACTGCAAGCTATGAGCG\nGGACAGGGAGCTATGTAAATGCTTTCAAGTCATTAGGGAGATTAATGGATATATCATCAGATGTTAAAAAATATGAATCA\nTTTTGTGGGAAATTGAAATCTCTGGCAAGGTCTAGTATAAAAAAACTTGACAGGAAAATAGAGCCAATACAAATTGGGAC\nTGCAACTGTCTTATGGGAACAGCAATTTAAACTAGATACAGATGTTATAAAAAGAGAAGACAGAATACATTTAATGAAAG\nATTATTTTGGGATCGGTAAGCACAAATCATTTTCAAAGAAATTAAACAACGACATAAATACTGATAAGCCTAAAATATTA\nAATTTCAACAATGATGATATAGTCAGGAAATGCAAAGATAAATATAATCAAGTCATACATAACCTATCCCAAATCAATGA\nATTAGATAAGATTGGAAACTACCTAGAGCACTTTTCAGCTAAAATTAGTGCCTGCAGTGTAGAAATGTGGGATTTTATAT\nATAATACAACCAAAACTAAATACTGGCAATGCATCAATGACTATTCCACCCTAATGAAAAACATGTTAGCTGTCTCTCAA\nTATAATAGACACAATACGTTTAGAATTGTCTCATGTGCAAACAATAATGTATTTGGTCTAGTAATGCCAAGCTCAGATAT\nAAAGACAAAAAAAGCAACTTTAGTCTATGCAATAATGGCTCTCCATAATGAGGAGGCAGAGATAGCAGAACTTGGCTCAC\nTCTACTCAACTTTTAAGACAGCAACAGGATATATTTCAATATCAAAGGCTTTTAGGCTGGATAAAGAAAGATGCCAACGC\nATAGTATCCTCTCCAGGCTTGTTCCTCATGACAAGCTGCCTATTATTCAACGGTAACAAGAGTTTAGAATTTGATAAATT\nACTAGGATTTTCATTTTTTACGTCAATATCAATTACGAAAGCTATGCTCTCCCTTACTGAGCCTTCACGTTATATGATCA\nTGAACTCGTTAGCAGTTTCCAGCCATGTAAGAGAGTATATATCTGAAAAATTCTCCCCTTATACAAAAACATCATTTTCT\nGTGGTAATGACAGACTTAATCAAGAAGGGTTGCTATTCAGCATATGAACAGAGAAAAAAAGTACAAATAAGAGACATAAA\nATTAACAGATTATGATATAACACAAAAGGGAGTGGATTCCAAAAGAGATCTTAAATCTATTTGGTTCCCAGGAAAGGTAA\nACCTGAAAGAATATTTAAACCAAATTTATCTACCATTTTATTTTAACTCTAAAGGATTACATGAAAAACATCATGTCTTG\nATAGATTTGGCTAAAACAGTACTAGAAATCGAAAAAGAGCAAAGGGAGTCATTACCTGAGCCATGGTCAGAGATACCTGC\nTAAGCAGACTGTCAACTTAAATGTTTTAATTTACTCAATTGCAAGGAACTTGAATTTAGATACTTCAAGACATAATTTTG\nTAAGAAGCCGGGTGGAAAACGCAAATAATTTCAACAGATCTATAACGACAATATCTACTTTTACCAGCTCAAAATCATGC\nATTAAGATTGGTGATTTTGAAGAAGAAAAAAAGAGAAAAACTAAGAATGATACAAAGAAACTTGCAAAGGATATTTCTAA\nATTAACCATAGCCAACCCAGCATTCTTAGATGAGATCACAAACGAACATGAGATAAGGCATTCAACTTATGAGGACTTAA\nAACAATCTATCCCAGATTACACAGATTATATGTCTGTGAAAGTTTTTGACAGATTGTACGAGAAGATTACTACCAATGAA\nATAAATGATAAGGAAACAGTCAAGCTGATTCTAGAGACCATGAAAAAACATAAAATATTTCATTTTGGATTCTTCAATAA\nAGGACAAAAAACAGCCAAAGATAGAGAAATATTTTTAGGTGAATTTGAAGCAAAAATGTGTCTGTACCTTGTCGAAAGAA\nTAGCTAAAGAGAGGTGCAAATTAAACCCTGAAGAAATGATAAGTGAACCAGGCGACTCGAAACTAAGGGTATTAGAGAAG\nCAATCAGAAGACGAAATCAGGTATATTAGCAATACAATAAAGACATTAGGGAATGCCATAGAGGACTTGCAATCTGGATC\nTTTAAATTGGGCAGATATATGCGAAAACAAAGCAAGAGGACTTAAGATAGAAATAAATGCTGATATGTCCAAATGGAGTG\nCCCAAGATGTACTTTTTAAATATTTTTGGTTGATAGTGCTTGATCCCATCTTATATCCTGCTGAGAGGAAAAGGATAATT\nTATTTCCTCTGTAATTATATGCAGAAAAGGCTTATAATGCCCGATGAATTGCTCACTACTATATTGGATCAAAGAGTTCC\nTTATTCAAATGACATAATTGGATTAATGACAAACAATTATAGGTCTAATACAGTAGAAATAAAGCGTAACTGGCTTCAAG\nGCAACTTAAATTATACAAGCAGTTACTTACACAGCTGTAGTATGTCTGTGTACAAAGATATAATAAGAGAAGCAGCAATA\nTTATTAGAAGGAGAAGCCCTTGTGAACTCAATGGTACATTCTGATGATAATCAAACATCTATATGTATGGTGCAGAATAA\nATTACCAGATGACAATATAATTGAATTTTGCATTAAGATATTCGAGAAGATATGCTTAACTTTTGGCAATCAGGCAAATA\nTGAAGAAGACATATCTAACTAACTTCATCAAAGAGTTTGTTTCTTTATTTAATATACATGGAGAACCATTTTCTATATAT\nGGGAGATTTCTACTCACAGCAGTAGGAGACTGTGCCTATCTAGGGCCTTATGAAGATTTAGCAAGTAGGCTATCTGCAAC\nACAAACTGCTATAAAGCATGGTTGCCCACCATCACTTGCATGGGTATCTATCGCTCTAAATCACTGGATAACCCACACTA\nCATATAATATGTTGCCTGGCCAAAATAATGACCCGTTACCATTCTTCCCTACTAACAATAGAAGTGAAATACCAGTAGAG\nATGTGCGGAATACTAGAAAGTGATTTATCAACAATTGCACTAACTGGTTTAGAAGCAGGGAATGTCACGTTTCTAACAAA\nTATAGCAAGGAAGTTATCATCCCCAATCTTACAAAGAGAAAGTATTCAAGATCAATACAATTCTATAGAAAAGTGGGATC\nTGAGCAAATTATCACAGATCGACATTCTAAGGCTTAAAATGCTCAGGTATATATCTCTTGATAGTTCAGTCACATCTGAT\nGATGGTATGGGGGAGACTAGTGAAATGAGATCTCGATCACTTTTAACACCTCGTAAATTCACAACAAGTGGGTCACTTAA\nTAGGTTGAAATCATATAAAGACTTTCAAGATATAATAGCAGATGAGGACAAGACAAACGAACTATTTGAGAATTTCATTA\nGACACCCAGAGTTACTGGTTACAAAAGGCGAAACATTTGAAGAATTTGTTAATACGATATTATTTAGGTACAATTCAAAG\nAAATTTAAAGAATCTTTGTCAATACAAAACCCAGCACAGCTTTTTATTGAGCAAATATTATTTTCCAATAAACCAGTAAT\nTGACTACACTAGCATACATGACAAGATTTTTGGATTACAAGACATGCCAGGAATTGAAGAACTAGATACAATTATAGGTC\nGCAAAACATTTGTTGAGAGTTATGTTCAAATCGTAGATGACTTAAGCAATTTAACATTGGATATAAACGATGTCAAGACT\nATATTTGCCTTTTGTCTTATGAATGACCCACTACTGATCACATCTGCTAACAATATAATAATGTCTGTTAAGGGACATAG\nTCAAGAAAGAATAGGTCAATCAGCATGCAAAATGCCAGAGGTCCGAAGTCTAAAACTCATACATTATTCACCAGCAGTTG\nTTTTGAGAGCCTATGTGAGAGGGCCAACAAATGTACCGAATGTAGATATAGATGAACTTGCAAGGGATCTATCTCATTTA\nGAAGACTTCATACAAAGTACAAAACTCAGAGAAAATATGAGAGAGAGAATAGAAATAAATGAGAAGCGGCACTTAGGAAG\nGGATTTCAAATTTGAAATCAAAGAACTAACTAGATTTTACCAAGTGTGTTATGATTACATAAAGTCTACAGAACATAAAG\nTCAAGGTATTCATATTGCCATACAAAGTTTTCACATCAATAGAATTCTGCGGGGCACTGACAGGTAACTTGATAAATGAC\nAAATTATGGTACATAACGCATTATTTGAAAAATATAGTGTCTACTACACATAAGGCACAAATTTCTTCTTCACCTGAATT\nGGAATTGCAAATAGCTGATGAGGCACTAAGACTAGTAGCACATTTTGCTGATACTTTCTTGGCATCAGAATCAAGAATAC\nAATTTCTGAAGAAAATTATTGAAGAATTCACATACAAAGGGATACCTGTAAAACATTTATACTCAAAAATAAAGAACTCC\nAAGTTGAGGGTTAAATTTCTAGGGATTCTTTTATGGTTAGATGATCTAACACAGAATGATCTGGATAAATTTGATGCAGA\nTAAATCAGATGAAAAGATTATATGGAATAACTGGCAAGTGTCAAGAGATATGAATACTGGACCAATAGACTTAATGATAA\nGCGGTTACTCTAGACAGCTGCGGATCACTGGGGAAGATGACAAATTGATTGCTGCTGAATTGCAGGTTACTAGATTGTCA\nGAAGATTTAATTTATAGACACGGTCAGGCAATGTTGAATAAGCCACACGGCTTAAAGCTTGAAAAAATGCAACCTGTGAC\nTGAGATGTCTAAACGATTACATTATATCGTTTTCCAGCAAAGATCACGGAAACGATACTTCTATTCTATATTACCCACCC\nAAGTAATTGAGGACCATAATTCTAGAGTTGAATCATCTAGGCTAAGCAGAGATTCAAAATGGGTTCCTGTATGCCCTGTT\nGCAATATCAAAACTCTACCAACAAGGACGGCCTATACTTTCCAAAGTTAGAAATCTGAATATGCAGACTCATTCGCTTTC\nCAGAATACAAGTTAATGTAGATGAATATGCCATCACGAGAAGAGCACATTTTCAGAAAATGCCTTTCTTCGAAGGACCAT\nCAATCCCTTCTGGTGGTATGGATTTGTCTGAGTTGATGAAATCTACATCCCTATTAAGCTTGAATTATGATAACATAAAA\nAATGCATCCTTATTGGACATGTCTAGGGTATTTAAGTGCAATGGCAGTGAAGATGACCAAATGGCTTTCGAATTTCTATC\nGGACGAAATTTTGGAGCAAGATGTAGTTGAAGAAATAGAATGCAACCCTATATTTTCTATTAGTTATACAAAAAGAGGAG\nAATCCAATATGACTTATAAAAATGCTTTCCACAAAGCCTTAATCTCAGAATGTGACAAATTTGAAGAAGCATTTGACTTC\nCTCGACATGGGATTTTGCTCGAATGAAAATCTTAGTATTCTGGAGGAAATACATTGGATAATCAGTTATTTAAAAACAAA\nTCAATGGTCTACGGAACTAGACAATTGTATTCACATGTGCATGTACAGGAATGGATATGATGCAGAATATCATAAATTTG\nATATACCCTCTAAATTCCTCAAAGACCCAATAAACCGAACAATAAATTGGACTGAAGTCATTGAATTTATATTATTAATT\nGAAGATTTCCAAACAAAAATTGAGCCATGGTCTAGTATGAAGTCACACTTCTGTTCAAAAGCACACAGTGTAGCACTAGA\nGTGTATGAAAAATGAGAAAAGATCATTGGCAGAATTTGTAGACAAAAGTAAGAAAACTGGCAAATCCAAATTTGACTTCT\nAAGGTATACACATGTAAAAGTAGTGTTTGTTTCTAAATAGGAGCACACTACT"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": [
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "Oropouche virus"
-          },
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "BeAn19991-like"
-          }
-        ],
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthobunyavirus, Oropouche orthobunyavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "BeAn19991-like",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "003V-06243",
-      "search:title": "Oropouche virus, human, 1982",
-      "search:description": "Inactivated Oropouche virus",
-      "search:taxonLabel": "Orthobunyavirus, Oropouche orthobunyavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG3",
-      "search:collectionName": "CUB",
-      "search:providerName": "CUB",
-      "search:pathogenName": "Oropouche virus, BeAn19991-like"
     },
     {
       "@type": "EVORAO:DetectionKit",
@@ -282979,182 +283144,6 @@
       "search:countryOfCollection": "Italy",
       "search:providerName": "IZSLER",
       "search:pathogenName": "Bovine coronavirus"
-    },
-    {
-      "@type": "EVORAO:NucleicAcid",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "BNI"
-      },
-      "EVORAO:refSku": "002N-05983",
-      "@id": "urn:evorao:EVA:BNI:002N-05983",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/nucleic-acid/t7-polymerase-rescue-system-recombinant-mopeia-virus-wt",
-      "dcterms:issued": "2024-07-26T09:50:16+02:00",
-      "dcterms:modified": "2024-07-26T09:50:16+02:00",
-      "dcterms:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
-      "dcterms:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
-      "EVORAO:unitDefinition": "4x 100 ng",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "nucleic acid"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "expression plasmid"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "DNA template for recombinant virus or replicon"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cloned nucleic acid"
-        }
-      ],
-      "EVORAO:unitCost": 1000,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Mozambique"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:biosafetyRestrictions": "BSL2",
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:clonedNucleicAcid": true,
-      "EVORAO:clonedIntoPlasmid": {
-        "@type": "EVORAO:ExpressionVector",
-        "dcterms:title": "pCAGGS (NP and L) and pDP (S and L segment)"
-      },
-      "EVORAO:plasmidSelection": {
-        "@type": "EVORAO:PlasmidSelection",
-        "dcterms:title": "Ampicillin"
-      },
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/nucleic-acid-163710j.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "JN561685, JN561684"
-        }
-      },
-      "EVORAO:regionEncompassedInThisProduct": "S segment, L segment, NP L protein",
-      "EVORAO:sequenceChecked": true,
-      "EVORAO:sequencing": "Fully sequenced",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:storageConditions": "TE Buffer -20C",
-      "EVORAO:tagSequence": "No Tag",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "BNI",
-        "EVORAO:collectionDataProvider": {
-          "@type": "EVORAO:DataProvider",
-          "dcterms:title": "European Virus Archive",
-          "EVORAO:homepage": "https://www.european-virus-archive.com/",
-          "EVORAO:license": {
-            "@id": "https://creativecommons.org/licenses/by/4.0/",
-            "@type": "EVORAO:License",
-            "dcterms:title": "CC-BY 4.0",
-            "EVORAO:logo": {
-              "@id": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "@type": "EVORAO:Image",
-              "EVORAO:contentUrl": "https://cdn.european-virus-archive.com/sites/default/files/LOGO_EVA.svg",
-              "EVORAO:format": "image/svg+xml",
-              "foaf:name": "European Virus Archive - AISBL"
-            },
-            "EVORAO:resourceUrl": "https://creativecommons.org/licenses/by/4.0/",
-            "EVORAO:licensingOrAttribution": "European Virus Archive - AISBL (EVA). Public catalogue data and metadata; adapted and enriched for the EVORA Portal. https://www.european-virus-archive.com/legal-mentions#open-licence-and-data-reuse"
-          }
-        }
-      },
-      "EVORAO:accessionNumber": "JN561685, JN561684",
-      "EVORAO:doi": "DOI: 10.3390/v14091869",
-      "dcat:keyword": [
-        "Expression plasmid",
-        "Nucleic Acid",
-        "BNI",
-        "DNA template for recombinant virus or replicon",
-        "Cloned nucleic acid",
-        "Derived product",
-        "Room Temperature",
-        "Ampicillin",
-        "Animal virus",
-        "DOI: 10.3390/v14091869",
-        "JN561684",
-        "JN561685",
-        "L and NP expression plasmids",
-        "Mopeia mammarenavirus",
-        "mopeia virus",
-        "Mozambique",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "pCAGGS (NP and L) and pDP (S and L segment)",
-        "S and L segment",
-        "T7 Polymerase",
-        "No Tag"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "nucleic acid",
-      "search:additionalCategory": [
-        "expression plasmid",
-        "DNA template for recombinant virus or replicon",
-        "derived product",
-        "cloned nucleic acid"
-      ],
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "002N-05983",
-      "search:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
-      "search:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
-      "search:taxonLabel": "Mopeia mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "BNI",
-      "search:countryOfCollection": "Mozambique",
-      "search:accessionNumber": "JN561685, JN561684",
-      "search:providerName": "BNI",
-      "search:pathogenName": "Mopeia mammarenavirus"
     },
     {
       "@type": "EVORAO:Virus",

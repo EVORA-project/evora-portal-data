@@ -22,6 +22,585 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "DSMZ"
       },
+      "EVORAO:refSku": "027V-04624",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04624",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/watermelon-mosaic-virus-wmv-isolate-dsmz-pv-0394",
+      "dcterms:issued": "2022-03-01T17:35:21+01:00",
+      "dcterms:modified": "2026-03-05T11:18:41+01:00",
+      "dcterms:title": "Watermelon mosaic virus (WMV) isolate DSMZ PV-0394",
+      "dcterms:description": "Infectious Watermelon mosaic virus (WMV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1993-09-30",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Italy"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "V. Lisa"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Cucurbita pepo"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MW197134",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Cucurbita pepo"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Cucurbita pepo",
+        "Italy",
+        "Mechanical inoculation",
+        "MW197134",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "V. Lisa",
+        "Watermelon mosaic virus (WMV)",
+        "Watermelon mosaic virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1993-09-30",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MW197134"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Watermelon mosaic virus (WMV)"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Watermelon mosaic virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "Z215",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04624",
+      "search:title": "Watermelon mosaic virus (WMV) isolate DSMZ PV-0394",
+      "search:description": "Infectious Watermelon mosaic virus (WMV) isolate",
+      "search:taxonLabel": "Watermelon mosaic virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Cucurbita pepo",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Italy",
+      "search:accessionNumber": "MW197134",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "V. Lisa",
+      "search:pathogenName": "Watermelon mosaic virus (WMV)"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04625",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04625",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/watermelon-silver-mottle-orthotospovirus-wsmov-isolate-dsmz-pv-0283",
+      "dcterms:issued": "2022-03-01T17:38:48+01:00",
+      "dcterms:modified": "2026-03-05T11:18:13+01:00",
+      "dcterms:title": "Watermelon silver mottle orthotospovirus (WSMoV) isolate DSMZ PV-0283",
+      "dcterms:description": "Infectious Watermelon silver mottle orthotospovirus (WSMoV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1991-05-01",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Taiwan (Province of China)"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "S.K. Green"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana benthamiana"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MW051788, MW051789, MW051790",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Solanum lycopersicum"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Mechanical inoculation",
+        "MW051788",
+        "MW051789",
+        "MW051790",
+        "Nicotiana benthamiana",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "S.K. Green",
+        "Solanum lycopersicum",
+        "Taiwan (Province of China)",
+        "Watermelon silver mottle orthotospovirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1991-05-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MW051788, MW051789, MW051790"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Watermelon silver mottle orthotospovirus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Watermelon silver mottle orthotospovirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04625",
+      "search:title": "Watermelon silver mottle orthotospovirus (WSMoV) isolate DSMZ PV-0283",
+      "search:description": "Infectious Watermelon silver mottle orthotospovirus (WSMoV) isolate",
+      "search:taxonLabel": "Watermelon silver mottle orthotospovirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Solanum lycopersicum",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Taiwan (Province of China)",
+      "search:accessionNumber": "MW051788, MW051789, MW051790",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "S.K. Green",
+      "search:pathogenName": "Watermelon silver mottle orthotospovirus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04626",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04626",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/wheat-streak-mosaic-virus-wsmv-isolate-dsmz-pv-0356",
+      "dcterms:issued": "2022-03-01T17:41:19+01:00",
+      "dcterms:modified": "2026-03-05T11:17:43+01:00",
+      "dcterms:title": "Wheat streak mosaic virus (WSMV) isolate DSMZ PV-0356",
+      "dcterms:description": "Infectious Wheat streak mosaic virus (WSMV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1992-07-04",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Ukraine"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "J. Atabekov"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Triticum aestivum"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MZ202336",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Triticum aestivum"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "J. Atabekov",
+        "Mechanical inoculation",
+        "MZ202336",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Triticum aestivum",
+        "Ukraine",
+        "Wheat streak mosaic virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1992-07-04",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MZ202336"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Wheat streak mosaic virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Wheat streak mosaic virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04626",
+      "search:title": "Wheat streak mosaic virus (WSMV) isolate DSMZ PV-0356",
+      "search:description": "Infectious Wheat streak mosaic virus (WSMV) isolate",
+      "search:taxonLabel": "Wheat streak mosaic virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Triticum aestivum",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Ukraine",
+      "search:accessionNumber": "MZ202336",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "J. Atabekov",
+      "search:pathogenName": "Wheat streak mosaic virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04627",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04627",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/white-clover-mosaic-virus-wclmv-isolate-dsmz-pv-0310",
+      "dcterms:issued": "2022-03-01T17:44:32+01:00",
+      "dcterms:modified": "2026-03-05T11:17:18+01:00",
+      "dcterms:title": "White clover mosaic virus (WClMV) isolate DSMZ PV-0310",
+      "dcterms:description": "Infectious White clover mosaic virus (WClMV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1990-11-08",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Denmark"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "N. Paludan"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Trifolium incarnatum"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MW248353",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Trifolium repens"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Denmark",
+        "Mechanical inoculation",
+        "MW248353",
+        "N. Paludan",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Trifolium incarnatum",
+        "Trifolium repens",
+        "White clover mosaic virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1990-11-08",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MW248353"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "White clover mosaic virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "White clover mosaic virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "39-6",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04627",
+      "search:title": "White clover mosaic virus (WClMV) isolate DSMZ PV-0310",
+      "search:description": "Infectious White clover mosaic virus (WClMV) isolate",
+      "search:taxonLabel": "White clover mosaic virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Trifolium repens",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Denmark",
+      "search:accessionNumber": "MW248353",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "N. Paludan",
+      "search:pathogenName": "White clover mosaic virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
       "EVORAO:refSku": "027V-04628",
       "@id": "urn:evorao:EVA:DSMZ:027V-04628",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/wild-potato-mosaic-virus-wpmv-isolate-dsmz-pv-0248",
@@ -48127,238 +48706,6 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "RIVM"
       },
-      "EVORAO:refSku": "014P-04670",
-      "@id": "urn:evorao:EVA:RIVM:014P-04670",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv1-ns1-recombinant-protein",
-      "dcterms:issued": "2022-04-25T14:30:04+02:00",
-      "dcterms:modified": "2026-02-13T13:27:54+01:00",
-      "dcterms:title": "DENV1 NS1 recombinant protein",
-      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "EVORAO:unitDefinition": "100 ug",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "protein"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:recombinantMaterial": false
-      },
-      "EVORAO:domain": "Full length",
-      "EVORAO:expressedAs": "Soluble",
-      "EVORAO:expressionSystem": "Mammalian cells",
-      "EVORAO:functionalCharacterization": "Functionally characterized",
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:proteinPurification": ">95%",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:tagSequence": "His Cterm",
-      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
-      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "RIVM"
-      },
-      "EVORAO:accessionNumber": "KT279761.2",
-      "dcat:keyword": [
-        "Protein",
-        "Derived product",
-        "RIVM",
-        "His Cterm",
-        "Antigen",
-        "Dengue virus 1",
-        "Diagnostic reagent",
-        "EURLs",
-        "Human virus",
-        "KT279761.2",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "recombinant protein",
-        "Dry ice",
-        "Riboviria"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "protein",
-      "search:additionalCategory": [
-        "derived product"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "KT279761.2"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Dengue virus 1"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Riboviria"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "014P-04670",
-      "search:title": "DENV1 NS1 recombinant protein",
-      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "search:taxonLabel": "Riboviria",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "RIVM",
-      "search:accessionNumber": "KT279761.2",
-      "search:providerName": "RIVM",
-      "search:pathogenName": "Dengue virus 1"
-    },
-    {
-      "@type": "EVORAO:Protein",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "RIVM"
-      },
-      "EVORAO:refSku": "014P-04671",
-      "@id": "urn:evorao:EVA:RIVM:014P-04671",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv2-ns1-recombinant-protein",
-      "dcterms:issued": "2022-04-25T14:40:34+02:00",
-      "dcterms:modified": "2026-02-13T13:27:39+01:00",
-      "dcterms:title": "DENV2 NS1 recombinant protein",
-      "dcterms:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "EVORAO:unitDefinition": "100 ug",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "protein"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        }
-      ],
-      "EVORAO:unitCost": 400,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "Available within 4 weeks",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:recombinantMaterial": false
-      },
-      "EVORAO:domain": "Full length",
-      "EVORAO:expressedAs": "Soluble",
-      "EVORAO:expressionSystem": "Mammalian cells",
-      "EVORAO:functionalCharacterization": "Functionally characterized",
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/Protein2.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:proteinPurification": ">95%",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:tagSequence": "His Cterm",
-      "EVORAO:tagStatusOfTheSolubilizedProtein": "Uncleaved Tag",
-      "EVORAO:typeOfFunctionalCharacterization": "Antigenic",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "RIVM"
-      },
-      "EVORAO:accessionNumber": "AII99332.1",
-      "dcat:keyword": [
-        "Protein",
-        "Derived product",
-        "RIVM",
-        "His Cterm",
-        "AII99332.1",
-        "Antigen",
-        "Dengue virus 2",
-        "Diagnostic reagent",
-        "EURLs",
-        "Human virus",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "recombinant protein",
-        "Dry ice",
-        "Riboviria"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "protein",
-      "search:additionalCategory": [
-        "derived product"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "AII99332.1"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Dengue virus 2"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Riboviria"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "014P-04671",
-      "search:title": "DENV2 NS1 recombinant protein",
-      "search:description": "Purified recombinant NS1 protein (C-terminal His-Tagged) expressed in mammalian HEK293F cells as secreted protein",
-      "search:taxonLabel": "Riboviria",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "RIVM",
-      "search:accessionNumber": "AII99332.1",
-      "search:providerName": "RIVM",
-      "search:pathogenName": "Dengue virus 2"
-    },
-    {
-      "@type": "EVORAO:Protein",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "RIVM"
-      },
       "EVORAO:refSku": "014P-04672",
       "@id": "urn:evorao:EVA:RIVM:014P-04672",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/protein/denv3-ns1-recombinant-protein",
@@ -71811,143 +72158,6 @@
       "search:countryOfCollection": "France",
       "search:providerName": "IP",
       "search:pathogenName": "Influenza B virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "CUB"
-      },
-      "EVORAO:refSku": "003V-06243",
-      "@id": "urn:evorao:EVA:CUB:003V-06243",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/oropouche-virus-human-1982",
-      "dcterms:issued": "2025-09-09T11:35:06+02:00",
-      "dcterms:modified": "2025-09-09T11:35:06+02:00",
-      "dcterms:title": "Oropouche virus, human, 1982",
-      "dcterms:description": "Inactivated Oropouche virus",
-      "EVORAO:unitDefinition": "freeze dried and inactivated Oropouche virus, one vial",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "inactivated virus"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "inactivated virus"
-        }
-      ],
-      "EVORAO:unitCost": 6000,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "1982-02-11"
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:infectivity": "Infectivity tested",
-      "EVORAO:mycoplasmicContent": "Not tested",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG3"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "VeroE6"
-      },
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:specialFeature": "Reference Strain",
-      "EVORAO:storageConditions": "Freeze Dried",
-      "EVORAO:cultivability": "Inactivated virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "CUB"
-      },
-      "dcat:keyword": [
-        "Inactivated virus",
-        "CUB",
-        "Virus",
-        "Room Temperature",
-        "Amarillovirales",
-        "BeAn19991-like",
-        "Flasuviricetes",
-        "Flaviviridae",
-        "Human virus",
-        "Kitrinoviricota",
-        "NON DANGEROUS GOODS",
-        "Oropouche virus",
-        "Orthoflavivirus",
-        "Orthoflavivirus flavi",
-        "Orthornavirae",
-        "Reference Strain",
-        "RG3",
-        "Riboviria",
-        "VeroE6",
-        "Orthobunyavirus",
-        "Oropouche orthobunyavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "inactivated virus",
-        "inactivated virus"
-      ],
-      "search:collectionDate": "1982-02-11",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "> 003V-06243 | KP052850.1 Oropouche virus strain BeAn19991 segment L, complete sequence\nAGTAGTGTACTCCTATTTCGAAACAAACAAAAACAATCTCAAAATGTCACAACTGTTGCTCAACCAATATCGGAATAGGA\nTATTGCACTGCCGTGAACCTGAGATAGCAAAGGATATATGGCGAGATCTATTAAATGATCGACACAATTACTTTTCTCGG\nGAATTTTGCAGAGCTGCAAATCTTGAGTACAGAAATGATGTTCCTGCTGAGGATATTTGTGCTGAAGTTCTTGATGGTTA\nTAAAGCAAGGAAAGTTCGCTTTTGTACACCTGATAATTACTTACTACATGATGGAAAGATGTATATAATAGACTTCAAAG\nTGTCTGTAGACGACCGATCTTCTAGAATCACAAGGGAGAAATATAATGAGATTTTTGGAGAGGTATTCAATCCAGAAGGT\nGTAGATTTTGAAATTGTTATTATTAGATTAGATCCTTCAAATATGACTATACATGTGGACTCTCGAGATTTCGTGAATAC\nAATTGGGCCGATTACATTAAACATTAGTATGCAATGGTTTTTTGATATGAAAGACTTCTTGTTCGGGAAATTTCGGGATG\nATGATAAATTCCATGCTATAATAAGTCAAGGAGAATTCACAATGACATTGCCATGGATTGAAGAAGACACCCCAGAATTG\nCTTACTCATCCTATATACAATGAATTCATGAGTTCAATGCCAGAGGCAGAACAGGCCCTATTCAAGGAAGCATTGGAATT\nCAAATCATTTGGGGCAGAAAAATGGAATATCTTTTTGAAGGGGGTGATGTCAAAGTATGGTGAATATTATAAAGAATTTA\nCTAAAGGACATGCTCATTCTATATTTCTGACAACAGGGGACTACCCCAAGCCAGACAAAGACCAAATTTCAGCAGGTTGG\nAGAGAAATGGTAAACAGAGTAAGCTCTGAACGTGACATGTCAAATGACATAAATCAGGAAAAACCAAGCATGCATTTTAT\nATGGGCAAAGAATGATTCAAATAGCAACAATAATATACAAAAGCTAATCAAACTATCTAAATCACTGCAAGCTATGAGCG\nGGACAGGGAGCTATGTAAATGCTTTCAAGTCATTAGGGAGATTAATGGATATATCATCAGATGTTAAAAAATATGAATCA\nTTTTGTGGGAAATTGAAATCTCTGGCAAGGTCTAGTATAAAAAAACTTGACAGGAAAATAGAGCCAATACAAATTGGGAC\nTGCAACTGTCTTATGGGAACAGCAATTTAAACTAGATACAGATGTTATAAAAAGAGAAGACAGAATACATTTAATGAAAG\nATTATTTTGGGATCGGTAAGCACAAATCATTTTCAAAGAAATTAAACAACGACATAAATACTGATAAGCCTAAAATATTA\nAATTTCAACAATGATGATATAGTCAGGAAATGCAAAGATAAATATAATCAAGTCATACATAACCTATCCCAAATCAATGA\nATTAGATAAGATTGGAAACTACCTAGAGCACTTTTCAGCTAAAATTAGTGCCTGCAGTGTAGAAATGTGGGATTTTATAT\nATAATACAACCAAAACTAAATACTGGCAATGCATCAATGACTATTCCACCCTAATGAAAAACATGTTAGCTGTCTCTCAA\nTATAATAGACACAATACGTTTAGAATTGTCTCATGTGCAAACAATAATGTATTTGGTCTAGTAATGCCAAGCTCAGATAT\nAAAGACAAAAAAAGCAACTTTAGTCTATGCAATAATGGCTCTCCATAATGAGGAGGCAGAGATAGCAGAACTTGGCTCAC\nTCTACTCAACTTTTAAGACAGCAACAGGATATATTTCAATATCAAAGGCTTTTAGGCTGGATAAAGAAAGATGCCAACGC\nATAGTATCCTCTCCAGGCTTGTTCCTCATGACAAGCTGCCTATTATTCAACGGTAACAAGAGTTTAGAATTTGATAAATT\nACTAGGATTTTCATTTTTTACGTCAATATCAATTACGAAAGCTATGCTCTCCCTTACTGAGCCTTCACGTTATATGATCA\nTGAACTCGTTAGCAGTTTCCAGCCATGTAAGAGAGTATATATCTGAAAAATTCTCCCCTTATACAAAAACATCATTTTCT\nGTGGTAATGACAGACTTAATCAAGAAGGGTTGCTATTCAGCATATGAACAGAGAAAAAAAGTACAAATAAGAGACATAAA\nATTAACAGATTATGATATAACACAAAAGGGAGTGGATTCCAAAAGAGATCTTAAATCTATTTGGTTCCCAGGAAAGGTAA\nACCTGAAAGAATATTTAAACCAAATTTATCTACCATTTTATTTTAACTCTAAAGGATTACATGAAAAACATCATGTCTTG\nATAGATTTGGCTAAAACAGTACTAGAAATCGAAAAAGAGCAAAGGGAGTCATTACCTGAGCCATGGTCAGAGATACCTGC\nTAAGCAGACTGTCAACTTAAATGTTTTAATTTACTCAATTGCAAGGAACTTGAATTTAGATACTTCAAGACATAATTTTG\nTAAGAAGCCGGGTGGAAAACGCAAATAATTTCAACAGATCTATAACGACAATATCTACTTTTACCAGCTCAAAATCATGC\nATTAAGATTGGTGATTTTGAAGAAGAAAAAAAGAGAAAAACTAAGAATGATACAAAGAAACTTGCAAAGGATATTTCTAA\nATTAACCATAGCCAACCCAGCATTCTTAGATGAGATCACAAACGAACATGAGATAAGGCATTCAACTTATGAGGACTTAA\nAACAATCTATCCCAGATTACACAGATTATATGTCTGTGAAAGTTTTTGACAGATTGTACGAGAAGATTACTACCAATGAA\nATAAATGATAAGGAAACAGTCAAGCTGATTCTAGAGACCATGAAAAAACATAAAATATTTCATTTTGGATTCTTCAATAA\nAGGACAAAAAACAGCCAAAGATAGAGAAATATTTTTAGGTGAATTTGAAGCAAAAATGTGTCTGTACCTTGTCGAAAGAA\nTAGCTAAAGAGAGGTGCAAATTAAACCCTGAAGAAATGATAAGTGAACCAGGCGACTCGAAACTAAGGGTATTAGAGAAG\nCAATCAGAAGACGAAATCAGGTATATTAGCAATACAATAAAGACATTAGGGAATGCCATAGAGGACTTGCAATCTGGATC\nTTTAAATTGGGCAGATATATGCGAAAACAAAGCAAGAGGACTTAAGATAGAAATAAATGCTGATATGTCCAAATGGAGTG\nCCCAAGATGTACTTTTTAAATATTTTTGGTTGATAGTGCTTGATCCCATCTTATATCCTGCTGAGAGGAAAAGGATAATT\nTATTTCCTCTGTAATTATATGCAGAAAAGGCTTATAATGCCCGATGAATTGCTCACTACTATATTGGATCAAAGAGTTCC\nTTATTCAAATGACATAATTGGATTAATGACAAACAATTATAGGTCTAATACAGTAGAAATAAAGCGTAACTGGCTTCAAG\nGCAACTTAAATTATACAAGCAGTTACTTACACAGCTGTAGTATGTCTGTGTACAAAGATATAATAAGAGAAGCAGCAATA\nTTATTAGAAGGAGAAGCCCTTGTGAACTCAATGGTACATTCTGATGATAATCAAACATCTATATGTATGGTGCAGAATAA\nATTACCAGATGACAATATAATTGAATTTTGCATTAAGATATTCGAGAAGATATGCTTAACTTTTGGCAATCAGGCAAATA\nTGAAGAAGACATATCTAACTAACTTCATCAAAGAGTTTGTTTCTTTATTTAATATACATGGAGAACCATTTTCTATATAT\nGGGAGATTTCTACTCACAGCAGTAGGAGACTGTGCCTATCTAGGGCCTTATGAAGATTTAGCAAGTAGGCTATCTGCAAC\nACAAACTGCTATAAAGCATGGTTGCCCACCATCACTTGCATGGGTATCTATCGCTCTAAATCACTGGATAACCCACACTA\nCATATAATATGTTGCCTGGCCAAAATAATGACCCGTTACCATTCTTCCCTACTAACAATAGAAGTGAAATACCAGTAGAG\nATGTGCGGAATACTAGAAAGTGATTTATCAACAATTGCACTAACTGGTTTAGAAGCAGGGAATGTCACGTTTCTAACAAA\nTATAGCAAGGAAGTTATCATCCCCAATCTTACAAAGAGAAAGTATTCAAGATCAATACAATTCTATAGAAAAGTGGGATC\nTGAGCAAATTATCACAGATCGACATTCTAAGGCTTAAAATGCTCAGGTATATATCTCTTGATAGTTCAGTCACATCTGAT\nGATGGTATGGGGGAGACTAGTGAAATGAGATCTCGATCACTTTTAACACCTCGTAAATTCACAACAAGTGGGTCACTTAA\nTAGGTTGAAATCATATAAAGACTTTCAAGATATAATAGCAGATGAGGACAAGACAAACGAACTATTTGAGAATTTCATTA\nGACACCCAGAGTTACTGGTTACAAAAGGCGAAACATTTGAAGAATTTGTTAATACGATATTATTTAGGTACAATTCAAAG\nAAATTTAAAGAATCTTTGTCAATACAAAACCCAGCACAGCTTTTTATTGAGCAAATATTATTTTCCAATAAACCAGTAAT\nTGACTACACTAGCATACATGACAAGATTTTTGGATTACAAGACATGCCAGGAATTGAAGAACTAGATACAATTATAGGTC\nGCAAAACATTTGTTGAGAGTTATGTTCAAATCGTAGATGACTTAAGCAATTTAACATTGGATATAAACGATGTCAAGACT\nATATTTGCCTTTTGTCTTATGAATGACCCACTACTGATCACATCTGCTAACAATATAATAATGTCTGTTAAGGGACATAG\nTCAAGAAAGAATAGGTCAATCAGCATGCAAAATGCCAGAGGTCCGAAGTCTAAAACTCATACATTATTCACCAGCAGTTG\nTTTTGAGAGCCTATGTGAGAGGGCCAACAAATGTACCGAATGTAGATATAGATGAACTTGCAAGGGATCTATCTCATTTA\nGAAGACTTCATACAAAGTACAAAACTCAGAGAAAATATGAGAGAGAGAATAGAAATAAATGAGAAGCGGCACTTAGGAAG\nGGATTTCAAATTTGAAATCAAAGAACTAACTAGATTTTACCAAGTGTGTTATGATTACATAAAGTCTACAGAACATAAAG\nTCAAGGTATTCATATTGCCATACAAAGTTTTCACATCAATAGAATTCTGCGGGGCACTGACAGGTAACTTGATAAATGAC\nAAATTATGGTACATAACGCATTATTTGAAAAATATAGTGTCTACTACACATAAGGCACAAATTTCTTCTTCACCTGAATT\nGGAATTGCAAATAGCTGATGAGGCACTAAGACTAGTAGCACATTTTGCTGATACTTTCTTGGCATCAGAATCAAGAATAC\nAATTTCTGAAGAAAATTATTGAAGAATTCACATACAAAGGGATACCTGTAAAACATTTATACTCAAAAATAAAGAACTCC\nAAGTTGAGGGTTAAATTTCTAGGGATTCTTTTATGGTTAGATGATCTAACACAGAATGATCTGGATAAATTTGATGCAGA\nTAAATCAGATGAAAAGATTATATGGAATAACTGGCAAGTGTCAAGAGATATGAATACTGGACCAATAGACTTAATGATAA\nGCGGTTACTCTAGACAGCTGCGGATCACTGGGGAAGATGACAAATTGATTGCTGCTGAATTGCAGGTTACTAGATTGTCA\nGAAGATTTAATTTATAGACACGGTCAGGCAATGTTGAATAAGCCACACGGCTTAAAGCTTGAAAAAATGCAACCTGTGAC\nTGAGATGTCTAAACGATTACATTATATCGTTTTCCAGCAAAGATCACGGAAACGATACTTCTATTCTATATTACCCACCC\nAAGTAATTGAGGACCATAATTCTAGAGTTGAATCATCTAGGCTAAGCAGAGATTCAAAATGGGTTCCTGTATGCCCTGTT\nGCAATATCAAAACTCTACCAACAAGGACGGCCTATACTTTCCAAAGTTAGAAATCTGAATATGCAGACTCATTCGCTTTC\nCAGAATACAAGTTAATGTAGATGAATATGCCATCACGAGAAGAGCACATTTTCAGAAAATGCCTTTCTTCGAAGGACCAT\nCAATCCCTTCTGGTGGTATGGATTTGTCTGAGTTGATGAAATCTACATCCCTATTAAGCTTGAATTATGATAACATAAAA\nAATGCATCCTTATTGGACATGTCTAGGGTATTTAAGTGCAATGGCAGTGAAGATGACCAAATGGCTTTCGAATTTCTATC\nGGACGAAATTTTGGAGCAAGATGTAGTTGAAGAAATAGAATGCAACCCTATATTTTCTATTAGTTATACAAAAAGAGGAG\nAATCCAATATGACTTATAAAAATGCTTTCCACAAAGCCTTAATCTCAGAATGTGACAAATTTGAAGAAGCATTTGACTTC\nCTCGACATGGGATTTTGCTCGAATGAAAATCTTAGTATTCTGGAGGAAATACATTGGATAATCAGTTATTTAAAAACAAA\nTCAATGGTCTACGGAACTAGACAATTGTATTCACATGTGCATGTACAGGAATGGATATGATGCAGAATATCATAAATTTG\nATATACCCTCTAAATTCCTCAAAGACCCAATAAACCGAACAATAAATTGGACTGAAGTCATTGAATTTATATTATTAATT\nGAAGATTTCCAAACAAAAATTGAGCCATGGTCTAGTATGAAGTCACACTTCTGTTCAAAAGCACACAGTGTAGCACTAGA\nGTGTATGAAAAATGAGAAAAGATCATTGGCAGAATTTGTAGACAAAAGTAAGAAAACTGGCAAATCCAAATTTGACTTCT\nAAGGTATACACATGTAAAAGTAGTGTTTGTTTCTAAATAGGAGCACACTACT"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": [
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "Oropouche virus"
-          },
-          {
-            "@type": "EVORAO:VirusName",
-            "dcterms:title": "BeAn19991-like"
-          }
-        ],
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Orthobunyavirus, Oropouche orthobunyavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "BeAn19991-like",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "003V-06243",
-      "search:title": "Oropouche virus, human, 1982",
-      "search:description": "Inactivated Oropouche virus",
-      "search:taxonLabel": "Orthobunyavirus, Oropouche orthobunyavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG3",
-      "search:collectionName": "CUB",
-      "search:providerName": "CUB",
-      "search:pathogenName": "Oropouche virus, BeAn19991-like"
     },
     {
       "@type": "EVORAO:DetectionKit",
@@ -108332,163 +108542,6 @@
       "search:countryOfCollection": "Italy",
       "search:providerName": "IZSLER",
       "search:pathogenName": "Bovine coronavirus"
-    },
-    {
-      "@type": "EVORAO:NucleicAcid",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "BNI"
-      },
-      "EVORAO:refSku": "002N-05983",
-      "@id": "urn:evorao:EVA:BNI:002N-05983",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/nucleic-acid/t7-polymerase-rescue-system-recombinant-mopeia-virus-wt",
-      "dcterms:issued": "2024-07-26T09:50:16+02:00",
-      "dcterms:modified": "2024-07-26T09:50:16+02:00",
-      "dcterms:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
-      "dcterms:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
-      "EVORAO:unitDefinition": "4x 100 ng",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "nucleic acid"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "expression plasmid"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "DNA template for recombinant virus or replicon"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "derived product"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cloned nucleic acid"
-        }
-      ],
-      "EVORAO:unitCost": 1000,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Mozambique"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:biosafetyRestrictions": "BSL2",
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
-      "EVORAO:clonedNucleicAcid": true,
-      "EVORAO:clonedIntoPlasmid": {
-        "@type": "EVORAO:ExpressionVector",
-        "dcterms:title": "pCAGGS (NP and L) and pDP (S and L segment)"
-      },
-      "EVORAO:plasmidSelection": {
-        "@type": "EVORAO:PlasmidSelection",
-        "dcterms:title": "Ampicillin"
-      },
-      "EVORAO:qualityGrading": "Platinum",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/nucleic-acid-163710j.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "No RG"
-      },
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "JN561685, JN561684"
-        }
-      },
-      "EVORAO:regionEncompassedInThisProduct": "S segment, L segment, NP L protein",
-      "EVORAO:sequenceChecked": true,
-      "EVORAO:sequencing": "Fully sequenced",
-      "EVORAO:shippingConditions": "Room Temperature",
-      "EVORAO:storageConditions": "TE Buffer -20C",
-      "EVORAO:tagSequence": "No Tag",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "BNI"
-      },
-      "EVORAO:accessionNumber": "JN561685, JN561684",
-      "EVORAO:doi": "DOI: 10.3390/v14091869",
-      "dcat:keyword": [
-        "Expression plasmid",
-        "Nucleic Acid",
-        "BNI",
-        "DNA template for recombinant virus or replicon",
-        "Cloned nucleic acid",
-        "Derived product",
-        "Room Temperature",
-        "Ampicillin",
-        "Animal virus",
-        "DOI: 10.3390/v14091869",
-        "JN561684",
-        "JN561685",
-        "L and NP expression plasmids",
-        "Mopeia mammarenavirus",
-        "mopeia virus",
-        "Mozambique",
-        "No RG",
-        "NON DANGEROUS GOODS",
-        "pCAGGS (NP and L) and pDP (S and L segment)",
-        "S and L segment",
-        "T7 Polymerase",
-        "No Tag"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "nucleic acid",
-      "search:additionalCategory": [
-        "expression plasmid",
-        "DNA template for recombinant virus or replicon",
-        "derived product",
-        "cloned nucleic acid"
-      ],
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "002N-05983",
-      "search:title": "T7 Polymerase Rescue System for recombinant Mopeia Virus (wt)",
-      "search:description": "Purified plasmids with: S segment of Mopeia virus, L segment of Mopeia Virus, NP Expression plasmid, L expression plasmid, all under T7 Polymerase promotor; 100 ng per Plasmid, shipped at RT.\r\nRescue of virus requires cell line expressing T7 Polymease (e.g. BSR-T7 cells) or co-transfection of a T7 polymerase plasmid; cells are not included in this bundle",
-      "search:taxonLabel": "Mopeia mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "No RG",
-      "search:collectionName": "BNI",
-      "search:countryOfCollection": "Mozambique",
-      "search:accessionNumber": "JN561685, JN561684",
-      "search:providerName": "BNI",
-      "search:pathogenName": "Mopeia mammarenavirus"
     },
     {
       "@type": "EVORAO:Virus",
