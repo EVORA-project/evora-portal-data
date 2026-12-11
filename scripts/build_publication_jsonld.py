@@ -519,7 +519,8 @@ def supplied_text_fields(graph):
         elif isinstance(node, dict):
             identifier = node.get("@id")
             if isinstance(identifier, str):
-                for field in (*REPORTABLE_TEXT, "dct:description", "dcterms:description"):
+                for field in (*REPORTABLE_TEXT, "dct:description", "dcterms:description", "dcat:theme", "EVORAO:category",
+                              "EVORAO:keywords", "dcat:keyword", "EVORAO:collection"):
                     if field in node:
                         supplied[identifier].add(field)
             pending.extend(value for value in node.values() if isinstance(value, (list, dict)))
@@ -589,6 +590,48 @@ def bundle_member_descriptions(graph, catalogue, aliases, supplied):
     return {identifier: next(iter(texts)) for identifier, texts in captions.items() if len(texts) == 1}
 
 
+def bundle_collection_signatures(graph):
+    signatures = defaultdict(set)
+    for row in graph:
+        if row.get("search:publisherName") != "European Virus Archive" or row.get("@type") != "EVORAO:Bundle":
+            continue
+        collection = row.get("EVORAO:collection")
+        signature = None
+        if isinstance(collection, dict) and collection.get("@type") == "EVORAO:Collection" and collection_key(row, collection):
+            signature = json.dumps(collection, sort_keys=True, ensure_ascii=False)
+        for item in as_list(row.get("EVORAO:itemsOfTheBundle")):
+            if isinstance(item, dict) and item.get("@id"):
+                signatures[item["@id"]].add(signature)
+    return {key: next(iter(values)) for key, values in signatures.items() if None not in values and len(values) == 1}
+
+
+def describe_bundle_member_metadata(record, catalogue, supplied, signatures, changes):
+    for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
+        if not isinstance(member, dict) or not member.get("EVORAO:refSku"):
+            continue
+        identifier, cls = member.get("@id"), member.get("@type")
+        if not identifier or identifier in catalogue or not isinstance(cls, str) or cls not in STORAGE_CLASSES:
+            continue
+        fields = supplied.get(identifier, set())
+        label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cls.split(":")[1]).capitalize()
+        if not fields.intersection({"dcat:theme", "EVORAO:category"}):
+            member["dcat:theme"] = {"@id": "_:publicationCategory" + cls.split(":")[1],
+                                    "@type": "EVORAO:ProductCategory", "dcterms:title": label}
+            changes["bundleThemeFromProductClass"] += 1
+        if not fields.intersection({"EVORAO:keywords", "dcat:keyword"}):
+            member["dcat:keyword"] = [label]
+            add_keyword_nodes(member)
+            changes["bundleKeywordFromProductClass"] += 1
+        collection = record.get("EVORAO:collection")
+        if "EVORAO:collection" not in fields and identifier in signatures and isinstance(collection, dict):
+            if "@id" not in collection:
+                digest = hashlib.sha256(signatures[identifier].encode()).hexdigest()
+                collection["@id"] = "_:publicationBundleCollection" + digest
+                identify_shared_service_nodes(collection, collection["@id"])
+            member["EVORAO:collection"] = {"@id": collection["@id"]}
+            changes["bundleMemberCollectionFromOwner"] += 1
+
+
 def align_bundle_titles(record, catalogue, aliases, descriptions, changes):
     for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
         if not isinstance(member, dict):
@@ -611,6 +654,43 @@ def align_bundle_titles(record, catalogue, aliases, descriptions, changes):
             changes["bundleTitleFromSameCatalogueRecord"] += 1
 
 
+ORIGIN_PART_TYPES = {
+    "natural origin": "EVORAO:NaturalPartOrigin",
+    "synthetic origin": "EVORAO:SyntheticPartOrigin",
+}
+
+
+def structure_declared_origin(origin, label, changes):
+    labels = [word.strip().casefold() for word in re.split(r"[,;/+&|-]", label)]
+    if not labels or any(word not in ORIGIN_PART_TYPES for word in labels):
+        return
+    types = {ORIGIN_PART_TYPES[word] for word in labels}
+    part_key, source_key = "EVORAO:biologicalPartOrigin", "EVORAO:biologicalSourceType"
+    if "@id" in origin:
+        return
+    parts = as_list(origin.get(part_key))
+    if any(not isinstance(p, dict) or not isinstance(p.get("@type"), str) for p in parts):
+        return
+    existing_types = {p["@type"] for p in parts}
+    if parts and existing_types != types:
+        changes["originCaptionConflict"] += 1
+        return
+    includes_natural = "natural origin" in labels
+    value = origin.get(source_key)
+    mixed = (len(types) == 2 and existing_types == types and isinstance(value, list)
+             and all(type(v) is bool for v in value) and set(value) == {True, False})
+    if source_key in origin and value is not includes_natural and not mixed:
+        changes["originCaptionConflict"] += 1
+        return
+    if source_key not in origin or mixed:
+        origin[source_key] = includes_natural
+        changes["sourceTypeFromDeclaredOrigin"] += 1
+    if part_key not in origin:
+        nodes = [{"@type": ORIGIN_PART_TYPES[word]} for word in dict.fromkeys(labels)]
+        origin[part_key] = nodes[0] if len(nodes) == 1 else nodes
+        changes["partTypeFromDeclaredOrigin"] += 1
+
+
 def preserve_origin_label(record, changes):
     origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
     if len(origins) != 1 or not isinstance(origins[0], dict) or origins[0].get("@type") != "EVORAO:BiologicalMaterialOrigin":
@@ -621,8 +701,9 @@ def preserve_origin_label(record, changes):
     if not isinstance(label, str) or not isinstance(note, str):
         return
     # The EVA export uses these short category captions on the origin object.
-    # Preserve the exact caption on its owner without deriving any new facts.
+    # Keep the original display caption alongside its structured representation.
     if re.fullmatch(r"(?:natural|synthetic) origin(?:\s*[,;/+&|-]\s*(?:natural|synthetic) origin)?", label, re.I):
+        structure_declared_origin(origin, label, changes)
         caption = "Biological material origin: " + label
         record["skos:note"] = note + "\n" + caption if note else caption
         del origin["dcterms:description"]
@@ -696,6 +777,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
         generated = Counter()
     catalogue = {item["@id"]: item for item in portal["@graph"]}
     aliases = eva_kit_member_aliases(portal["@graph"], catalogue)
+    signatures = bundle_collection_signatures(portal["@graph"])
     members = collection_members(portal["@graph"])
     supplied = supplied_text_fields(portal["@graph"])
     descriptions = bundle_member_descriptions(portal["@graph"], catalogue, aliases, supplied)
@@ -728,6 +810,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                             part["EVORAO:collectionDate"] = collection_datetime(part["EVORAO:collectionDate"], changes)
             describe_collections(record, source, members, generated)
             add_keyword_nodes(record)
+            if source.get("search:publisherName") == "European Virus Archive" and record.get("@type") == "EVORAO:Bundle":
+                describe_bundle_member_metadata(record, catalogue, supplied, signatures, changes)
             # Legacy records sometimes carry the publisher name only in the projection.
             publisher = source.get("search:publisherName")
             if publisher and "dcterms:publisher" not in record:

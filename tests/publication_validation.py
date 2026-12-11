@@ -183,6 +183,39 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(storage, out[5])
         self.assertNotIn(titer, source[0])
 
+    def test_declared_origin_uses_existential_boolean_and_preserves_conflicts(self):
+        from scripts.build_publication_jsonld import structure_declared_origin
+        part, flag = "EVORAO:biologicalPartOrigin", "EVORAO:biologicalSourceType"
+        synth = {"@type": "EVORAO:SyntheticPartOrigin"}
+        natural = {"@type": "EVORAO:NaturalPartOrigin"}
+        changes = Counter()
+        origin = {}
+        structure_declared_origin(origin, "Synthetic origin", changes)
+        self.assertEqual(origin, {part: synth, flag: False})
+        mixed = {part: [synth, natural], flag: [True, False]}
+        structure_declared_origin(mixed, "Synthetic origin, Natural origin", changes)
+        self.assertIs(mixed[flag], True)
+        conflicting = {part: natural, flag: True}
+        structure_declared_origin(conflicting, "Synthetic origin", changes)
+        self.assertEqual(conflicting, {part: natural, flag: True})
+        self.assertEqual(changes["originCaptionConflict"], 1)
+
+    def test_bundle_collection_requires_consensus_across_owners(self):
+        member = {"@id": "urn:embedded", "EVORAO:refSku": "X", "@type": "EVORAO:Protein"}
+        def bundle(identifier, label):
+            return {"@id": identifier, "@type": "EVORAO:Bundle", "search:publisherName": "European Virus Archive",
+                    "EVORAO:itemsOfTheBundle": [dict(member)],
+                    "EVORAO:collection": {"@type": "EVORAO:Collection", "dcterms:title": label}}
+        def run(second):
+            return publication_document({"@graph": [bundle("urn:a", "First"), bundle("urn:b", second)],
+                                         "@context": {}})["@graph"]
+        same = run("First")
+        for record in same:
+            self.assertEqual(record["EVORAO:itemsOfTheBundle"][0]["EVORAO:collection"]["@id"],
+                             same[0]["EVORAO:collection"]["@id"])
+        for record in run("Different"):
+            self.assertNotIn("EVORAO:collection", record["EVORAO:itemsOfTheBundle"][0])
+
     def test_caption_and_exact_member_identity(self):
         item = {"@id": "urn:item", "@type": "EVORAO:Protein", "EVORAO:refSku": "X", "dcterms:title": "Current"}
         unmatched = {**item, "@id": "urn:other", "dcterms:title": "Other"}
@@ -191,8 +224,12 @@ class PublicationTests(unittest.TestCase):
              "EVORAO:biologicalMaterialOrigin": {"@type": "EVORAO:BiologicalMaterialOrigin",
                                                  "dcterms:description": "Natural origin"}, "skos:note": "Original"}
         out = publication_document({"@context": {}, "@graph": [r, item]})["@graph"][0]
-        self.assertEqual(out["EVORAO:itemsOfTheBundle"], [item, {**unmatched, "dcterms:description": "Protein — Other",
-            "EVORAO:shippingConditions": "Not reported", "EVORAO:storageConditions": "Not reported"}])
+        resolved, standalone_missing = out["EVORAO:itemsOfTheBundle"]
+        self.assertEqual(resolved, item)
+        self.assertEqual(standalone_missing["dcterms:description"], "Protein — Other")
+        self.assertEqual(standalone_missing["EVORAO:storageConditions"], "Not reported")
+        self.assertEqual(standalone_missing["dcat:theme"]["dcterms:title"], "Protein")
+        self.assertEqual(standalone_missing["EVORAO:keywords"][0]["dcterms:title"], "Protein")
         other = {**r, "@id": "urn:second", "EVORAO:itemsOfTheBundle": [{**unmatched, "dcterms:description": "Source"}]}
         rows = publication_document({"@context": {}, "@graph": [r, item, other]})["@graph"]
         self.assertNotIn("dcterms:description", rows[0]["EVORAO:itemsOfTheBundle"][1])

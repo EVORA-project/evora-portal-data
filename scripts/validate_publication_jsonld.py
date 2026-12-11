@@ -49,7 +49,7 @@ def missing_report(graph, sources, shapes, hierarchy, output):
     affected = Counter()
     with output.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.writer(stream)
-        writer.writerow(["record_id", "source_publisher", "path_from_record", "focus_type", "focus_label", "missing_predicate"])
+        writer.writerow(["record_id", "source_publisher", "path_from_record", "focus_type", "focus_label", "missing_predicate", "diagnostic"])
         for record in sources:
             root = URIRef(record["@id"])
             publisher = record.get("search:publisherName", "")
@@ -69,7 +69,10 @@ def missing_report(graph, sources, shapes, hierarchy, output):
                 for pred, (cls, minimum) in sorted(fields.items()):
                     if sum(1 for _ in graph.objects(node, pred)) < minimum:
                         label = graph.value(node, DCTERMS.title) or graph.value(node, FOAF.name) or ""
-                        writer.writerow([root, publisher, " / ".join(path), cls, label, pred])
+                        diagnostic = "Required field missing at this RDF path; check source and mapping"
+                        if str(pred) == "https://w3id.org/evorao/taxonomicId" and label:
+                            diagnostic = "Taxon label present; identifier unresolved at this RDF path"
+                        writer.writerow([root, publisher, " / ".join(path), cls, label, pred, diagnostic])
                         group = (publisher, str(cls), str(pred))
                         groups[group] += 1
                         record_groups.add(group)
