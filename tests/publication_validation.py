@@ -471,6 +471,24 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(country, one)
         self.assertEqual(many[country], row[country])
 
+    def test_eva_sequence_notice_requires_a_source_signal(self):
+        field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+        seq = {"@type": "EVORAO:Sequence"}
+        def apply(extra):
+            row = {"@id": "urn:fixture", "@type": "EVORAO:Protein", "search:publisherName": "European Virus Archive",
+                   "skos:note": "Original", **extra}
+            return publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
+        for extra in ({field: "See EVA website"}, {fasta: "See EVA website."}, {field: {**seq, fasta: "SEE EVA WEBSITE"}}):
+            result = apply(extra)
+            self.assertEqual(result[field], seq)
+            self.assertNotIn(fasta, result)
+            self.assertIn("Original", result["skos:note"])
+            self.assertIn("See the EVA product record", result["skos:note"])
+        reference = {**seq, "dcterms:identifier": "Example"}
+        self.assertEqual(apply({field: ["See EVA website", reference]})[field], [reference])
+        self.assertNotIn(field, apply({}))
+        self.assertEqual(apply({field: {**seq, fasta: "source literal"}})[field][fasta], "source literal")
+
     def test_declared_sequence_can_omit_payload_in_release_shape(self):
         from pyshacl import validate
         from rdflib import Graph, Namespace, RDF, SH, URIRef

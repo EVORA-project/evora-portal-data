@@ -452,6 +452,44 @@ def verified_doi_prefixes(portal, lookup=crossref_doi):
     return repairs
 
 
+def normalize_eva_sequence_notice(record, changes):
+    """Recognize an explicit source-page notice without interpreting sequence content."""
+    if record.get("@type") not in ("EVORAO:Protein", "EVORAO:NucleicAcid"):
+        return
+    field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+    def source_notice(value):
+        return isinstance(value, str) and value.strip().casefold().rstrip(".") == "see eva website"
+
+    if fasta in record:
+        changes["evaTopLevelSequenceFasta"] += 1
+    values = as_list(record.get(field))
+    if any(isinstance(v, dict) and v.get(fasta) for v in values):
+        changes["evaNestedSequenceFasta"] += 1
+    root_notice = source_notice(record.get(fasta))
+    explicit = root_notice or any(source_notice(v) or (
+        isinstance(v, dict) and v.get("@type") == "EVORAO:Sequence" and source_notice(v.get(fasta))) for v in values)
+    note = record.get("skos:note", "")
+    if not explicit or not isinstance(note, str):
+        return
+    nodes = []
+    for value in values:
+        if source_notice(value):
+            continue
+        if isinstance(value, dict) and value.get("@type") == "EVORAO:Sequence" and source_notice(value.get(fasta)):
+            del value[fasta]
+        nodes.append(value)
+    if root_notice:
+        del record[fasta]
+    if not nodes:
+        record[field] = {"@type": "EVORAO:Sequence"}
+    elif isinstance(record[field], list):
+        record[field] = nodes
+    caption = "See the EVA product record for sequence information."
+    if caption not in note.splitlines():
+        record["skos:note"] = note + "\n" + caption if note else caption
+    changes["evaSequenceSourceNotice"] += 1
+
+
 def normalize_source_fields(record, source, changes, doi_repairs=None):
     if source == "ERINHA":
         identification = record.get("EVORAO:pathogenIdentification")
@@ -471,6 +509,7 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
                 identification["EVORAO:pathogenType"] = "Virus"
                 changes["classFromDeclaredVirusesTaxon"] += 1
     if source == "European Virus Archive":
+        normalize_eva_sequence_notice(record, changes)
         previous_name = record.get("EVORAO:previouslyKnownAs")
         note = record.get("skos:note", "")
         if isinstance(previous_name, str) and previous_name.strip() and isinstance(note, str):
