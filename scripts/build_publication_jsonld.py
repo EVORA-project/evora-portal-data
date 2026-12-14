@@ -469,7 +469,14 @@ def normalize_eva_sequence_notice(record, changes):
     explicit = root_notice or any(source_notice(v) or (
         isinstance(v, dict) and v.get("@type") == "EVORAO:Sequence" and source_notice(v.get(fasta))) for v in values)
     note = record.get("skos:note", "")
-    if not explicit or not isinstance(note, str):
+    if not isinstance(note, str):
+        return
+    if not explicit:
+        if not values and not record.get(fasta) and record.get("EVORAO:accessPointUrl"):
+            caption = "Sequence information is absent from this export. See the EVA product record."
+            if caption not in note.splitlines():
+                record["skos:note"] = note + "\n" + caption if note else caption
+                changes["evaMissingSequenceNotice"] += 1
         return
     nodes = []
     for value in values:

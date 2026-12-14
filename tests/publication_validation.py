@@ -487,6 +487,9 @@ class PublicationTests(unittest.TestCase):
         reference = {**seq, "dcterms:identifier": "Example"}
         self.assertEqual(apply({field: ["See EVA website", reference]})[field], [reference])
         self.assertNotIn(field, apply({}))
+        missing = apply({"EVORAO:accessPointUrl": "https://example.org/record"})
+        self.assertNotIn(field, missing)
+        self.assertIn("Sequence information is absent from this export.", missing["skos:note"])
         self.assertEqual(apply({field: {**seq, fasta: "source literal"}})[field][fasta], "source literal")
 
     def test_declared_sequence_can_omit_payload_in_release_shape(self):
