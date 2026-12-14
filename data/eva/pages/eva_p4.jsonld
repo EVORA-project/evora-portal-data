@@ -22,6 +22,782 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "DEFRA"
       },
+      "EVORAO:refSku": "003v-EVAg1573",
+      "@id": "urn:evorao:EVA:DEFRA:003v-EVAg1573",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-european-bat-lyssavirus-type-2-rv1332",
+      "dcterms:issued": "2015-09-25T12:39:40+02:00",
+      "dcterms:modified": "2021-06-23T09:17:31+02:00",
+      "dcterms:title": "Live European Bat Lyssavirus Type 2, RV1332",
+      "dcterms:description": "Live, frozen, European Bat Lyssavirus Type 2 as a tissue culture supernatant. Isolate RV1332. This European bat lyssavirus 2 [EBLV2-RV1332] is preserved under Viral Storage Medium -80C.To confirm its identity the virus has been fully sequenced.\r\nThis virus will be titrated and tested for the presence of mycoplasmae upon receipt of an access request.",
+      "EVORAO:unitDefinition": "1ml",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 2000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "Available within 4 weeks",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2002-09-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "United Kingdom of Great Britain and Northern Ireland (the)"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2814",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "Cell culture (N2A)",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "skos:note": "Original material - brain. N gene genbank AY212120. Isolate from UK - Lancashire. Viral storage medium: BHK medium with 10% foetal calf serum and antibiots.",
+      "EVORAO:passage": "P10",
+      "EVORAO:qualityGrading": "Gold",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "N2A"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Bat (Daubentons)"
+      },
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Lancashire"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "UK."
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "Animal virus",
+        "Bat",
+        "Bat (Daubentons)",
+        "Category A",
+        "UN2814",
+        "EBLV2",
+        "European",
+        "European bat lyssavirus 2",
+        "Lancashire",
+        "UK.",
+        "Lyssavirus",
+        "N2A",
+        "RG3",
+        "RV1332",
+        "type 2",
+        "United Kingdom of Great Britain and Northern Ireland (the)",
+        "virus",
+        "Dry ice",
+        "European bat 2 lyssavirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2002-09-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "Available upon request"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "European bat lyssavirus 2"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "European bat 2 lyssavirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "RV1332",
+        "EVORAO:strain": "EBLV-2",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003v-EVAg1573",
+      "search:title": "Live European Bat Lyssavirus Type 2, RV1332",
+      "search:description": "Live, frozen, European Bat Lyssavirus Type 2 as a tissue culture supernatant. Isolate RV1332. This European bat lyssavirus 2 [EBLV2-RV1332] is preserved under Viral Storage Medium -80C.To confirm its identity the virus has been fully sequenced.\r\nThis virus will be titrated and tested for the presence of mycoplasmae upon receipt of an access request.",
+      "search:taxonLabel": "European bat 2 lyssavirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Bat (Daubentons)",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "search:providerName": "DEFRA",
+      "search:pathogenName": "European bat lyssavirus 2"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
+      "EVORAO:refSku": "003V-02497",
+      "@id": "urn:evorao:EVA:DEFRA:003V-02497",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-khujand-virus-rv3380",
+      "dcterms:issued": "2017-07-26T17:16:36+02:00",
+      "dcterms:modified": "2021-06-23T09:14:59+02:00",
+      "dcterms:title": "Live Khujand Virus, RV3380",
+      "dcterms:description": "Live Khujand Virus in tissue culture supernatant. This lyssavirus (KHUV-RV3380) is preserved under viral storage medium (-80oC).",
+      "EVORAO:unitDefinition": "1ml",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 2000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2001-06-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Tajikistan"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2814",
+      "EVORAO:identificationTechnique": "Partial N-gene sequence from PCR product",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "CDC Atlanta"
+      },
+      "EVORAO:passage": "APHA P4 BHK from infected mouse brain",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "BHK-21"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "6.3x10^4 ffu/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:accessionNumber": "EF614261, NC_025385",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Whiskered bat (Myotis mystacinus)"
+      },
+      "EVORAO:isolationTechnique": "Mouse inoculation",
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Khujand"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Tajikistan"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "Animal virus",
+        "BHK-21",
+        "Category A",
+        "UN2814",
+        "CDC Atlanta",
+        "EF614261",
+        "Khujand",
+        "Khujand Virus",
+        "KHUV",
+        "Lyssavirus",
+        "NC_025385",
+        "RG3",
+        "Rhabdoviridae",
+        "Rhabdovirus",
+        "RV3380",
+        "Tajikistan",
+        "virus",
+        "Whiskered bat (Myotis mystacinus)",
+        "Dry ice",
+        "Khujand lyssavirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2001-06-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "EF614261, NC_025385"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Khujand Virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Khujand lyssavirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "RV3380",
+        "EVORAO:strain": "KHUV",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003V-02497",
+      "search:title": "Live Khujand Virus, RV3380",
+      "search:description": "Live Khujand Virus in tissue culture supernatant. This lyssavirus (KHUV-RV3380) is preserved under viral storage medium (-80oC).",
+      "search:taxonLabel": "Khujand lyssavirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Whiskered bat (Myotis mystacinus)",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "Tajikistan",
+      "search:accessionNumber": "EF614261, NC_025385",
+      "search:providerName": "DEFRA",
+      "search:originatorName": "CDC Atlanta",
+      "search:pathogenName": "Khujand Virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
+      "EVORAO:refSku": "003V-02499",
+      "@id": "urn:evorao:EVA:DEFRA:003V-02499",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-irkut-virus-rv3382",
+      "dcterms:issued": "2017-07-26T17:34:36+02:00",
+      "dcterms:modified": "2021-06-23T09:13:26+02:00",
+      "dcterms:title": "Live Irkut Virus, RV3382",
+      "dcterms:description": "Live Irkut Virus in tissue culture supernatant. This Lyssavirus (IRKV-RV3382) is preserved in viral storage medium (-80oC).",
+      "EVORAO:unitDefinition": "1ml",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 2000,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2002-09-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Russian Federation (the)"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2814",
+      "EVORAO:identificationTechnique": "Partial N-gene sequencing from PCR product",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:mycoplasmicContent": "Mycoplasma free",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "CDC Atlanta"
+      },
+      "EVORAO:passage": "APHA P4 BHK from infected mouse brain",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG3"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "BHK-21"
+      },
+      "EVORAO:genomeSequencing": "Complete genome",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "2.6x10^4 ffu/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Greater Tube Nosed Bat (Murina leucogaster)"
+      },
+      "EVORAO:isolationTechnique": "Mouse inoculation",
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Irkutsk"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "Baikal Lake Region"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "East Siberia"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "Animal virus",
+        "Baikal Lake Region",
+        "BHK-21",
+        "Category A",
+        "UN2814",
+        "CDC Atlanta",
+        "East Siberia",
+        "Greater Tube Nosed Bat (Murina leucogaster)",
+        "Irkut",
+        "Irkut Virus",
+        "Irkutsk",
+        "IRKV",
+        "Lyssavirus",
+        "RG3",
+        "Rhabdoviridae",
+        "Rhabdovirus",
+        "Russian Federation (the)",
+        "RV3382",
+        "virus",
+        "Dry ice",
+        "Irkut lyssavirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2002-09-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "EF614260"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Irkut Virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Irkut lyssavirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "RV3382",
+        "EVORAO:strain": "IRKV",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003V-02499",
+      "search:title": "Live Irkut Virus, RV3382",
+      "search:description": "Live Irkut Virus in tissue culture supernatant. This Lyssavirus (IRKV-RV3382) is preserved in viral storage medium (-80oC).",
+      "search:taxonLabel": "Irkut lyssavirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG3",
+      "search:isolationHostLabel": "Greater Tube Nosed Bat (Murina leucogaster)",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "Russian Federation (the)",
+      "search:providerName": "DEFRA",
+      "search:originatorName": "CDC Atlanta",
+      "search:pathogenName": "Irkut Virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
+      "EVORAO:refSku": "003V-00827",
+      "@id": "urn:evorao:EVA:DEFRA:003V-00827",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-porcine-reproductive-and-respiratory-syndrome-virus-prrsv-genotype-1-0",
+      "dcterms:issued": "2016-02-02T09:31:57+01:00",
+      "dcterms:modified": "2021-06-22T15:23:18+02:00",
+      "dcterms:title": "Live porcine reproductive and respiratory syndrome virus (PRRSV) - Genotype 1",
+      "dcterms:description": "Live, frozen porcine reproductive and respiratory syndrome virus (PRRSV), genotype 1 as a tissue culture supernatant. Isolate 87129-13. This PRRSV is preserved under viral storage medium (-80oC). Tests for the presence of mycoplasmae were not performed. To confirm identity the virus has been partially sequenced.",
+      "EVORAO:unitDefinition": "500ul",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 1036.42,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2014-11-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "United Kingdom of Great Britain and Northern Ireland (the)"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2900",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:mycoplasmicContent": "Not tested",
+      "skos:note": "Virus isolated from piglet serum. Virus storage medium: RPMI with 10% foetal calf serum and antibiotics.",
+      "EVORAO:passage": 2,
+      "EVORAO:qualityGrading": "Silver",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "Primary porcine alveolar macrophages"
+      },
+      "EVORAO:genomeSequencing": "Partial sequence",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "10E3.63 TCID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Porcine"
+      },
+      "EVORAO:isolationTechnique": "Culture on primary porcine alveolar macrophages",
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "England"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "UK"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "87129-13",
+        "Animal virus",
+        "Category A",
+        "UN2900",
+        "England",
+        "genotype 1",
+        "Porcine",
+        "porcine",
+        "Porcine reproductive and respiratory syndrome virus",
+        "Primary porcine alveolar macrophages",
+        "PRRSV",
+        "reproductive",
+        "respiratory",
+        "RG1",
+        "sydrome",
+        "UK",
+        "United Kingdom of Great Britain and Northern Ireland (the)",
+        "virus",
+        "Dry ice",
+        "Betaarterivirus suid 1"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2014-11-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "Partial (ORF5 only). Sequence available upon request"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Porcine reproductive and respiratory syndrome virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Betaarterivirus suid 1"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "87129-13",
+        "EVORAO:genotype": 1,
+        "EVORAO:subspecies": "Genotype 1",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003V-00827",
+      "search:title": "Live porcine reproductive and respiratory syndrome virus (PRRSV) - Genotype 1",
+      "search:description": "Live, frozen porcine reproductive and respiratory syndrome virus (PRRSV), genotype 1 as a tissue culture supernatant. Isolate 87129-13. This PRRSV is preserved under viral storage medium (-80oC). Tests for the presence of mycoplasmae were not performed. To confirm identity the virus has been partially sequenced.",
+      "search:taxonLabel": "Betaarterivirus suid 1",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Porcine",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "search:providerName": "DEFRA",
+      "search:pathogenName": "Porcine reproductive and respiratory syndrome virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
+      "EVORAO:refSku": "003V-00826",
+      "@id": "urn:evorao:EVA:DEFRA:003V-00826",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-porcine-reproductive-and-respiratory-syndrome-virus-prrsv-genotype-1",
+      "dcterms:issued": "2016-02-02T09:02:23+01:00",
+      "dcterms:modified": "2021-06-22T15:21:47+02:00",
+      "dcterms:title": "Live porcine reproductive and respiratory syndrome virus (PRRSV) - Genotype 1",
+      "dcterms:description": "Live, frozen porcine reproductive and respiratory syndrome virus (PRRSV), genotype 1 as a tissue culture supernatant. Isolate 91110-14. This PRRSV is preserved under viral storage medium (-80oC). Tests for the presence of mycoplasmae were not performed. To confirm identity the virus has been partly sequenced.",
+      "EVORAO:unitDefinition": "500ul",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 1036.42,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "2014-09-01",
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "United Kingdom of Great Britain and Northern Ireland (the)"
+          }
+        },
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:iataClassification": "Category A, UN2900",
+      "EVORAO:infectivity": "Infectivity tested and quantified",
+      "EVORAO:mycoplasmicContent": "Not tested",
+      "skos:note": "Virus isolated from the serum of an adult sow. Virus storage medium: RPMI with 10% foetal calf serum and antibiotics.",
+      "EVORAO:passage": 1,
+      "EVORAO:qualityGrading": "Silver",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "No RG"
+      },
+      "EVORAO:productionCellLine": {
+        "@type": "EVORAO:ProductionCellLine",
+        "dcterms:title": "Primary porcine alveolar macrophages"
+      },
+      "EVORAO:genomeSequencing": "Partial sequence",
+      "EVORAO:shippingConditions": "Dry ice",
+      "EVORAO:storageConditions": "Viral Storage Medium -80C",
+      "EVORAO:titer": "10E4.75 TCID50/ml",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DEFRA"
+      },
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Porcine"
+      },
+      "EVORAO:isolationTechnique": "Culture on primary porcine alveolar macrophages",
+      "EVORAO:suspectedEpidemiologicalOrigin": [
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "England"
+        },
+        {
+          "@type": "EVORAO:GeographicalOrigin",
+          "dcterms:title": "UK"
+        }
+      ],
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DEFRA",
+        "91110-14",
+        "Animal virus",
+        "Category A",
+        "UN2900",
+        "England",
+        "genotype 1",
+        "No RG",
+        "Porcine",
+        "porcine",
+        "Porcine reproductive and respiratory syndrome virus",
+        "Primary porcine alveolar macrophages",
+        "PRRSV",
+        "reproductive",
+        "respiratory",
+        "syndrome",
+        "UK",
+        "United Kingdom of Great Britain and Northern Ireland (the)",
+        "virus",
+        "Dry ice",
+        "Betaarterivirus suid 1"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "2014-09-01",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "Partial (ORF5 only). Sequence available upon request"
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Porcine reproductive and respiratory syndrome virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Betaarterivirus suid 1"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "91110-14",
+        "EVORAO:genotype": 1,
+        "EVORAO:subspecies": "Genotype 1",
+        "EVORAO:hostType": "Animal"
+      },
+      "search:sku": "003V-00826",
+      "search:title": "Live porcine reproductive and respiratory syndrome virus (PRRSV) - Genotype 1",
+      "search:description": "Live, frozen porcine reproductive and respiratory syndrome virus (PRRSV), genotype 1 as a tissue culture supernatant. Isolate 91110-14. This PRRSV is preserved under viral storage medium (-80oC). Tests for the presence of mycoplasmae were not performed. To confirm identity the virus has been partly sequenced.",
+      "search:taxonLabel": "Betaarterivirus suid 1",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "No RG",
+      "search:isolationHostLabel": "Porcine",
+      "search:collectionName": "DEFRA",
+      "search:countryOfCollection": "United Kingdom of Great Britain and Northern Ireland (the)",
+      "search:providerName": "DEFRA",
+      "search:pathogenName": "Porcine reproductive and respiratory syndrome virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DEFRA"
+      },
       "EVORAO:refSku": "003v-EVA1069",
       "@id": "urn:evorao:EVA:DEFRA:003v-EVA1069",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/live-classical-swine-fever-virus-200071",
@@ -126811,562 +127587,6 @@
       "search:providerName": "AMU",
       "search:originatorName": "UTMB collection, Galveston, TX, USA",
       "search:pathogenName": "West Nile virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "UNIBAS"
-      },
-      "EVORAO:refSku": "007V-04004",
-      "@id": "urn:evorao:EVA:UNIBAS:007V-04004",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/rlcmv-cl13we-gpn63ky72f-0",
-      "dcterms:issued": "2020-10-08T15:43:25+02:00",
-      "dcterms:modified": "2020-10-08T15:43:25+02:00",
-      "dcterms:title": "rLCMV-Cl13/WE-GP_N63K_Y72F",
-      "dcterms:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein Y72F mutation",
-      "EVORAO:unitDefinition": "1 vial of 1 ml culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:unitCost": 480,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-12-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Switzerland"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "BHK21"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "2.5x105",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "UNIBAS"
-      },
-      "dcat:keyword": [
-        "Virus",
-        "UNIBAS",
-        "BHK21",
-        "Category B",
-        "UN3373",
-        "clone 13",
-        "LCMV",
-        "Lymphocytic choriomeningitis virus",
-        "RG2",
-        "Switzerland",
-        "WE",
-        "Dry ice",
-        "Lymphocytic choriomeningitis mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [],
-      "search:collectionDate": "2016-12-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "ATGGGTCAGATTGTGACAATGTTTGAGGCTTTGCCTCACATCATTGATGAGGTCATCAACATTGTCATTATTGTGCTCATTATAATCACGAGCATCAAAGCTGTGTACAATTTCGCCACCTGTGGGATATTAGCACTGGTCAGCTTCCTTTTTTTGGCTGGTAGGTCCTGTGGCATGTACGGCCTTAAAGGTCCCGACATCTATAAAGGGGTTTTCCAGTTCAAATCAGTGGAGTTTGATATGTCTCACTTAAATCTGACGATGCCCAATGCGTGCTCAGCCAACAACTCTCATCACTACATCAGTATGGGAAGCTCTGGACTGGAGCTAACTTTCACTAACGACTCCATCCTTAATCACAATTTTTGCAACTTAACCTCCGCTTTCAACAAAAAGACTTTTGACCATACACTCATGAGTATAGTCTCGAGTCTGCACCTCAGTATTAGAGGGAATTCCAACCACAAAGCAGTGTCTTGTGATTTTAACAATGGCATCACCATTCAATACAACTTGTCATTTTCGGACCCACAGAGCGCTATAAGCCAGTGTAGGACTTTCAGAGGTAGAGTCTTGGACATGTTTAGAACTGCCTTTGGAGGAAAATACATGAGAAGTGGCTGGGGCTGGGCAGGTTCAGATGGCAAGACCACTTGGTGCAGCCAAACAAGCTATCAGTACCTAATCATACAAAACAGGACTTGGGAAAACCACTGTAGATATGCAGGCCCTTTTGGGATGTCTAGAATCCTCTTTGCTCAGGAAAAGACAAAGTTTCTCACTAGGAGACTTGCAGGCACATTCACCTGGACCCTGTCAGACTCCTCAGGAGTAGAAAATCCAGGTGGTTATTGCCTGACCAAATGGATGATCCTTGCTGCAGAGCTCAAATGTTTTGGGAATACAGCTGTTGCAAAATGTAATGTCAATCATGATGAAGAGTTCTGTGACATGCTACGACTAATTGATTACAACAAGGCCGCCCTGAGTAAGTTCAAGCAAGATGTAGAGTCTGCCTTGCATGTATTCAAAACAACAGTAAATTCTCTGATTTCCGATCAGCTGTTGATGAGGAATCATCTAAGAGATCTAATGGGGGTACCATACTGTAATTACTCAAAGTTCTGGTATCTGGAACATGCTAAGACTGGTGAGACTAGTGTACCCAAGTGCTGGCTTGTCACTAATGGCTCCTACTTGAATGAGACCCACTTTAGTGATCAAATCGAACAAGAAGCAGATAACATGATCACAGAGATGTTGAGGAAGGACTACATAAAAAGACAAGGGAGTACTCCTTTAGCCTTAATGGATCTTTTGATGTTTTCAACATCAGCATATCTAATCAGCATCTTTCTGCATCTTGTGAAGATACCAACACATAGACACATAAAGGGCGGTTCATGTCCAAAGCCACACCGCTTGACCAACAAGGGGATCTGTAGTTGTGGTGCATTCAAGGTGCCTGGTGTAAAAACTATCTGGAAAAGACGCTGAAGAACAGCGCCTCCCTGACTCTCCACCTCGAAAGAGGTGGAGAGTCAGGGAGGCCCAGAGGGTCTTAGAGTGTCACAACATTTGGGCCTCTAAAAATTAGGTCATGTGGCAGAATGTTGTGAACAGTTTTCAGATCTGGGAGCCTTGCTTTGGAGGCGCTTTCAAAAATGATGCAGTCCATGAGTGCACAGTGCGGGGTGATCTCTTTCTTCTTTTTGTCCCTTACTATTCCAGTATGCATCTTACACAACCAGCCATATTTGTCCCACACTTTaTCTTCATACTCCCTCGAAGCTTCCCTGGTCATTTCAACATCGATAAGCTTAATGTCCTTCCTATTtTGTGAGTCCAGAAGCTTTCTGATGTCATCGGAGCCTTGACAGCTTAGAACCATCCCCTGCGGAAGAGCACCTATAACTGACGAGGTCAACCCGGGTTGCGCATTGAAGAGGTCGGCAAGATCCATGCCGTGTGAGTACTTGGAATCTTGCTTGAATTGTTTTTGATCAACGGGTTCCCTGTAAAAGTGTATGAACTGCCCGTTCTGTGGTTGGAAAATTGCTATTTCCACTGGATCATTAAATCTACCCTCAATGTCAATCCATGTAGGAGCGTTGGGGTCAATTCCTCCCATGAGGTCTTTTAAAAGCATTGTCTGGCTGTAGCTTAAGCCCACCTGAGGTGGACCTGCTGCTCCAGGCGCTGGCCTGGGTGAgTTGACTGCAGGTTTCTCGCTTGTGAGATCAATTGTTGTGTTTTCCCATGCTCTCCCCACAATCGATGTTCTACAAGCTATGTATGGCCATCCTTCACCTGAAAGGCAAACTTTATAGAGGATGTTTTCATAAGGGTTCCTGTCCCCAACTTGGTCTGAAACAAACATGTTGAGTTTTCTCTTGGCCCCGAGAACTGCCTTCAAGAGaTCCTCGCTGTTGCTTGGCTTGATCAAAATTGACTCTAACATGTTACCCCCATCCAACAGGGCTGCCCCTGCCTTCACGGCAGCACCAAGACTAAAGTTATAGCCAGAAATGTTGATGCTGGACTGCTGTTCAGTGATGACCCCCAGAACTGGGTGCTTGTCTTTCAGCCTTTCAAGATCATTAAGATTTGGATACTTGACTGTGTAAAGCAAGCCAAGGTCTGTGAGCGCTTGTACAACGTCATTGAGCGGAGTCTGTGACTGTTTGGCCATACAAGCCATAGTTAGACTTGGCATTGTGCCAAATTGATTGTTCAAAAGTGATGAGTCTTTCACATCCCAAACTCTTACCACACCACTTGCACCCTGCTGAGGCTTTCTCATCCCAACTATCTGTAGGATCTGAGATCTTTGGTCTAGTTGCTGTGTTGTTAAGTTCCCCATATATACCCCTGAAGCCTGGGGCCTTTCAGACCTCATGATCTTGGCCTTCAGCTTCTCAAGGTCAGCCGCAAGAGACATCAGTTCTTCTGCACTGAGCCTCCCCACTTTCAAAACATTCTTCTTTGATGTTGACTTTAAATCCACAAGAGAATGTACAGTCTGGTTGAGACTTCTGAGTCTCTGTAGGTCTTTGTCATCTCTCTTTTCCTTCCTCATGATCCTCTGAACATTGCTGACCTCAGAGAAGTCCAACCCATTCAGAAGGTTGGTTGCATCCTTAATGACAGCAGCCTTCACATCTGATGTGAAGCTCTGCAATTCTCTTCTCAATGCTTGCGTCCATTGGAAGCTCTTAACTTCCTTAGACAAGGACAT"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Lymphocytic choriomeningitis virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Lymphocytic choriomeningitis mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus"
-      },
-      "search:sku": "007V-04004",
-      "search:title": "rLCMV-Cl13/WE-GP_N63K_Y72F",
-      "search:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein Y72F mutation",
-      "search:taxonLabel": "Lymphocytic choriomeningitis mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "UNIBAS",
-      "search:countryOfCollection": "Switzerland",
-      "search:providerName": "UNIBAS",
-      "search:pathogenName": "Lymphocytic choriomeningitis virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "UNIBAS"
-      },
-      "EVORAO:refSku": "007V-04002",
-      "@id": "urn:evorao:EVA:UNIBAS:007V-04002",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/rlcmv-cl13we-gpn63kv71s",
-      "dcterms:issued": "2020-10-08T15:27:29+02:00",
-      "dcterms:modified": "2020-10-08T15:27:29+02:00",
-      "dcterms:title": "rLCMV-Cl13/WE-GP_N63K_V71S",
-      "dcterms:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein V71S mutation",
-      "EVORAO:unitDefinition": "1 vial of 1 ml culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:unitCost": 480,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-12-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Switzerland"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "BHK21"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "3.3x106 PFU/ml",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "UNIBAS"
-      },
-      "dcat:keyword": [
-        "Virus",
-        "UNIBAS",
-        "BHK21",
-        "Category B",
-        "UN3373",
-        "clone 13",
-        "LCMV",
-        "Lymphocytic choriomeningitis virus",
-        "RG2",
-        "Switzerland",
-        "WE",
-        "Dry ice",
-        "Lymphocytic choriomeningitis mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [],
-      "search:collectionDate": "2016-12-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "ATGGGTCAGATTGTGACAATGTTTGAGGCTTTGCCTCACATCATTGATGAGGTCATCAACATTGTCATTATTGTGCTCATTATAATCACGAGCATCAAAGCTGTGTACAATTTCGCCACCTGTGGGATATTAGCACTGGTCAGCTTCCTTTTTTTGGCTGGTAGGTCCTGTGGCATGTACGGCCTTAAAGGTCCCGACATCTATAAAGGGTCTTACCAGTTCAAATCAGTGGAGTTTGATATGTCTCACTTAAATCTGACGATGCCCAATGCGTGCTCAGCCAACAACTCTCATCACTACATCAGTATGGGAAGCTCTGGACTGGAGCTAACTTTCACTAACGACTCCATCCTTAATCACAATTTTTGCAACTTAACCTCCGCTTTCAACAAAAAGACTTTTGACCATACACTCATGAGTATAGTCTCGAGTCTGCACCTCAGTATTAGAGGGAATTCCAACCACAAAGCAGTGTCTTGTGATTTTAACAATGGCATCACCATTCAATACAACTTGTCATTTTCGGACCCACAGAGCGCTATAAGCCAGTGTAGGACTTTCAGAGGTAGAGTCTTGGACATGTTTAGAACTGCCTTTGGAGGAAAATACATGAGAAGTGGCTGGGGCTGGGCAGGTTCAGATGGCAAGACCACTTGGTGCAGCCAAACAAGCTATCAGTACCTAATCATACAAAACAGGACTTGGGAAAACCACTGTAGATATGCAGGCCCTTTTGGGATGTCTAGAATCCTCTTTGCTCAGGAAAAGACAAAGTTTCTCACTAGGAGACTTGCAGGCACATTCACCTGGACCCTGTCAGACTCCTCAGGAGTAGAAAATCCAGGTGGTTATTGCCTGACCAAATGGATGATCCTTGCTGCAGAGCTCAAATGTTTTGGGAATACAGCTGTTGCAAAATGTAATGTCAATCATGATGAAGAGTTCTGTGACATGCTACGACTAATTGATTACAACAAGGCCGCCCTGAGTAAGTTCAAGCAAGATGTAGAGTCTGCCTTGCATGTATTCAAAACAACAGTAAATTCTCTGATTTCCGATCAGCTGTTGATGAGGAATCATCTAAGAGATCTAATGGGGGTACCATACTGTAATTACTCAAAGTTCTGGTATCTGGAACATGCTAAGACTGGTGAGACTAGTGTACCCAAGTGCTGGCTTGTCACTAATGGCTCCTACTTGAATGAGACCCACTTTAGTGATCAAATCGAACAAGAAGCAGATAACATGATCACAGAGATGTTGAGGAAGGACTACATAAAAAGACAAGGGAGTACTCCTTTAGCCTTAATGGATCTTTTGATGTTTTCAACATCAGCATATCTAATCAGCATCTTTCTGCATCTTGTGAAGATACCAACACATAGACACATAAAGGGCGGTTCATGTCCAAAGCCACACCGCTTGACCAACAAGGGGATCTGTAGTTGTGGTGCATTCAAGGTGCCTGGTGTAAAAACTATCTGGAAAAGACGCTGAAGAACAGCGCCTCCCTGACTCTCCACCTCGAAAGAGGTGGAGAGTCAGGGAGGCCCAGAGGGTCTTAGAGTGTCACAACATTTGGGCCTCTAAAAATTAGGTCATGTGGCAGAATGTTGTGAACAGTTTTCAGATCTGGGAGCCTTGCTTTGGAGGCGCTTTCAAAAATGATGCAGTCCATGAGTGCACAGTGCGGGGTGATCTCTTTCTTCTTTTTGTCCCTTACTATTCCAGTATGCATCTTACACAACCAGCCATATTTGTCCCACACTTTaTCTTCATACTCCCTCGAAGCTTCCCTGGTCATTTCAACATCGATAAGCTTAATGTCCTTCCTATTtTGTGAGTCCAGAAGCTTTCTGATGTCATCGGAGCCTTGACAGCTTAGAACCATCCCCTGCGGAAGAGCACCTATAACTGACGAGGTCAACCCGGGTTGCGCATTGAAGAGGTCGGCAAGATCCATGCCGTGTGAGTACTTGGAATCTTGCTTGAATTGTTTTTGATCAACGGGTTCCCTGTAAAAGTGTATGAACTGCCCGTTCTGTGGTTGGAAAATTGCTATTTCCACTGGATCATTAAATCTACCCTCAATGTCAATCCATGTAGGAGCGTTGGGGTCAATTCCTCCCATGAGGTCTTTTAAAAGCATTGTCTGGCTGTAGCTTAAGCCCACCTGAGGTGGACCTGCTGCTCCAGGCGCTGGCCTGGGTGAgTTGACTGCAGGTTTCTCGCTTGTGAGATCAATTGTTGTGTTTTCCCATGCTCTCCCCACAATCGATGTTCTACAAGCTATGTATGGCCATCCTTCACCTGAAAGGCAAACTTTATAGAGGATGTTTTCATAAGGGTTCCTGTCCCCAACTTGGTCTGAAACAAACATGTTGAGTTTTCTCTTGGCCCCGAGAACTGCCTTCAAGAGaTCCTCGCTGTTGCTTGGCTTGATCAAAATTGACTCTAACATGTTACCCCCATCCAACAGGGCTGCCCCTGCCTTCACGGCAGCACCAAGACTAAAGTTATAGCCAGAAATGTTGATGCTGGACTGCTGTTCAGTGATGACCCCCAGAACTGGGTGCTTGTCTTTCAGCCTTTCAAGATCATTAAGATTTGGATACTTGACTGTGTAAAGCAAGCCAAGGTCTGTGAGCGCTTGTACAACGTCATTGAGCGGAGTCTGTGACTGTTTGGCCATACAAGCCATAGTTAGACTTGGCATTGTGCCAAATTGATTGTTCAAAAGTGATGAGTCTTTCACATCCCAAACTCTTACCACACCACTTGCACCCTGCTGAGGCTTTCTCATCCCAACTATCTGTAGGATCTGAGATCTTTGGTCTAGTTGCTGTGTTGTTAAGTTCCCCATATATACCCCTGAAGCCTGGGGCCTTTCAGACCTCATGATCTTGGCCTTCAGCTTCTCAAGGTCAGCCGCAAGAGACATCAGTTCTTCTGCACTGAGCCTCCCCACTTTCAAAACATTCTTCTTTGATGTTGACTTTAAATCCACAAGAGAATGTACAGTCTGGTTGAGACTTCTGAGTCTCTGTAGGTCTTTGTCATCTCTCTTTTCCTTCCTCATGATCCTCTGAACATTGCTGACCTCAGAGAAGTCCAACCCATTCAGAAGGTTGGTTGCATCCTTAATGACAGCAGCCTTCACATCTGATGTGAAGCTCTGCAATTCTCTTCTCAATGCTTGCGTCCATTGGAAGCTCTTAACTTCCTTAGACAAGGACAT"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Lymphocytic choriomeningitis virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Lymphocytic choriomeningitis mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus"
-      },
-      "search:sku": "007V-04002",
-      "search:title": "rLCMV-Cl13/WE-GP_N63K_V71S",
-      "search:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein V71S mutation",
-      "search:taxonLabel": "Lymphocytic choriomeningitis mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "UNIBAS",
-      "search:countryOfCollection": "Switzerland",
-      "search:providerName": "UNIBAS",
-      "search:pathogenName": "Lymphocytic choriomeningitis virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "UNIBAS"
-      },
-      "EVORAO:refSku": "007V-04001",
-      "@id": "urn:evorao:EVA:UNIBAS:007V-04001",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/rlcmv-armwe-gpn63kv71s",
-      "dcterms:issued": "2020-10-08T15:24:38+02:00",
-      "dcterms:modified": "2020-10-08T15:24:38+02:00",
-      "dcterms:title": "rLCMV-ARM/WE-GP_N63K_V71S",
-      "dcterms:description": "LCMV Armstrong expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein V71S mutation",
-      "EVORAO:unitDefinition": "1 vial of 1 ml culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:unitCost": 480,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-12-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Switzerland"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "BHK21"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "2.9x104 PFU/ml",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "UNIBAS"
-      },
-      "dcat:keyword": [
-        "Virus",
-        "UNIBAS",
-        "Armstrong",
-        "BHK21",
-        "Category B",
-        "UN3373",
-        "LCMV",
-        "Lymphocytic choriomeningitis virus",
-        "RG2",
-        "Switzerland",
-        "WE",
-        "Dry ice",
-        "Lymphocytic choriomeningitis mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [],
-      "search:collectionDate": "2016-12-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "ATGGGTCAGATTGTGACAATGTTTGAGGCTTTGCCTCACATCATTGATGAGGTCATCAACATTGTCATTATTGTGCTCATTATAATCACGAGCATCAAAGCTGTGTACAATTTCGCCACCTGTGGGATATTAGCACTGGTCAGCTTCCTTTTTTTGGCTGGTAGGTCCTGTGGCATGTACGGCCTTAAAGGTCCCGACATCTATAAAGGGTCTTACCAGTTCAAATCAGTGGAGTTTGATATGTCTCACTTAAATCTGACGATGCCCAATGCGTGCTCAGCCAACAACTCTCATCACTACATCAGTATGGGAAGCTCTGGACTGGAGCTAACTTTCACTAACGACTCCATCCTTAATCACAATTTTTGCAACTTAACCTCCGCTTTCAACAAAAAGACTTTTGACCATACACTCATGAGTATAGTCTCGAGTCTGCACCTCAGTATTAGAGGGAATTCCAACCACAAAGCAGTGTCTTGTGATTTTAACAATGGCATCACCATTCAATACAACTTGTCATTTTCGGACCCACAGAGCGCTATAAGCCAGTGTAGGACTTTCAGAGGTAGAGTCTTGGACATGTTTAGAACTGCCTTTGGAGGAAAATACATGAGAAGTGGCTGGGGCTGGGCAGGTTCAGATGGCAAGACCACTTGGTGCAGCCAAACAAGCTATCAGTACCTAATCATACAAAACAGGACTTGGGAAAACCACTGTAGATATGCAGGCCCTTTTGGGATGTCTAGAATCCTCTTTGCTCAGGAAAAGACAAAGTTTCTCACTAGGAGACTTGCAGGCACATTCACCTGGACCCTGTCAGACTCCTCAGGAGTAGAAAATCCAGGTGGTTATTGCCTGACCAAATGGATGATCCTTGCTGCAGAGCTCAAATGTTTTGGGAATACAGCTGTTGCAAAATGTAATGTCAATCATGATGAAGAGTTCTGTGACATGCTACGACTAATTGATTACAACAAGGCCGCCCTGAGTAAGTTCAAGCAAGATGTAGAGTCTGCCTTGCATGTATTCAAAACAACAGTAAATTCTCTGATTTCCGATCAGCTGTTGATGAGGAATCATCTAAGAGATCTAATGGGGGTACCATACTGTAATTACTCAAAGTTCTGGTATCTGGAACATGCTAAGACTGGTGAGACTAGTGTACCCAAGTGCTGGCTTGTCACTAATGGCTCCTACTTGAATGAGACCCACTTTAGTGATCAAATCGAACAAGAAGCAGATAACATGATCACAGAGATGTTGAGGAAGGACTACATAAAAAGACAAGGGAGTACTCCTTTAGCCTTAATGGATCTTTTGATGTTTTCAACATCAGCATATCTAATCAGCATCTTTCTGCATCTTGTGAAGATACCAACACATAGACACATAAAGGGCGGTTCATGTCCAAAGCCACACCGCTTGACCAACAAGGGGATCTGTAGTTGTGGTGCATTCAAGGTGCCTGGTGTAAAAACTATCTGGAAAAGACGCTGAAGAACAGCGCCTCCCTGACTCTCCACCTCGAAAGAGGTGGAGAGTCAGGGAGGCCCAGAGGGTCTTAGAGTGTCACAACATTTGGGCCTCTAAAAATTAGGTCATGTGGCAGAATGTTGTGAACAGTTTTCAGATCTGGGAGCCTTGCTTTGGAGGCGCTTTCAAAAATGATGCAGTCCATGAGTGCACAGTGCGGGGTGATCTCTTTCTTCTTTTTGTCCCTTACTATTCCAGTATGCATCTTACACAACCAGCCATATTTGTCCCACACTTTaTCTTCATACTCCCTCGAAGCTTCCCTGGTCATTTCAACATCGATAAGCTTAATGTCCTTCCTATTtTGTGAGTCCAGAAGCTTTCTGATGTCATCGGAGCCTTGACAGCTTAGAACCATCCCCTGCGGAAGAGCACCTATAACTGACGAGGTCAACCCGGGTTGCGCATTGAAGAGGTCGGCAAGATCCATGCCGTGTGAGTACTTGGAATCTTGCTTGAATTGTTTTTGATCAACGGGTTCCCTGTAAAAGTGTATGAACTGCCCGTTCTGTGGTTGGAAAATTGCTATTTCCACTGGATCATTAAATCTACCCTCAATGTCAATCCATGTAGGAGCGTTGGGGTCAATTCCTCCCATGAGGTCTTTTAAAAGCATTGTCTGGCTGTAGCTTAAGCCCACCTGAGGTGGACCTGCTGCTCCAGGCGCTGGCCTGGGTGAgTTGACTGCAGGTTTCTCGCTTGTGAGATCAATTGTTGTGTTTTCCCATGCTCTCCCCACAATCGATGTTCTACAAGCTATGTATGGCCATCCTTCACCTGAAAGGCAAACTTTATAGAGGATGTTTTCATAAGGGTTCCTGTCCCCAACTTGGTCTGAAACAAACATGTTGAGTTTTCTCTTGGCCCCGAGAACTGCCTTCAAGAGaTCCTCGCTGTTGCTTGGCTTGATCAAAATTGACTCTAACATGTTACCCCCATCCAACAGGGCTGCCCCTGCCTTCACGGCAGCACCAAGACTAAAGTTATAGCCAGAAATGTTGATGCTGGACTGCTGTTCAGTGATGACCCCCAGAACTGGGTGCTTGTCTTTCAGCCTTTCAAGATCATTAAGATTTGGATACTTGACTGTGTAAAGCAAGCCAAGGTCTGTGAGCGCTTGTACAACGTCATTGAGCGGAGTCTGTGACTGTTTGGCCATACAAGCCATAGTTAGACTTGGCATTGTGCCAAATTGATTGTTCAAAAGTGATGAGTCTTTCACATCCCAAACTCTTACCACACCACTTGCACCCTGCTGAGGCTTTCTCATCCCAACTATCTGTAGGATCTGAGATCTTTGGTCTAGTTGCTGTGTTGTTAAGTTCCCCATATATACCCCTGAAGCCTGGGGCCTTTCAGACCTCATGATCTTGGCCTTCAGCTTCTCAAGGTCAGCCGCAAGAGACATCAGTTCTTCTGCACTGAGCCTCCCCACTTTCAAAACATTCTTCTTTGATGTTGACTTTAAATCCACAAGAGAATGTACAGTCTGGTTGAGACTTCTGAGTCTCTGTAGGTCTTTGTCATCTCTCTTTTCCTTCCTCATGATCCTCTGAACATTGCTGACCTCAGAGAAGTCCAACCCATTCAGAAGGTTGGTTGCATCCTTAATGACAGCAGCCTTCACATCTGATGTGAAGCTCTGCAATTCTCTTCTCAATGCTTGCGTCCATTGGAAGCTCTTAACTTCCTTAGACAAGGACAT"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Lymphocytic choriomeningitis virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Lymphocytic choriomeningitis mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus"
-      },
-      "search:sku": "007V-04001",
-      "search:title": "rLCMV-ARM/WE-GP_N63K_V71S",
-      "search:description": "LCMV Armstrong expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain and, additionally, carrying a glycoprotein V71S mutation",
-      "search:taxonLabel": "Lymphocytic choriomeningitis mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "UNIBAS",
-      "search:countryOfCollection": "Switzerland",
-      "search:providerName": "UNIBAS",
-      "search:pathogenName": "Lymphocytic choriomeningitis virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "UNIBAS"
-      },
-      "EVORAO:refSku": "007V-04000",
-      "@id": "urn:evorao:EVA:UNIBAS:007V-04000",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/rlcmv-cl13we-gpn63k",
-      "dcterms:issued": "2020-10-08T15:20:30+02:00",
-      "dcterms:modified": "2020-10-08T15:20:30+02:00",
-      "dcterms:title": "rLCMV-Cl13/WE-GP_N63K",
-      "dcterms:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain",
-      "EVORAO:unitDefinition": "1 vial of 1 ml culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:unitCost": 480,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-12-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Switzerland"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "BHK21"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "2.8x106 PFU/ml",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "UNIBAS"
-      },
-      "dcat:keyword": [
-        "Virus",
-        "UNIBAS",
-        "BHK21",
-        "Category B",
-        "UN3373",
-        "clone 13",
-        "LCMV",
-        "Lymphocytic choriomeningitis virus",
-        "RG2",
-        "Switzerland",
-        "WE",
-        "Dry ice",
-        "Lymphocytic choriomeningitis mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [],
-      "search:collectionDate": "2016-12-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "ATGGGTCAGATTGTGACAATGTTTGAGGCTTTGCCTCACATCATTGATGAGGTCATCAACATTGTCATTATTGTGCTCATTATAATCACGAGCATCAAAGCTGTGTACAATTTCGCCACCTGTGGGATATTAGCACTGGTCAGCTTCCTTTTTTTGGCTGGTAGGTCCTGTGGCATGTACGGCCTTAAAGGTCCCGACATCTATAAAGGGGTTTACCAGTTCAAATCAGTGGAGTTTGATATGTCTCACTTAAATCTGACGATGCCCAATGCGTGCTCAGCCAACAACTCTCATCACTACATCAGTATGGGAAGCTCTGGACTGGAGCTAACTTTCACTAACGACTCCATCCTTAATCACAATTTTTGCAACTTAACCTCCGCTTTCAACAAAAAGACTTTTGACCATACACTCATGAGTATAGTCTCGAGTCTGCACCTCAGTATTAGAGGGAATTCCAACCACAAAGCAGTGTCTTGTGATTTTAACAATGGCATCACCATTCAATACAACTTGTCATTTTCGGACCCACAGAGCGCTATAAGCCAGTGTAGGACTTTCAGAGGTAGAGTCTTGGACATGTTTAGAACTGCCTTTGGAGGAAAATACATGAGAAGTGGCTGGGGCTGGGCAGGTTCAGATGGCAAGACCACTTGGTGCAGCCAAACAAGCTATCAGTACCTAATCATACAAAACAGGACTTGGGAAAACCACTGTAGATATGCAGGCCCTTTTGGGATGTCTAGAATCCTCTTTGCTCAGGAAAAGACAAAGTTTCTCACTAGGAGACTTGCAGGCACATTCACCTGGACCCTGTCAGACTCCTCAGGAGTAGAAAATCCAGGTGGTTATTGCCTGACCAAATGGATGATCCTTGCTGCAGAGCTCAAATGTTTTGGGAATACAGCTGTTGCAAAATGTAATGTCAATCATGATGAAGAGTTCTGTGACATGCTACGACTAATTGATTACAACAAGGCCGCCCTGAGTAAGTTCAAGCAAGATGTAGAGTCTGCCTTGCATGTATTCAAAACAACAGTAAATTCTCTGATTTCCGATCAGCTGTTGATGAGGAATCATCTAAGAGATCTAATGGGGGTACCATACTGTAATTACTCAAAGTTCTGGTATCTGGAACATGCTAAGACTGGTGAGACTAGTGTACCCAAGTGCTGGCTTGTCACTAATGGCTCCTACTTGAATGAGACCCACTTTAGTGATCAAATCGAACAAGAAGCAGATAACATGATCACAGAGATGTTGAGGAAGGACTACATAAAAAGACAAGGGAGTACTCCTTTAGCCTTAATGGATCTTTTGATGTTTTCAACATCAGCATATCTAATCAGCATCTTTCTGCATCTTGTGAAGATACCAACACATAGACACATAAAGGGCGGTTCATGTCCAAAGCCACACCGCTTGACCAACAAGGGGATCTGTAGTTGTGGTGCATTCAAGGTGCCTGGTGTAAAAACTATCTGGAAAAGACGCTGAAGAACAGCGCCTCCCTGACTCTCCACCTCGAAAGAGGTGGAGAGTCAGGGAGGCCCAGAGGGTCTTAGAGTGTCACAACATTTGGGCCTCTAAAAATTAGGTCATGTGGCAGAATGTTGTGAACAGTTTTCAGATCTGGGAGCCTTGCTTTGGAGGCGCTTTCAAAAATGATGCAGTCCATGAGTGCACAGTGCGGGGTGATCTCTTTCTTCTTTTTGTCCCTTACTATTCCAGTATGCATCTTACACAACCAGCCATATTTGTCCCACACTTTaTCTTCATACTCCCTCGAAGCTTCCCTGGTCATTTCAACATCGATAAGCTTAATGTCCTTCCTATTtTGTGAGTCCAGAAGCTTTCTGATGTCATCGGAGCCTTGACAGCTTAGAACCATCCCCTGCGGAAGAGCACCTATAACTGACGAGGTCAACCCGGGTTGCGCATTGAAGAGGTCGGCAAGATCCATGCCGTGTGAGTACTTGGAATCTTGCTTGAATTGTTTTTGATCAACGGGTTCCCTGTAAAAGTGTATGAACTGCCCGTTCTGTGGTTGGAAAATTGCTATTTCCACTGGATCATTAAATCTACCCTCAATGTCAATCCATGTAGGAGCGTTGGGGTCAATTCCTCCCATGAGGTCTTTTAAAAGCATTGTCTGGCTGTAGCTTAAGCCCACCTGAGGTGGACCTGCTGCTCCAGGCGCTGGCCTGGGTGAgTTGACTGCAGGTTTCTCGCTTGTGAGATCAATTGTTGTGTTTTCCCATGCTCTCCCCACAATCGATGTTCTACAAGCTATGTATGGCCATCCTTCACCTGAAAGGCAAACTTTATAGAGGATGTTTTCATAAGGGTTCCTGTCCCCAACTTGGTCTGAAACAAACATGTTGAGTTTTCTCTTGGCCCCGAGAACTGCCTTCAAGAGaTCCTCGCTGTTGCTTGGCTTGATCAAAATTGACTCTAACATGTTACCCCCATCCAACAGGGCTGCCCCTGCCTTCACGGCAGCACCAAGACTAAAGTTATAGCCAGAAATGTTGATGCTGGACTGCTGTTCAGTGATGACCCCCAGAACTGGGTGCTTGTCTTTCAGCCTTTCAAGATCATTAAGATTTGGATACTTGACTGTGTAAAGCAAGCCAAGGTCTGTGAGCGCTTGTACAACGTCATTGAGCGGAGTCTGTGACTGTTTGGCCATACAAGCCATAGTTAGACTTGGCATTGTGCCAAATTGATTGTTCAAAAGTGATGAGTCTTTCACATCCCAAACTCTTACCACACCACTTGCACCCTGCTGAGGCTTTCTCATCCCAACTATCTGTAGGATCTGAGATCTTTGGTCTAGTTGCTGTGTTGTTAAGTTCCCCATATATACCCCTGAAGCCTGGGGCCTTTCAGACCTCATGATCTTGGCCTTCAGCTTCTCAAGGTCAGCCGCAAGAGACATCAGTTCTTCTGCACTGAGCCTCCCCACTTTCAAAACATTCTTCTTTGATGTTGACTTTAAATCCACAAGAGAATGTACAGTCTGGTTGAGACTTCTGAGTCTCTGTAGGTCTTTGTCATCTCTCTTTTCCTTCCTCATGATCCTCTGAACATTGCTGACCTCAGAGAAGTCCAACCCATTCAGAAGGTTGGTTGCATCCTTAATGACAGCAGCCTTCACATCTGATGTGAAGCTCTGCAATTCTCTTCTCAATGCTTGCGTCCATTGGAAGCTCTTAACTTCCTTAGACAAGGACATCTTGTTGCTCAATGGTTTCTCAAGACAAATGCGCAATCAAATGCCTAGGATCCACTGTGCG"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Lymphocytic choriomeningitis virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Lymphocytic choriomeningitis mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus"
-      },
-      "search:sku": "007V-04000",
-      "search:title": "rLCMV-Cl13/WE-GP_N63K",
-      "search:description": "LCMV Clone 13 expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain",
-      "search:taxonLabel": "Lymphocytic choriomeningitis mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "UNIBAS",
-      "search:countryOfCollection": "Switzerland",
-      "search:providerName": "UNIBAS",
-      "search:pathogenName": "Lymphocytic choriomeningitis virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "UNIBAS"
-      },
-      "EVORAO:refSku": "007V-03999",
-      "@id": "urn:evorao:EVA:UNIBAS:007V-03999",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/rlcmv-armwe-gpn63k",
-      "dcterms:issued": "2020-10-08T15:16:37+02:00",
-      "dcterms:modified": "2020-10-08T15:16:37+02:00",
-      "dcterms:title": "rLCMV-ARM/WE-GP_N63K",
-      "dcterms:description": "LCMV Armstrong expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain",
-      "EVORAO:unitDefinition": "1 vial of 1 ml culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:unitCost": 480,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-12-01",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Syrian Arab Republic"
-          }
-        },
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "Plaque forming assay",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "BHK21"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "2.1x105 FFU/ml",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "UNIBAS"
-      },
-      "dcat:keyword": [
-        "Virus",
-        "UNIBAS",
-        "Armstrong",
-        "BHK21",
-        "Category B",
-        "UN3373",
-        "LCMV",
-        "Lymphocytic choriomeningitis virus",
-        "RG2",
-        "Syrian Arab Republic",
-        "WE",
-        "Dry ice",
-        "Lymphocytic choriomeningitis mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [],
-      "search:collectionDate": "2016-12-01",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": "ATGGGTCAGATTGTGACAATGTTTGAGGCTTTGCCTCACATCATTGATGAGGTCATCAACATTGTCATTATTGTGCTCATTATAATCACGAGCATCAAAGCTGTGTACAATTTCGCCACCTGTGGGATATTAGCACTGGTCAGCTTCCTTTTTTTGGCTGGTAGGTCCTGTGGCATGTACGGCCTTAAAGGTCCCGACATCTATAAAGGGGTTTACCAGTTCAAATCAGTGGAGTTTGATATGTCTCACTTAAATCTGACGATGCCCAATGCGTGCTCAGCCAACAACTCTCATCACTACATCAGTATGGGAAGCTCTGGACTGGAGCTAACTTTCACTAACGACTCCATCCTTAATCACAATTTTTGCAACTTAACCTCCGCTTTCAACAAAAAGACTTTTGACCATACACTCATGAGTATAGTCTCGAGTCTGCACCTCAGTATTAGAGGGAATTCCAACCACAAAGCAGTGTCTTGTGATTTTAACAATGGCATCACCATTCAATACAACTTGTCATTTTCGGACCCACAGAGCGCTATAAGCCAGTGTAGGACTTTCAGAGGTAGAGTCTTGGACATGTTTAGAACTGCCTTTGGAGGAAAATACATGAGAAGTGGCTGGGGCTGGGCAGGTTCAGATGGCAAGACCACTTGGTGCAGCCAAACAAGCTATCAGTACCTAATCATACAAAACAGGACTTGGGAAAACCACTGTAGATATGCAGGCCCTTTTGGGATGTCTAGAATCCTCTTTGCTCAGGAAAAGACAAAGTTTCTCACTAGGAGACTTGCAGGCACATTCACCTGGACCCTGTCAGACTCCTCAGGAGTAGAAAATCCAGGTGGTTATTGCCTGACCAAATGGATGATCCTTGCTGCAGAGCTCAAATGTTTTGGGAATACAGCTGTTGCAAAATGTAATGTCAATCATGATGAAGAGTTCTGTGACATGCTACGACTAATTGATTACAACAAGGCCGCCCTGAGTAAGTTCAAGCAAGATGTAGAGTCTGCCTTGCATGTATTCAAAACAACAGTAAATTCTCTGATTTCCGATCAGCTGTTGATGAGGAATCATCTAAGAGATCTAATGGGGGTACCATACTGTAATTACTCAAAGTTCTGGTATCTGGAACATGCTAAGACTGGTGAGACTAGTGTACCCAAGTGCTGGCTTGTCACTAATGGCTCCTACTTGAATGAGACCCACTTTAGTGATCAAATCGAACAAGAAGCAGATAACATGATCACAGAGATGTTGAGGAAGGACTACATAAAAAGACAAGGGAGTACTCCTTTAGCCTTAATGGATCTTTTGATGTTTTCAACATCAGCATATCTAATCAGCATCTTTCTGCATCTTGTGAAGATACCAACACATAGACACATAAAGGGCGGTTCATGTCCAAAGCCACACCGCTTGACCAACAAGGGGATCTGTAGTTGTGGTGCATTCAAGGTGCCTGGTGTAAAAACTATCTGGAAAAGACGCTGAAGAACAGCGCCTCCCTGACTCTCCACCTCGAAAGAGGTGGAGAGTCAGGGAGGCCCAGAGGGTCTTAGAGTGTCACAACATTTGGGCCTCTAAAAATTAGGTCATGTGGCAGAATGTTGTGAACAGTTTTCAGATCTGGGAGCCTTGCTTTGGAGGCGCTTTCAAAAATGATGCAGTCCATGAGTGCACAGTGCGGGGTGATCTCTTTCTTCTTTTTGTCCCTTACTATTCCAGTATGCATCTTACACAACCAGCCATATTTGTCCCACACTTTaTCTTCATACTCCCTCGAAGCTTCCCTGGTCATTTCAACATCGATAAGCTTAATGTCCTTCCTATTtTGTGAGTCCAGAAGCTTTCTGATGTCATCGGAGCCTTGACAGCTTAGAACCATCCCCTGCGGAAGAGCACCTATAACTGACGAGGTCAACCCGGGTTGCGCATTGAAGAGGTCGGCAAGATCCATGCCGTGTGAGTACTTGGAATCTTGCTTGAATTGTTTTTGATCAACGGGTTCCCTGTAAAAGTGTATGAACTGCCCGTTCTGTGGTTGGAAAATTGCTATTTCCACTGGATCATTAAATCTACCCTCAATGTCAATCCATGTAGGAGCGTTGGGGTCAATTCCTCCCATGAGGTCTTTTAAAAGCATTGTCTGGCTGTAGCTTAAGCCCACCTGAGGTGGACCTGCTGCTCCAGGCGCTGGCCTGGGTGAgTTGACTGCAGGTTTCTCGCTTGTGAGATCAATTGTTGTGTTTTCCCATGCTCTCCCCACAATCGATGTTCTACAAGCTATGTATGGCCATCCTTCACCTGAAAGGCAAACTTTATAGAGGATGTTTTCATAAGGGTTCCTGTCCCCAACTTGGTCTGAAACAAACATGTTGAGTTTTCTCTTGGCCCCGAGAACTGCCTTCAAGAGaTCCTCGCTGTTGCTTGGCTTGATCAAAATTGACTCTAACATGTTACCCCCATCCAACAGGGCTGCCCCTGCCTTCACGGCAGCACCAAGACTAAAGTTATAGCCAGAAATGTTGATGCTGGACTGCTGTTCAGTGATGACCCCCAGAACTGGGTGCTTGTCTTTCAGCCTTTCAAGATCATTAAGATTTGGATACTTGACTGTGTAAAGCAAGCCAAGGTCTGTGAGCGCTTGTACAACGTCATTGAGCGGAGTCTGTGACTGTTTGGCCATACAAGCCATAGTTAGACTTGGCATTGTGCCAAATTGATTGTTCAAAAGTGATGAGTCTTTCACATCCCAAACTCTTACCACACCACTTGCACCCTGCTGAGGCTTTCTCATCCCAACTATCTGTAGGATCTGAGATCTTTGGTCTAGTTGCTGTGTTGTTAAGTTCCCCATATATACCCCTGAAGCCTGGGGCCTTTCAGACCTCATGATCTTGGCCTTCAGCTTCTCAAGGTCAGCCGCAAGAGACATCAGTTCTTCTGCACTGAGCCTCCCCACTTTCAAAACATTCTTCTTTGATGTTGACTTTAAATCCACAAGAGAATGTACAGTCTGGTTGAGACTTCTGAGTCTCTGTAGGTCTTTGTCATCTCTCTTTTCCTTCCTCATGATCCTCTGAACATTGCTGACCTCAGAGAAGTCCAACCCATTCAGAAGGTTGGTTGCATCCTTAATGACAGCAGCCTTCACATCTGATGTGAAGCTCTGCAATTCTCTTCTCAATGCTTGCGTCCATTGGAAGCTCTTAACTTCCTTAGACAAGGACATCTTGTTGCTCAATGGTTTCTCAAGACAAATGCGCAATCAAATGCCTAGGATCCACTGTGCG"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Lymphocytic choriomeningitis virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Lymphocytic choriomeningitis mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus"
-      },
-      "search:sku": "007V-03999",
-      "search:title": "rLCMV-ARM/WE-GP_N63K",
-      "search:description": "LCMV Armstrong expressing the glycoprotein of strain WE and carrying a mutation N63K to convert the GP61-80 CD4 epitope to the sequence of the Armstrong/Clone strain",
-      "search:taxonLabel": "Lymphocytic choriomeningitis mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "UNIBAS",
-      "search:countryOfCollection": "Syrian Arab Republic",
-      "search:providerName": "UNIBAS",
-      "search:pathogenName": "Lymphocytic choriomeningitis virus"
     },
     {
       "@type": "EVORAO:Antibody",

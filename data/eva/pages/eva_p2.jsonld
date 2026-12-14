@@ -22,6 +22,1015 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "DSMZ"
       },
+      "EVORAO:refSku": "027V-04614",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04614",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/tomato-mosaic-virus-tomv-isolate-dsmz-pv-0135",
+      "dcterms:issued": "2022-02-28T17:15:12+01:00",
+      "dcterms:modified": "2026-03-05T11:24:05+01:00",
+      "dcterms:title": "Tomato mosaic virus (ToMV) isolate DSMZ PV-0135",
+      "dcterms:description": "Infectious Tomato mosaic virus (ToMV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1988-12-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Germany"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "U. Melchers"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana tabacum cv. Samsun nn"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MW051784",
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Germany",
+        "Mechanical inoculation",
+        "MW051784",
+        "Nicotiana tabacum cv. Samsun nn",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Tomato mosaic virus",
+        "U. Melchers"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1988-12-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MW051784"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Tomato mosaic virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Tomato mosaic virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "Dahlemense",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04614",
+      "search:title": "Tomato mosaic virus (ToMV) isolate DSMZ PV-0135",
+      "search:description": "Infectious Tomato mosaic virus (ToMV) isolate",
+      "search:taxonLabel": "Tomato mosaic virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Germany",
+      "search:accessionNumber": "MW051784",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "U. Melchers",
+      "search:pathogenName": "Tomato mosaic virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04615",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04615",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/tomato-spotted-wilt-orthotospovirus-tswv-isolate-dsmz-pv-0182",
+      "dcterms:issued": "2022-02-28T17:18:12+01:00",
+      "dcterms:modified": "2026-03-05T11:23:34+01:00",
+      "dcterms:title": "Tomato spotted wilt orthotospovirus (TSWV) isolate DSMZ PV-0182",
+      "dcterms:description": "Infectious Tomato spotted wilt orthotospovirus (TSWV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1988-12-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Bulgaria"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "M. Jankulova"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana rustica"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MZ202328, MZ202329, MZ202330",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Nicotiana tabacum"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Bulgaria",
+        "M. Jankulova",
+        "Mechanical inoculation",
+        "MZ202328",
+        "MZ202329",
+        "MZ202330",
+        "Nicotiana rustica",
+        "Nicotiana tabacum",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Tomato spotted wilt orthotospovirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1988-12-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MZ202328, MZ202329, MZ202330"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Tomato spotted wilt orthotospovirus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Tomato spotted wilt orthotospovirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "TSWV-L3",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04615",
+      "search:title": "Tomato spotted wilt orthotospovirus (TSWV) isolate DSMZ PV-0182",
+      "search:description": "Infectious Tomato spotted wilt orthotospovirus (TSWV) isolate",
+      "search:taxonLabel": "Tomato spotted wilt orthotospovirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Nicotiana tabacum",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Bulgaria",
+      "search:accessionNumber": "MZ202328, MZ202329, MZ202330",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "M. Jankulova",
+      "search:pathogenName": "Tomato spotted wilt orthotospovirus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04616",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04616",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/tomato-yellow-ring-orthotospovirus-tyrv-isolate-dsmz-pv-0526",
+      "dcterms:issued": "2022-02-28T17:22:29+01:00",
+      "dcterms:modified": "2026-03-05T11:21:23+01:00",
+      "dcterms:title": "Tomato yellow ring orthotospovirus (TYRV) isolate DSMZ PV-0526",
+      "dcterms:description": "Infectious Tomato yellow ring orthotospovirus (TYRV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1998-10-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Iran (Islamic Republic of)"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "D.-E. Lesemann"
+      },
+      "EVORAO:previouslyKnownAs": "Tomato yellow fruit ring virus",
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana benthamiana"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MT723994, MT723996",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Solanum lycopersicum"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "D.-E. Lesemann",
+        "Iran (Islamic Republic of)",
+        "Mechanical inoculation",
+        "MT723994",
+        "MT723996",
+        "Nicotiana benthamiana",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Solanum lycopersicum",
+        "Tomato yellow fruit ring virus",
+        "Tomato yellow ring orthotospovirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1998-10-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MT723994, MT723996"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Tomato yellow ring orthotospovirus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Tomato yellow ring orthotospovirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "Tomato yellow fruit ring virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04616",
+      "search:title": "Tomato yellow ring orthotospovirus (TYRV) isolate DSMZ PV-0526",
+      "search:description": "Infectious Tomato yellow ring orthotospovirus (TYRV) isolate",
+      "search:taxonLabel": "Tomato yellow ring orthotospovirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Solanum lycopersicum",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Iran (Islamic Republic of)",
+      "search:accessionNumber": "MT723994, MT723996",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "D.-E. Lesemann",
+      "search:pathogenName": "Tomato yellow ring orthotospovirus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04620",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04620",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/turnip-crinkle-virus-tcv-isolate-dsmz-pv-0293",
+      "dcterms:issued": "2022-03-01T17:12:38+01:00",
+      "dcterms:modified": "2026-03-05T11:20:34+01:00",
+      "dcterms:title": "Turnip crinkle virus (TCV) isolate DSMZ PV-0293",
+      "dcterms:description": "Infectious Turnip crinkle virus (TCV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1990-08-20",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Unknown"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "R. Koenig"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana benthamiana"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "OK181761",
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Mechanical inoculation",
+        "Nicotiana benthamiana",
+        "NON DANGEROUS GOODS",
+        "OK181761",
+        "Plant virus",
+        "R. Koenig",
+        "RG1",
+        "Turnip crinkle virus",
+        "Unknown"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1990-08-20",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "OK181761"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Turnip crinkle virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Turnip crinkle virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04620",
+      "search:title": "Turnip crinkle virus (TCV) isolate DSMZ PV-0293",
+      "search:description": "Infectious Turnip crinkle virus (TCV) isolate",
+      "search:taxonLabel": "Turnip crinkle virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Unknown",
+      "search:accessionNumber": "OK181761",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "R. Koenig",
+      "search:pathogenName": "Turnip crinkle virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04621",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04621",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/turnip-mosaic-virus-tumv-isolate-dsmz-pv-0104",
+      "dcterms:issued": "2022-03-01T17:18:16+01:00",
+      "dcterms:modified": "2026-03-05T11:20:02+01:00",
+      "dcterms:title": "Turnip mosaic virus (TuMV) isolate DSMZ PV-0104",
+      "dcterms:description": "Infectious Turnip mosaic virus (TuMV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1988-12-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Germany"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "D.-E. Lesemann"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana benthamiana"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MZ405633",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Lactuca sativa"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "D.-E. Lesemann",
+        "Germany",
+        "Lactuca sativa",
+        "Mechanical inoculation",
+        "MZ405633",
+        "Nicotiana benthamiana",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Turnip mosaic virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1988-12-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MZ405633"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Turnip mosaic virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Turnip mosaic virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04621",
+      "search:title": "Turnip mosaic virus (TuMV) isolate DSMZ PV-0104",
+      "search:description": "Infectious Turnip mosaic virus (TuMV) isolate",
+      "search:taxonLabel": "Turnip mosaic virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Lactuca sativa",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Germany",
+      "search:accessionNumber": "MZ405633",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "D.-E. Lesemann",
+      "search:pathogenName": "Turnip mosaic virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04622",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04622",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/turnip-ringspot-virus-tursv-isolate-dsmz-pv-0355",
+      "dcterms:issued": "2022-03-01T17:26:51+01:00",
+      "dcterms:modified": "2026-03-05T11:19:31+01:00",
+      "dcterms:title": "Turnip ringspot virus (TuRSV) isolate DSMZ PV-0355",
+      "dcterms:description": "Infectious Turnip ringspot virus (TuRSV) isolate. Contains two variants of RNA 2.",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1991-12-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Germany"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "skos:note": "Contains two variants of RNA 2.",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "H.J. Vetten"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana benthamiana"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "MW274715, MW274716, MW274717",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Brassica rapa"
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Brassica rapa",
+        "Germany",
+        "H.J. Vetten",
+        "Mechanical inoculation",
+        "MW274715",
+        "MW274716",
+        "MW274717",
+        "Nicotiana benthamiana",
+        "NON DANGEROUS GOODS",
+        "Plant virus",
+        "RG1",
+        "Turnip ringspot virus",
+        "Comovirus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1991-12-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "MW274715, MW274716, MW274717"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Turnip ringspot virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Comovirus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04622",
+      "search:title": "Turnip ringspot virus (TuRSV) isolate DSMZ PV-0355",
+      "search:description": "Infectious Turnip ringspot virus (TuRSV) isolate. Contains two variants of RNA 2.",
+      "search:taxonLabel": "Comovirus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Brassica rapa",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Germany",
+      "search:accessionNumber": "MW274715, MW274716, MW274717",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "H.J. Vetten",
+      "search:pathogenName": "Turnip ringspot virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
+      "EVORAO:refSku": "027V-04623",
+      "@id": "urn:evorao:EVA:DSMZ:027V-04623",
+      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/turnip-vein-clearing-virus-tvcv-isolate-dsmz-pv-0148",
+      "dcterms:issued": "2022-03-01T17:33:15+01:00",
+      "dcterms:modified": "2026-03-05T11:19:07+01:00",
+      "dcterms:title": "Turnip vein-clearing virus (TVCV) isolate DSMZ PV-0148",
+      "dcterms:description": "Infectious Turnip vein-clearing virus (TVCV) isolate",
+      "EVORAO:unitDefinition": "One glass vial containing infectious freeze dried leaf tissue, sealed under vacuum.",
+      "EVORAO:category": {
+        "@type": "EVORAO:ProductCategory",
+        "dcterms:title": "virus"
+      },
+      "EVORAO:additionalCategory": [
+        {
+          "@type": "EVORAO:ProductCategory",
+          "dcterms:title": "cultivable virus"
+        }
+      ],
+      "EVORAO:unitCost": 220,
+      "EVORAO:unitCostCurrency": "EUR",
+      "EVORAO:availability": "In stock",
+      "EVORAO:biologicalMaterialOrigin": {
+        "@type": "EVORAO:BiologicalMaterialOrigin",
+        "dcterms:description": "Natural origin",
+        "EVORAO:biologicalPartOrigin": {
+          "@type": "EVORAO:NaturalPartOrigin",
+          "EVORAO:collectionDate": "1988-12-31",
+          "EVORAO:collectedBeforeDate": true,
+          "EVORAO:countryOfCollection": {
+            "@type": "EVORAO:Country",
+            "dcterms:title": "Germany"
+          }
+        },
+        "EVORAO:recombinantMaterial": false,
+        "EVORAO:biologicalSourceType": true
+      },
+      "EVORAO:canBeUsedToProduceGmo": false,
+      "EVORAO:contaminationWithCoInfectingViruses": "No contamination detected",
+      "EVORAO:iataClassification": "NON DANGEROUS GOODS",
+      "EVORAO:identificationTechnique": "Illumina sequencing and serological reaction",
+      "EVORAO:infectivity": "Infectivity tested",
+      "EVORAO:infectivityTest": "mechanical inoculation",
+      "EVORAO:letterOfAuthority": "NOT Required",
+      "EVORAO:originator": {
+        "@type": "EVORAO:Originator",
+        "foaf:name": "K. Schumann"
+      },
+      "EVORAO:qualityGrading": "Platinum",
+      "EVORAO:productPicture": {
+        "@type": "EVORAO:Image",
+        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
+      },
+      "EVORAO:riskGroup": {
+        "@type": "EVORAO:RiskGroup",
+        "dcterms:title": "RG1"
+      },
+      "EVORAO:propagationHost": {
+        "@type": "EVORAO:PropagationHost",
+        "dcterms:title": "Nicotiana tabacum cv. Samsun nn"
+      },
+      "EVORAO:genomeSequencing": "Complete coding sequence",
+      "EVORAO:shippingConditions": "Room Temperature",
+      "EVORAO:storageConditions": "Freeze Dried",
+      "EVORAO:transmissionMethod": "Mechanical inoculation",
+      "EVORAO:cultivability": "Cultivable virus",
+      "EVORAO:collection": {
+        "@type": "EVORAO:Collection",
+        "dcterms:title": "DSMZ"
+      },
+      "EVORAO:accessionNumber": "OK058510",
+      "EVORAO:isolationHost": {
+        "@type": "EVORAO:IsolationHost",
+        "dcterms:title": "Digitalis sp."
+      },
+      "EVORAO:isolationTechnique": "mechanical inoculation",
+      "dcat:keyword": [
+        "Cultivable virus",
+        "Virus",
+        "DSMZ",
+        "Room Temperature",
+        "Digitalis sp.",
+        "Germany",
+        "K. Schumann",
+        "Mechanical inoculation",
+        "Nicotiana tabacum cv. Samsun nn",
+        "NON DANGEROUS GOODS",
+        "OK058510",
+        "Plant virus",
+        "RG1",
+        "Turnip vein-clearing virus"
+      ],
+      "dcterms:publisher": {
+        "@type": "EVORAO:ResearchInfrastructure",
+        "foaf:name": "European Virus Archive",
+        "EVORAO:alternateName": "EVA",
+        "EVORAO:homepage": "https://www.european-virus-archive.com",
+        "EVORAO:rorId": "https://ror.org/05qrk8753"
+      },
+      "search:category": "virus",
+      "search:additionalCategory": [
+        "cultivable virus"
+      ],
+      "search:collectionDate": "1988-12-31",
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "OK058510"
+        }
+      },
+      "EVORAO:pathogenIdentification": {
+        "@type": "EVORAO:PathogenIdentification",
+        "EVORAO:pathogenName": {
+          "@type": "EVORAO:VirusName",
+          "dcterms:title": "Turnip vein-clearing virus"
+        },
+        "EVORAO:taxon": {
+          "@type": "EVORAO:Taxon",
+          "dcterms:title": "Turnip vein-clearing virus"
+        },
+        "EVORAO:pathogenType": "Virus",
+        "EVORAO:isolate": "RMV-Digitalis",
+        "EVORAO:hostType": "Plant"
+      },
+      "search:sku": "027V-04623",
+      "search:title": "Turnip vein-clearing virus (TVCV) isolate DSMZ PV-0148",
+      "search:description": "Infectious Turnip vein-clearing virus (TVCV) isolate",
+      "search:taxonLabel": "Turnip vein-clearing virus",
+      "search:publisherName": "European Virus Archive",
+      "search:riskGroupLabel": "RG1",
+      "search:isolationHostLabel": "Digitalis sp.",
+      "search:collectionName": "DSMZ",
+      "search:countryOfCollection": "Germany",
+      "search:accessionNumber": "OK058510",
+      "search:providerName": "DSMZ",
+      "search:originatorName": "K. Schumann",
+      "search:pathogenName": "Turnip vein-clearing virus"
+    },
+    {
+      "@type": "EVORAO:Virus",
+      "EVORAO:provider": {
+        "@type": "EVORAO:Provider",
+        "foaf:name": "DSMZ"
+      },
       "EVORAO:refSku": "027V-04624",
       "@id": "urn:evorao:EVA:DSMZ:027V-04624",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/watermelon-mosaic-virus-wmv-isolate-dsmz-pv-0394",
@@ -132031,311 +133040,6 @@
         "@type": "EVORAO:Provider",
         "foaf:name": "BNI"
       },
-      "EVORAO:refSku": "002V-05611",
-      "@id": "urn:evorao:EVA:BNI:002V-05611",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/recombinant-tri-segmented-mopeia-expressing-zsg-and-rluc",
-      "dcterms:issued": "2024-01-11T18:35:37+01:00",
-      "dcterms:modified": "2024-01-11T18:35:37+01:00",
-      "dcterms:title": "Recombinant Tri-segmented Mopeia expressing ZsG and Rluc ",
-      "dcterms:description": "Recombinant Tri-segmented Mopeia virus containing two modified S segments with  ZsGreen (ZsG) and Renilla luciferase (RLuc) eporter genes. This virus has one S segment containing RLuc and GP, and an additional S segment containing NP and ZsG.",
-      "EVORAO:unitDefinition": "1 vial 0.5 mL",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 3637.38,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin, Natural origin",
-        "EVORAO:biologicalPartOrigin": [
-          {
-            "@type": "EVORAO:SyntheticPartOrigin",
-            "EVORAO:partIdentification": "renilla luciferase",
-            "EVORAO:modificationsFromTheReferenceSequences": false
-          },
-          {
-            "@type": "EVORAO:SyntheticPartOrigin",
-            "EVORAO:partIdentification": "ZsGreen",
-            "EVORAO:sequence": {
-              "@type": "EVORAO:Sequence",
-              "EVORAO:sequenceReference": {
-                "@type": "EVORAO:SequenceReference",
-                "EVORAO:sequenceProvider": "GenBank",
-                "EVORAO:accessionNumber": "JN561684JN561685Collection"
-              }
-            },
-            "EVORAO:collectionDate": "1976-01-01",
-            "EVORAO:modificationsFromTheReferenceSequences": false
-          }
-        ],
-        "EVORAO:recombinantMaterial": true,
-        "EVORAO:biologicalSourceType": false
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "skos:note": "Sequence data available upon request&nbsp;",
-      "EVORAO:qualityGrading": "Gold",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": [
-        {
-          "@type": "EVORAO:ProductionCellLine",
-          "dcterms:title": "BHK-21/J"
-        },
-        {
-          "@type": "EVORAO:ProductionCellLine",
-          "dcterms:title": "BHK-21/J BSR-T7/5"
-        }
-      ],
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "BNI"
-      },
-      "EVORAO:collectionDate": "1976-01-01",
-      "EVORAO:countryOfCollection": "Mozambique",
-      "EVORAO:accessionNumber": "JN561684, JN561685",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "BNI",
-        "Virus",
-        "Animal virus",
-        "BHK-21/J",
-        "BHK-21/J BSR-T7/5",
-        "Category B",
-        "UN3373",
-        "JN561684",
-        "JN561685",
-        "mopeia virus",
-        "Mopeia virus",
-        "Mozambique",
-        "r3MOPV Rluc/ZsG",
-        "recombinant Mopeia virus",
-        "RG2",
-        "Dry ice",
-        "Mopeia mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "JN561684, JN561685"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Mopeia virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "002V-05611",
-      "search:title": "Recombinant Tri-segmented Mopeia expressing ZsG and Rluc ",
-      "search:description": "Recombinant Tri-segmented Mopeia virus containing two modified S segments with  ZsGreen (ZsG) and Renilla luciferase (RLuc) eporter genes. This virus has one S segment containing RLuc and GP, and an additional S segment containing NP and ZsG.",
-      "search:taxonLabel": "Mopeia mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "BNI",
-      "search:countryOfCollection": "Mozambique",
-      "search:accessionNumber": "JN561684, JN561685",
-      "search:providerName": "BNI",
-      "search:pathogenName": "Mopeia virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "BNI"
-      },
-      "EVORAO:refSku": "002V-05610",
-      "@id": "urn:evorao:EVA:BNI:002V-05610",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/recombinant-tri-segmented-mopeia-expressing-rluc-and-zsg",
-      "dcterms:issued": "2024-01-11T18:32:36+01:00",
-      "dcterms:modified": "2024-01-11T18:32:36+01:00",
-      "dcterms:title": "Recombinant Tri-segmented Mopeia expressing RLuc and ZsG",
-      "dcterms:description": "Recombinant Tri-segmented Mopeia virus containing two modified S segments with Renilla luciferase (RLuc) and ZsGreen (ZsG) reporter genes. This virus has one S segment containing ZsG and GP, and an additional S segment containing NP and Rluc.",
-      "EVORAO:unitDefinition": "1 vial 0.5 mL",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 3637.38,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Synthetic origin, Natural origin",
-        "EVORAO:biologicalPartOrigin": [
-          {
-            "@type": "EVORAO:SyntheticPartOrigin",
-            "EVORAO:partIdentification": "Renilla luciferase",
-            "EVORAO:modificationsFromTheReferenceSequences": false
-          },
-          {
-            "@type": "EVORAO:SyntheticPartOrigin",
-            "EVORAO:partIdentification": "ZsGreen",
-            "EVORAO:sequence": {
-              "@type": "EVORAO:Sequence",
-              "EVORAO:sequenceReference": {
-                "@type": "EVORAO:SequenceReference",
-                "EVORAO:sequenceProvider": "GenBank",
-                "EVORAO:accessionNumber": "JN561684JN561685Collection"
-              }
-            },
-            "EVORAO:collectionDate": "1976-01-01",
-            "EVORAO:modificationsFromTheReferenceSequences": false
-          }
-        ],
-        "EVORAO:recombinantMaterial": true,
-        "EVORAO:biologicalSourceType": false
-      },
-      "EVORAO:canBeUsedToProduceGmo": true,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:qualityGrading": "Gold",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": [
-        {
-          "@type": "EVORAO:ProductionCellLine",
-          "dcterms:title": "BHK-21/J"
-        },
-        {
-          "@type": "EVORAO:ProductionCellLine",
-          "dcterms:title": "BHK-21/J BSR-T7/5"
-        }
-      ],
-      "EVORAO:genomeSequencing": "Complete genome",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "BNI"
-      },
-      "EVORAO:collectionDate": "1976-01-01",
-      "EVORAO:countryOfCollection": "Mozambique",
-      "EVORAO:accessionNumber": "JN561684, JN561685",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "BNI",
-        "Virus",
-        "Animal virus",
-        "BHK-21/J",
-        "BHK-21/J BSR-T7/5",
-        "Category B",
-        "UN3373",
-        "JN561684",
-        "JN561685",
-        "mopeia virus",
-        "Mopeia virus",
-        "Mozambique",
-        "r3MOPV ZsG/Rluc",
-        "recombinant Mopeia virus",
-        "RG2",
-        "Dry ice",
-        "Mopeia mammarenavirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "cultivable virus"
-      ],
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "JN561684, JN561685"
-        }
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Mopeia virus"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Mopeia mammarenavirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:hostType": "Animal"
-      },
-      "search:sku": "002V-05610",
-      "search:title": "Recombinant Tri-segmented Mopeia expressing RLuc and ZsG",
-      "search:description": "Recombinant Tri-segmented Mopeia virus containing two modified S segments with Renilla luciferase (RLuc) and ZsGreen (ZsG) reporter genes. This virus has one S segment containing ZsG and GP, and an additional S segment containing NP and Rluc.",
-      "search:taxonLabel": "Mopeia mammarenavirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "BNI",
-      "search:countryOfCollection": "Mozambique",
-      "search:accessionNumber": "JN561684, JN561685",
-      "search:providerName": "BNI",
-      "search:pathogenName": "Mopeia virus"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "BNI"
-      },
       "EVORAO:refSku": "002V-05609",
       "@id": "urn:evorao:EVA:BNI:002V-05609",
       "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/recombinant-bi-segmented-wild-type-mopeia-virus",
@@ -139575,741 +140279,6 @@
       "search:countryOfCollection": "Netherlands (the)",
       "search:providerName": "ERASMUS-MC",
       "search:pathogenName": "Human respiratory syncytial virus A"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "ERASMUS-MC"
-      },
-      "EVORAO:refSku": "011V-01970",
-      "@id": "urn:evorao:EVA:ERASMUS-MC:011V-01970",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/human-respiratory-sysncytial-virus-2",
-      "dcterms:issued": "2016-10-04T10:00:17+02:00",
-      "dcterms:modified": "2023-12-13T13:06:36+01:00",
-      "dcterms:title": "Human respiratory sysncytial virus",
-      "dcterms:description": "hRSV type A",
-      "EVORAO:unitDefinition": "500 µL culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 500,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-10-04",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Netherlands (the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "virus culture / PCR",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:passage": 3,
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Hep-2 cells"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "2.16e5 PFU",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "nasal wash",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "ERASMUS-MC"
-      },
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Human"
-      },
-      "EVORAO:isolationTechnique": "virus culture on HEp-2 cells",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "ERASMUS-MC",
-        "Category B",
-        "UN3373",
-        "Hep-2 cells",
-        "hRSV",
-        "Human",
-        "Human respiratory syncytial virus A",
-        "Human virus",
-        "Netherlands (the)",
-        "respiratory sysncytial virus",
-        "RG2",
-        "RSV",
-        "Dry ice",
-        "Human orthopneumovirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2016-10-04",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">RSV_A_EMC54 011V-01970\nNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTAGGTACCACTTAAATTTAACTCCTT\nTGGTAAGAGATGGGCAGCAATTCATTGAGTATGATAAAAGTTAGATTGCAAAATTTGTTTGACAATGATGAAGTAGCACT\nGTTAAAAATAACATGCTATACTGACAAATTAATACATTTAACTAATGCTTTGGCTAAGGCAGTGATACATACAATCAAAT\nTGAATGGCATTGTATTTGTGCATGTTATTACAAGTAGTGATATTTGCCCTAATAATAATATTGTAGTGAAATCCAATTTC\nACAACAATGCCAGTATTACAAAATGGAGGTTATATATGGGAAATGATGGAGTTAACACACTGTTCTCAACCTAATGGCCT\nAATAGATGACAATTGTGAAATTAAATTTTCCAAAAAACTAAGTGATTCAACAATGACCAATTATATGAATCAATTATCTG\nAGTTACTTGGATTTGACCTTAATCCATAAATTATAATAAATATCAACTAGCAAATCAATGTCACTAACACCATTAGTTAA\nTATAAAACTTGACAGAGGATAAAAATGGGGCAAATAAATCAACTCAACCGACCCAACCATGGACACAACACACAATGATA\nCCACACCACAAAGACTGATGATCACAGACATGAGACCATTGTCACTTGAGACTATAATAACATCATTAACCAGAGACATC\nATAACACACAAATTTATATACTTGATAAATCATGAATGCATAGTGAGAAAACTTGATGAGAGACAGGCCACATTTACATT\nCCTGGTCAACTATGAAATGAAACTATTGCACAAAGTGGGAAGCACTAAATACAAAAAATATACTGAATACAACACAAAAT\nATGGCACTTTCCCTATGCCAATATTTATCAACCATGATGGGTTTTTAGAATGCATTGGCATTAAGCCTACAAAGCACACT\nCCCATAATATACAAGTATGATCTTAATCCATGAATTTCAACACAAGATTCAAACAATCCAAAATAACAACTTCATGCATA\nACCACACTCCATAGTCTAAATGGAGCCTGAAAATTATAGTAATTTAAAATTAAAGAGAGACATAAGATGAAAGATGGGGC\nAAATACAAAAATGGCTCTTAGCAAAGTCAAGTTGAATGACACACTCAACAAAGATCAACTTCTGTCATCCAGCAAATACA\nCCATCCAACGGAGCACAGGAGACAGCATTGACACTCCTAATTATGATGTGCAGAAACACATCAATAAGCTATGTGGCATG\nTTATTAATCACAGAAGATGCCAATCATAAATTCACTGGGTTAATAGGTATGTTATATGCTATGTCCAGATTAGGAAGAGA\nAGACACCATAAAAATACTCAAAGATGCAGGATATCACGTAAAAGCAAATGGAGTGGATATAACAACACATCGTCAAGACA\nTTAATGGGAAAGAAATGAAATTTGAAGTGTTAACATTAGCAAGCTTAACAACTGAAATTCAAATCAACATTGAGATAGAA\nTCTAGAAAATCCTACAAAAAAATGCTAAAAGAAATGGGAGAGGTGGCTCCAGAATACAGGCATGACTCTCCTGATTGTGG\nGATGATAATATTATGTATAGCGGCATTAGTAATAACCAAATTAGCAGCAGGGGATAGATCTGGTCTTACAGCTGTGATTA\nGGAGAGCTAACAATGTCCTAAAAAATGAAATGAAACGTTATAAAGGCTTGCTACCCAAGGATATAGCCAACAGCTTCTAT\nGAAGTGTTTGAAAAATATCCTCACTTTATAGATGTTTTTGTTCATTTTGGTATAGCACAATCTTCTACCAGAGGTGGCAG\nCAGAGTTGAAGGGATTTTTGCAGGATTGTTTATGAATGCCTATGGTGCAGGGCAAGTGATGTTACGGTGGGGGGTCTTAG\nCAAAATCCGTCAAAAATATTATGTTAGGACATGCTAGTGTGCAAGCAGAAATGGAACAAGTTGTGGAGGTGTATGAATAT\nGCCCAAAAATTAGGTGGAGAAGCAGGATTCTACCATATATTGAACAACCCAAAAGCATCATTATTATCCTTGACTCAATT\nTCCTCACTTCTCTAGTGTAGTATTAGGCAATGCTGCTGGCCTAGGCATAATGGGAGAATACAGAGGTACACCAAGGAATC\nAAGATTTATATGATGCTGCAAAAGCATATGCTGAACAACTCAAAGAAAATGGTGTGATTAACTACAGTGTATTAGACTTG\nACAGCAGAAGAACTAGAGGCTATCAAACATCAGCTTAATCCAAAAGATAATGATGTAGAGCTTTGAGTTAATAAAAAAAT\nGGGGCAAATAAATCATCATGGAAAAGTTTGCTCCTGAATTCCATGGAGAAGATGCAAACAACAGAGCTACTAAATTCCTA\nGAATCAATAAAGGGCAAATTCACATCACCTAAAGATCCCAAGAAAAAAGATAGTATCATATCTGTCAACTCAATAGATAT\nAGAAGTAACCAAAGAAAGCCCTATAACATCAAATTCAACCATTATAAACCCAACAAATGAGACAGATGATACTGTAGCGA\nACAAGCCCAATTACCAAAGAAAGCCTCTAGTAAGTTTCAAAGAAGACCCTACACCAAGTGATAATCCCTTTTCAAAACTA\nTACAAAGAAACCATAGAAACATTTGATAACAATGAAGAAGAATCTAGCTATTCATATGAAGAAATAAATGATCAGACAAA\nTGATAATATAACAGCAAGATTAGATAGAATTGATGAGAAATTAAGTGAAATACTAGGAATGCTTCACACGTTAGTAGTAG\nCGAGTGCAGGACCTACATCTGCTCGAGATGGTATAAGAGATGCCATGGTTGGTTTAAGAGAAGAAATGATAGAAAAAATC\nAGAACTGAAGCATTAATGACCAATGACAGACTAGAAGCTATGGCAAGACTCAGGAATGAGGAAAGTGAAAAGATGGCAAA\nAGACACATCAGATGAAGTGTCTCTCAATCCAACATCAGAGAAATTGAACAACCTGTTGGAAGGGAATGATAGTGACAATG\nATCTATCACTTGAAGATTTCTGATCAGCTACCAATCTGCACATCAACACACAATACCAACAGAAGACCAACAAACAAACC\nAACTCACCCATCCAACCAAACATCCGTCTGCTAAGCAGCCAACCAGCCAAAAAACAACCAGTCAACCCAAAACTAGCCTC\nTCGGAAAAAATCGATACTATAGTTACAAAAAAAGATGGGGCAAATATGGAAACATACGTGAACAAACTTCACGAAGGCTC\nCACATACACAGCTGCTGTTCAATACAATGTCCTAGAAAAAGATGATGATCCTGCATCACTTACAATATGGGTGCCCATGT\nTCCAATCATCCATGCCAGCAGATTTACTTATAAAAGAACTAGCTAATGTCAACATACTAGTAAAACAAATATCCACACCC\nAAAGGACCTTCATTAAGAGTCATGATAAACTCAAGAAGTGCAGTGCTAGCACAAATGCCCAGCAAATTTACCATATGTGC\nCAATGTGTCCTTGGATGAAAGAAGCAAGCTGGCATATGATGTAACCACACCCTGTGAAATTAAGGCATGCAGTCTAACAT\nGCCTAAAATCAAAAAATATGTTAACTACAGTTAAAGATCTCACTATGAAAACACTCAACCCAACACATGACATCATTGCT\nTTATGTGAATTTGAAAACATAGTAACATCAAAAAAAGTCATAATACCAACATACCTAAGATCCATCAGTGTCAGAAATAA\nAGATCTGAACACACTTGAAAATATAACAACCACTGAATTCAAAAATGCCATTACAAATGCAAAAATCATACCTTACTCAG\nGATTGCTGTTAGTCATCACAGTGACTGACAACAAAGGAGCATTCAAATACATAAAGCCACAAAGTCAATTCATAGTAGAT\nCTAGGAGCTTACCTAGAAAAAGAAAGTATATATTATGTTACAACAAATTGGAAACACACAGCTACACGATTTGCAATCAA\nACCCATGGAAGATTAACCCCTTTCCTCCACATCAGTGAGTTGATTCATACAAACTTTCTACCCACATTCTTCATTTCACA\nATTATAATCATAAACCCTCTGTGGTTCAACCTATCAAACAAAACTTATCTAGAGTCTCAGATCATCCCAAGTCATTGTTC\nATCAGAACTAGTACTCAAATAAGTTAATAAAAATACCCACACGGGGCAAATAATCATTGGAGGAAATCCAACCAATTACA\nACATCTGTCAACACATACAAGTCAGCACGCCAGACAAAATCAACCAATGGAAAATACATCCATAACAATAGAATTCTCAA\nGTAAATTCTGGCCTTACTTTACACTAATACACATGATAACAACTATAATCTCTTTGCTAATCATAATCTCCATCATGATT\nGCAATACTAAACAAACTCTGCGAATATAACGTATTCCATAACAAAACCTTCGAGCTACCAAGAGCTCGAGTCAATACATA\nGCATTCACCAATCTAACGGCTCAAAACAGTAACCTTGCATTTGTAAGTGAACAACCCTCACCTCTTCACAAAACCACATC\nAACATCTCACCATGCAAGCCATCATCCATACCATAAAGTAGTTAATTAAAAATAGTCATAACAATGAACTAAGATATTAG\nGACTAACAATAACGTTGGGGCAAATGCAAACATGTCCAAAACCAAGGATCAACGCACCGCCAAGACACTAGAAAGGACCT\nGGGACACTCTCAATCATCTGCTATTCATATCAACGTGCCTATACAAGTTAAATCTTAAATCTATAGCACAAATCACATTA\nTCCATTTTGGCAATGATAATCTCAACTTCACTTATAATTACAGCCATCATATTCATAGCCTCAGCAAACCACAAAGTCAC\nACTAACAACTGCAATCACACAAGATGCAACAAGCCAGATCAAGAACACAACCCCAACATACCTCACCCAGAATCCCCAGC\nTTGGAATCAGCTACTCCAATCTGTCTGAAACCACATCACAACCCACCACCACACCAGCTCTAGCAACACCAAGTGCTGAG\nTCAACCCCACAATCCACAACAGTTAAGACCAAAAACACAACAACAACCCGAATACAACCCATCAAGCCCACCACAAAACA\nACGCCAAAACAAACCACCAAATAAACCCAACAATGATTTTCACTTTGAAGTGTTCAACTTTGTACCCTGCAGCATATGCA\nGCAACAATCCAACCTGCTGGGCTATCTGCAAAAGAATACCCAACAAAAAACCCGGAAAGAAAACCACCACCAAGCCCACA\nAAGAAACCAACTATCAAGACAACCAAAAAAGATCTCAAACCTCAAACCACAAAACCAAAGGAAGCATTCACCACCAAGCC\nCACAGAAAAGCCAACTATCAACACCACCAGAACAAACATCGGAACTACACAGCTCGCCACCAACACCACAGGAAATCTAG\nAATACACAAGTCAAAAGGAAACCCTCCACTCAACCTCCCCCGAAGGCAATCCAAGCCCTTCACAAGTCTATACAACATCT\nGAGTACCCATCACAACCTCCATCTCCATCCAACACAACAAACAAGTAGTCATTAAAAAGCGTATTATTGCAAGAAGCCAT\nGACCAAATCAAACAGAATCAAAATCAACTCTGGGGCAAATAACAATGGAGTTGCCAATCCTCAAAATAAATGCAATCACC\nACAATCCTTGCTGCAGTCACACTCTGTTTCGCTTCCAGTCAAAACATCACTGAAGAATTTTATCAATCAACATGCAGTGC\nAGTTAGCAAAGGTTATCTTAGTGCTCTAAGAACTGGTTGGTATACTAGTGTTATAACTATAGAATTAAGCAATATCAAGG\nAAAATAAGTGTAATGGAACAGACGCTAAGGTAAAATTGATAAAACAAGAATTAGATAAATATAAAAATGCTGTAACAGAA\nTTGCAGTTGCTCATGCAAAGCACACCAGCAGCCAACAATCGAGCCAGAAGAGAACTGCCAAGATTTATGAATTATACACT\nCAACAATACCAAAAATACCAATGTAACAGTAAGCAAGAGAAGGAAAAGAAGATTTCTTGGCTTTTTGTTAGGTGTTGGAT\nCTGCAATCGCCAGTGGCATTGCTGTATCCAAGGTCCTACACCTAGAAGGGGAAGTGAACAAAATCAAAAGTGCTCTGCTA\nTCCACAAACAAGGCTGTAGTCAGCTTATCAAATGGAGTTAGTGTCTTAACCAGCAAAGTGTTAGACCTCAAAAACTATAT\nAGATAAACAGTTATTACCCATTGTGAACAAGCAAAGCTGCAGCATATCAAACATTGAAACTGTGATAGAGTTCCAACAAA\nAGAACAACAGACTACTAGAGATTACCAGAGAATTTAGTGTTAATGCAGGTGTAACTACACCTGTAAGCACTTATATGTTA\nACTAATAGTGAATTATTATCATTAATCAATGATATGCCTATAACAAATGATCAGAAAAAGTTAATGTCCAACAATGTTCA\nAATAGTTAGACAGCAAAGTTACTCTATCATGTCCATAATAAAGGAGGAAGTCTTAGCATATGTAGTACAGTTGCCACTGT\nATGGTGTAATAGATACACCCTGTTGGAAACTGCATACATCTCCTCTATGTACAACCAACACAAAGGAAGGGTCCAACATC\nTGCTTAACAAGAACTGATAGAGGATGGTACTGTGACAATGCAGGATCAGTATCTTTCTTCCCACAAGCTGAAACATGTAA\nAGTTCAATCGAATCGGGTATTTTGTGACACAATGAACAGTTTAACATTGCCAAGTGAAGTAAATCTCTGCAACATTGACA\nTATTCAACCCCAAATATGATTGCAAAATTATGACTTCAAAAACAGATGTAAGCAGCTCCGTTATCACATCTCTAGGAGCC\nATTGTGTCATGCTATGGCAAAACTAAATGTACAGCATCCAATAAAAATCGTGGGATCATAAAGACATTTTCTAACGGGTG\nTGATTATGTATCAAATAAGGGGGTAGACACTGTGTCTGTAGGTAATACATTATATTATGTAAATAAGCAAGAAGGCAAAA\nGTCTCTATGTAAAAGGTGAGCCAATAATAAATTTCTATGACCCATTAGTGTTCCCCTCTGATGAATTTGATGCATCAATA\nTCTCAAGTCAATGAGAAGATTAACCAGAGCCTAGCATTTATTCGTAAATCCGATGAATTATTACATAATGTAAATGCTGG\nTAAATCTACCACAAATATCATGATAACTACTATAATTATAGTGATTATAGTAATATTGTTATCTTTAATTGCAGTTGGAC\nTGCTCCTATACTGCAAGGCCAGAAGCACACCAGTCACATTAAGTAAGGATCAACTAAGTGGTATAAATAATATTGCATTT\nAGTAACTGAATAAAAATAGCACCTAATCATGTTCTTACAATAGTTTACTATCTGACTATAGATAACCCATCTATCATTGG\nATTTTCTTAAAATTTGAACTTCATGTAACTTTCATCTATAAACCATCTCACTTACACTATTTAAGTAGACTCCTATTTTA\nTAGTTATATAAAACAATTGAATACCAGATTAACTTACTATTTGTAAAAAATGAAAACTGGGGCAAATATGTCACGAAGGA\nATCCTTGCAAATTTGAAATTCGAGGTCATTGCTTGAATGGTAAGAGGTGTCATTTTAGTCATAATTATTTTGAATGGCCA\nCCCCATGCACTGCTTGTAAGACAAAACTTTATGTTAAACAGAATACTTAAGTCTATGGATAAAAGTATAGATACCTTATC\nAGAAATAAGTGGAGCTGCTGAGTTGGACAGAACAGAAGAGTATGCCCTCGGTGTAGTAGGAGTGCTAGAGAGTTATATAG\nGATCAATAAATAATATAACTAAACAATCAGCATGTGTTGCCATGAGCAAACTCCTCACTGAACTCAACAGTGATGACATC\nAAAAAACTAAGGGACACTGAAGAGCCAAACTCACCCAAGATAAGAGTGTACAATACTGTCATATCATATATTGAAAGCAA\nCAGGAAAAACAATAAACAAACTATCCATCTGTTAAAAAGATTGCCAGCAGACGTATTGAAGAAAACCATCAAAAATACAT\nTGGATATCCACAAGAGCATAACTATCAATAACCCAAAGGAATCAACTGTTAGTGATACAGACAACCATGCCAAAAATAAT\nGATACTACCTGACAAATATCCTTGTAGTATAAATTCCATATTAATAACAAGTAGTTGTAGAGTTACCATGTATAATCAAA\nAGAACACACTATATTTCAATCAAAATAACCAAAATAACCATATATACTCACCGAATCAACCATTCAATGAAATCCATTGG\nACCTCTCAAGACTTGATTGATGCAACTCAAAATTTTCTACAACATCTAGGTATTATAGATGATATATACACAATATATAT\nATTAGTGTCATAACACTCAATCCTAATACTTACCACATAATCAAATCATCAACACAACCAATTCAAGCTACGGGACAAAA\nTGGATCCCATTATTAATGGAAATTCTGCCAATGTTTATCTAACCGATAGTTATTTAAAAGGTGTTATTTCTTTCTCAGAA\nTGTAATGCTTTAGGAAGTTACATATTTAATGGTCCTTATCTCAAAAATGATTATACCAGCTTAATTAGTAGACAAAATCC\nATTAATAGAACATATAAACCTAAAGAAACTAAATATAACACAGTCTTTAATATCTAAGTATCATAAAGGTGAAATAAAAA\nTAGAAGAACCTACTTATTTCCAGTCATTACTTATGACATACAAGAGTATGACCTCATCAGAACAGATTACTACCACTAAT\nTTACTTAAAAAGATAATAAGAAGAGCTATAGAAATTAGTGATGTCAAAGTCTATGCTATATTGAATAAACTAGGGCTTAA\nAGAAAAAGACAAGATTAAATTCAACAATGGACAAGATGAAGACAACTCAGTTATTACAACCATAATCAAAGATGATATAC\nTTTTAGCTGTTAAGGATAATCAATCTCACCTTAAAGCAGACAAAAATCACTCTACAAAACAAAGAGATACAATCAAAACA\nACACTATTGAAGAAATTAATGTGTTCGATGCAACATCCACCATCATGGTTAATACATTGGTTTAATTTATACACAAAATT\nAAACAACATATTAACACAGTATCGATCTAGTGAGGTAAAAAACCATGGTTTTATATTGATAGATAATCATACTCTCAATG\nGATTCCAATTTATTTTGAGTCAATATGGTTGTATAGTTTATCATAAGGAACTCAAAAGAATTACTGTGACAACCTATAAT\nCAATTCTTGACATGGAAAGATATTAGCCTTAGTAGATTAAATGTTTGTTTGATTACATGGATTAGTAACTGTTTGAACAC\nATTAAATAAAAGCTTAGGCTTAAGATGTGGTTTCAATAATGTTATCTTGACACAACTATTCCTTTATGGAGATTGTATAC\nTAAAACTATTTCACAATGAGGGGTTCTACATAATAAAAGAGGTAGAGGGATTTATTATGTCTCTAATTTTAAATATAACA\nGAAGAAGATCAATTCAGAAAACGGTTTTATAATAGTATGCTCAACAACATCACAGATGCTGCTAATAAAGCTCAGAAAAA\nTCTGCTATCAAGAGTATGTCATACATTATTAGATAAGACAGTTTCTGATAATATAATAAATGGAAGATGGATAATTCTAT\nTAAGTAAGTTCCTTAAATTAATTAAGCTTGCAGGTGACAATAACCTTAACAATCTGAGTGAATTATATTTTTTGTTCAGA\nATATTTGGACACCCAATGGTAGATGAAAGACAAGCCATGGATGCTGTTAAAGTTAATTGCAACGAGACCAAATTTTACTT\nGTTAAGCAGTTTGAGTATGTTAAGAGGTGCCTTTATATATAGAATTATAAAAGGGTTTGTAAACAATTACAACAGATGGC\nCTACTTTAAGGAATGCTATTGTTTTACCCTTAAGATGGTTAACTTACTATAAACTAAACACTTATCCTTCCTTGTTGGAA\nCTTACAGAAAGAGATTTGATTGTTTTATCAGGACTACGTTTCTATCGAGAATTTCGGTTGCCTAAAAAAGTGGATCTTGA\nAATGATTATAAATGATAAGGCTATATCACCTCCTAAAAATTTAATATGGACTAGTTTCCCTAGAAATTATATGCCGTTAC\nACATACAAAATTATATAGAACATGAAAAATTAAAATTTACCGAGAGTGACAAATCAAGAAGAGTATTAGAGTACTATTTA\nAGGGATAACAAATTCAATGAATGTGATTTATACAACTGTGTAGTTAATCAAAGTTATCTTAACAACCCTAATCATGTGGT\nATCATTAACAGGCAAAGAAAGAGAACTCAGTGTGGGTAGAATGTTTGCAATGCAACCAGGAATGTTCAGACAAGTTCAAA\nTATTAGCAGAGAAGTTGATAGCTGAGAACATTTTACAATTCTTTCCTGAAAGTCTTACAAGATATGGTGATCTAGAACTA\nCAGAAAATATTAGAATTGAAAGCGGGAATAAGTAACAAATCAAATCGTTACAATGATAATTACAACAATTACATTAGTAA\nGTGCTCTATCATCACAGATCTCAGCAAATTCAATCAAGCATTTCGATATGAAACATCATGTATTTGTAGTGATGTACTGG\nATGAATTGCATGGTGTACAATCTCTATTTTCCTGGTTACATTTAACTATTCCTCATGTCACAATAATATGCACATATAGG\nCATGCACCCCCCTATATAAGGGATCATATTGTAGATCTTAACAATGTAGATGAACAGAGTGGATTATATAGATATCATAT\nGGGTGGTATCGAAGGGTGGTGTCAAAAACTATGGACCATAGAAGCTATATCACTATTGGATCTAATATCTCTCAAAGGGA\nAATTCTCAATTACTGCTTTAATTAATGGTGACAATCAATCAATAGATATAAGTAAACCAGTCAGGCTCACGGAAGGTCAA\nACTCATGCTCAAGCAGATTATTTGCTAGCATTAAATAGTCTTAAATTATTGTATAAAGAGTATGCAGGCATAGGTCACAA\nATTAAAAGGAACTGAGACTTATATATCAAGAGATATGCAATTTATGAGTAAAACAATCCAACATAACGGTGTATATTACC\nCAGCTAGTATAAAGAAAGTCCTAAGAGTGGGACCGTGGATAAACACTATACTTGATGATTTTAAAGTGAGTCTAGAATCT\nATAGGTAGTTTGACACAAGAATTAGAATATAGAGGTGAAAGTCTATTATGCAGTTTAATATTTAGAAATGTATGGTTATA\nCAACCAAATTGCTTTACAACTAAAAAATCATGCATTATGTAACAATAAATTATATTTGGACATATTAAAGGTTCTAAAAC\nACTTAAAATCCTTTTTTAATCTTGATAATATTGATACAGCATTAACATTGTATATGAATTTGCCCATGTTATTCGGTGGT\nGGTGATCCTAACTTGTTATATCGAAGTTTCTATAGAAGAACTCCTGATTTCCTCACAGAGGCTATAGTTCACTCTGTGTT\nTGTACTTAGTTATTATACAAACCATGATTTAAAAGATAAACTTCAAGATCTGTCAGATGATAGATTGAATAAGTTCTTAA\nCATGCATAATCACGTTTGACAAAAACCCTAATGCTGAATTCGTAACATTGATGAGAGATCCTCAAGCTTTAGGATCTGAG\nAGGCAAGCTAAAATTACTAGCGAAATCAATAGACTGGCAGTTACTGAGATTTTGAGCACAGCTCCAAACAAAATATTCTC\nCAAAAGTGCACAACATTATACCACTACAGAGATAGATCTGAATGATATTATGCAAAATATAGAACCTACATATCCTCACG\nGGCTAAGAGTTGTTTATGAAAGTTTACCTTTTTATAAAGCAGAGAAAATAGTAAATCTTATATCCGGTACAAAATCTATA\nACTAACATACTGGAAAAGACTTCTGCCATAGACTTAACAGATATTGATAGAGCCGTTGAGATGATGAGGAAAAACATAAC\nTTTGCTTATAAGGATATTTCCATTAGATTGTAACAGGGATAAAAGAGAAATATTGAGTATGGAAAACCTAAGTATTACTG\nAATTAAGCAAATATGTTAGAGAAAGATCTTGGTCTTTATCCAATATAGTTGGTGTTACGTCACCCAGTATCATGTATACA\nATGGACATCAAATATACAACAAGCACTATAGCTAGTGGCATAATCATAGAAAAATATAATGTTAACAGTTTAACACGTGG\nTGAGAGAGGACCCACTAAACCATGGGTTGGTTCATCTACACAAGAGAAAAAAACAATGCCAGTTTATAATAGACAAGTTT\nTAACCAAAAAACAGAGAGATCAAATAGATCTATTAGCAAAATTGGATTGGGTGTATGCATCTATAGATAACAAGGATGAA\nTTCATGGAGGAACTTAGCATAGGAACTCTTGGGTTAACATATGAGAAGGCCAAAAAATTATTTCCACAATATTTAAGTGT\nTAACTATTTGCATCGTCTTACAGTCAGTAGTAGACCATGTGAATTCCCTGCATCAATACCAGCTTATAGAACTACAAATT\nATCACTTTGATACTAGCCCTATTAATCGCATATTAACAGAAAAGTATGGTGATGAAGATATTGATATAGTATTCCAAAAC\nTGTATAAGCTTTGGCCTTAGCTTAATGTCAGTAGTAGAACAATTTACTAATGTATGTCCTAACAGAATTATTCTCATACC\nCAAGCTTAATGAGATACATTTGATGAAACCTCCCATATTCACAGGTGATGTTGATATTCACAAGTTAAAACAAGTAATAC\nAAAAACAACATATGTTTTTACCAGACAAAATAAGTTTGACTCAATATGTGGAATTATTCTTAAGTAATAAAACACTCAAA\nTCTGGATCTCATGTTAATTCTAATTTAATATTGGCCCATAAGATATCTGACTATTTTCATAATACTTACATTTTAAGTAC\nTAATTTGGCTGGACATTGGATTCTGATTATACAACTTATGAAAGATTCTAAGGGTATTTTTGAAAAAGATTGGGGAGAGG\nGATATATAACTGATCATATGTTCATTAATTTGAAAGTTTTCTTCAATGCTTATAAGACTTATCTCTTGTGTTTTCATAAA\nGGTTACGGCAGAGCAAAGCTAGAGTGTGATATGAATACTTCAGATCTCCTATGTGTATTGGAATTAATAGACAGTAGTTA\nTTGGAAGTCTATGTCTAAGGTATTTTTAGAACAAAAAGTTATCAAATACATTCTTAGCCAGGATGCAAGTTTACACAGAG\nTAAAAGGATGTCATAGCTTCAAACTATGGTTTCTTAAACGTCTTAATGTAGCAGAATTCACAGTTTGCCCTTGGGTTGTT\nAACATAGATTATCATCCAACACATATGAAAGCAATATTAACTTATATAGATCTTGTTAGAATGGGTTTGATAAATATAGA\nTAGAATATATATTAAAAATAAACACAAATTCAATGATGAATTTTATACTTCTAATCTCTTTTACATTAATTATAACTTCT\nCAGATAATACTCATCTATTAACTAAACATATAAGGGTTGCTAATTCTGAATTAGAAAATAATTATAACAAATTATATCAT\nCCTACACCAGAAACCCTAGAAAATATACTAACCAATCCAGTTAAAAGTAATGACAAAAAGACACTTAATGACTATTGTAT\nAGGTAAAAATGTTGACTCAATAATGTTACCATTTTTATCTAATAAGAGGCTTATTAAATCGTCTACAATGATTAGAACCA\nATTACAGCAGACAAGATTTGTATAATTTATTTCCTACGGTTGTGATTGATAAAATTATAGATCATTCAGGTAATACAGCC\nAAATCTAACCAACTTTACACTACTACTTCTCATCAAATATCTTTAGTGCACAATAGCACATCACTCTATTGCATGCTTCC\nTTGGCATCATATTAATAGATTCAATTTTGTATTTAGTTCTACAGGTTGTAAAATTAGTATAGAGTATATTTTAAAAGACC\nTTAAAATTAAAGATCCTAATTGCATAGCATTCATAGGTGAAGGAGCAGGGAATTTATTATTGCGTACAGTAGTGGAACTT\nCATCCTGATATAAGATATATTTACAGAAGTCTGAAAGATTGCAATGATCACAGTTTACCTATTGAATTTTTAAGGTTGTA\nCAATGGACATATCAACATTGATTATGGTGAAAATTTGACCATTCCTGCTACAGATGCAACCAACAACATTCATTGGTCTT\nATTTACATATAAAGTTTGCCGAACCTATCAGTCTTTTTGTCTGTGATGCCGAATTGCCTGCAATAGTCAACTGGAGCAAA\nATTATAATAGAGTGGAGCAAGCATGTAAGAAAATGCAAGTACTGTTCCTCGGTTAATAAATGTACGTTAATAGTAAAATA\nTCATGCTCAAGATGATATCGATTTCAAATTAGACAACATAACTATATTAAAAACTTATGTATGCTTAGGCAGTAAGTTAA\nAGGGATCTGAAGTTTACTTAGTCCTTACAATAGGTCCTGCAAATGTATTTCCAGTATTTAATGTAGTACAAAATGCTAAA\nTTGATACTATCAAGAACTAAAAATTTCATCATGCCTAAGAAAGCTGATAAAGAGTCAATTGATGCAAATATTAAGAGCTT\nGATACCCTTCCTTTGTTACCCTATAACAAAAAAGGGAATTAATACTGCATTGTCTAAACTTAAGAGTGTTGTTAGTGGAG\nATATACTATCATATTCTATAGCTGGACGTAATGAAGTTTTCAGCAATAAACTTATAAATCATAAGCATATGAACATCTTA\nAAGTGGTTCAACCATGTTTTAAATTTCAGATCAACAGAACTAAACTATAATCATTTATATATGGTAGAATCTACATATCC\nCTATCTAAGTGAATTGTTAAACAGCTTGACAACTAATGAACTTAAAAAACTGATTAAAATCACAGGTAGTTTGTTATACA\nACTTTCATAATGAATAATGAATAAGAATCTTATAATAAAAATTCCCATAGCTACACACTAACACTGTATTCAATTATAGT\nTATTTAAAATTAATAATTATATAATTTTTTAATAACTCTTAGTGAACTAATCCTAAAATTATCGATTTGATCTAGGAGGA\nATAAATTTAAAACCAAACCTAATTGGTTTATATGTATATTAACTAAACTACGAGANNNNNN"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Human respiratory syncytial virus A"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Human orthopneumovirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "RSV-A/EMC54",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "011V-01970",
-      "search:title": "Human respiratory sysncytial virus",
-      "search:description": "hRSV type A",
-      "search:taxonLabel": "Human orthopneumovirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Human",
-      "search:collectionName": "ERASMUS-MC",
-      "search:countryOfCollection": "Netherlands (the)",
-      "search:providerName": "ERASMUS-MC",
-      "search:pathogenName": "Human respiratory syncytial virus A"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "ERASMUS-MC"
-      },
-      "EVORAO:refSku": "011V-01969",
-      "@id": "urn:evorao:EVA:ERASMUS-MC:011V-01969",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/human-respiratory-sysncytial-virus-1",
-      "dcterms:issued": "2016-10-04T09:55:23+02:00",
-      "dcterms:modified": "2023-12-13T13:05:24+01:00",
-      "dcterms:title": "Human respiratory sysncytial virus",
-      "dcterms:description": "hRSV type A",
-      "EVORAO:unitDefinition": "500 µL culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 500,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-10-04",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Netherlands (the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:biosafetyRestrictions": "BSL2",
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "virus culture / PCR",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:passage": 3,
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Hep-2 cells"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "4.75e4 PFU",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "nasal wash",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "ERASMUS-MC"
-      },
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Human"
-      },
-      "EVORAO:isolationTechnique": "virus culture on HEp-2 cells",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "ERASMUS-MC",
-        "Category B",
-        "UN3373",
-        "Hep-2 cells",
-        "hRSV",
-        "Human",
-        "Human respiratory syncytial virus A",
-        "Human virus",
-        "Netherlands (the)",
-        "respiratory sysncytial virus",
-        "RG2",
-        "RSV",
-        "Dry ice",
-        "Human orthopneumovirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2016-10-04",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">RSV_A_EMC53 011V-01969\nTTGCGTAAACCAAAAAAATGGGGCAAATAAGAATTTGATAAGTACCACTTAAATTTAACTCCTTTGGTTAGAGATGGGCA\nGCAATTCATTAAGTATGATAAAAGTTAGATTACAAAATTTATTTGACAATGATGAAGTAGCATTGTTAAAAATAACCTGC\nTATACTGACAAATTGATACATTTAACTAATGCTTTGGCTAAGGCAGTGATACATACAATCAAATTGAATGGCATTGTATT\nTGTGCATGTTATTACAAGTAGTGATATTTGCCCTAATAATAATATTGTAGTGAAATCCAACTTCACAACAATGCCAGTGT\nTACAAAATGGTGGTTATATATGGGAAATGATGGAATTAACACACTGCTCTCAACCCAATGGCCTAATAGATGACAATTGT\nGAAATCAAATTCTCCAAAAAACTAAGCGATTCAACAATGACCAACTATATGAATCAATTATCTGAATTACTTGGATTTGA\nTCTCAATCCATAAATTATAATAAATATCAACTAGCAAATCAATGTCAATAACACCATTAGTTAATATAAAACTTGACAGA\nAGATAAAAATGGGGCAAATAAATAAACTCAGCCGACCCAACCATGGACACAACACACAATGGTACTACACCACAAAGACT\nGATGATCACAGACATGAGACCATTGTCACTTGAGACTATAATAACATCACTAACCAGAGACATCATAACACACAGATTTA\nTATACTTGATAAATCATGAATGTATAGTGAGAAAACTTGATGAGAGACAGGCCACATTTACATTCCTGGTCAACTATGAA\nATGAAACTATTGCACAAAGTGGGAAGCACTAAATACAAAAAATATACTGAATACAACACAAAATATGGCACTTTTCCTAT\nGCCAATATTTATCAATCATGATGGGTTCTTAGAATGCATTGGCATTAAGCCTACAAAGCACACTCCCATAATATACAAGT\nATGATCTCAATCCATGAATTTCAACACAAGATTCACACAATCTGAAATAACAACTTCATGCATAACTACACTCCATAGTC\nCAAATGGAGCCTGAAAATTATAGTAATTTAAAATTAAGGAGAGACATAAGATGAAAGATGGGGCAAATACAAAAATGGCT\nCTTAGCAAAGTCAAGTTGAACGATACACTCAACAAAGATCAACTTCTGTCATCCAGCAAATACACCATCCAACGGAGCAC\nAGGAGATAGTATTGATACTCCTAATTATGATGTGCAGAAACACATCAACAAGTTATGTGGCATGTTATTAATCACAGAAG\nATGCTAATCATAAATTCACTGGGGTAATAGGTATGTTATATGCTATGTCTAGATTAGGAAGAGAAGACACCATAAAAATA\nCTCAGAGATGCGGGATATCATGTAAAAGCTAATGGAGTGGATGTAACAACGCATCGTCAAGACATTAATGGAAAAGAAAT\nGAAATTTGAAGTGTTAACATTGGCAAGCTTAACAACTGAAATTCAAATCAACATTGAGATAGAATCTAGAAAATCCTACA\nAAAAAATGCTAAAAGAAATGGGAGAGGTGGCTCCAGAATACAGACATGATTCTCCTGATTGTGGAATGATAATATTATGT\nATAGCAGCATTAGTAATAACCAAATTAGCAGCAGGGGATAGATCTGGTCTTACAGCCGTGATTAGGAGAGCTAATAATGT\nTCTAAAAAATGAAATGAAACGTTATAAAGGCTTACTACCAAAGGATATAGCCAACAGTTTCTATGAAGTGTTTGAAAAAT\nATCCTCACTTCATAGATGTTTTTGTTCATTTTGGTATAGCACAATCTTCTACCAGAGGTGGCAGTAGAGTTGAAGGGATT\nTTTGCAGGATTGTTCATGAATGCCTATGGTGCAGGGCAAGTGATGTTACGGTGGGGAGTCTTAGCAAAATCAGTTAAAAA\nTATTATGCTAGGACACGCTAGTGTGCAAGCAGAAATGGAACAAGTTGTGGAAGTTTATGAATATGCCCAAAAATTGGGTG\nGAGAAGCAGGATTCTACCATATATTGAACAACCCAAAAGCATCATTATTATCTTTGACTCAATTTCCCCACTTCTCCAGT\nGTAGTATTAGGCAATGCTGCTGGCCTAGGCATAATGGGAGAATACAGAGGTACACCAAGGAATCAAGATCTATATGATGC\nTGCAAAGGCATATGCTGAACAACTCAAAGAAAATGGTGTGATTAACTACAGTGTATTAGACTTGACAGCAGAAGAACTAG\nAGGCTATCAAACATCAGCTTAATCCAAAAGATAATGATGTAGAGCTTTGAGTTAATAAAAAAATGGGGCAAATAAATCAT\nCATGGAAAAGTTTGCTCCTGAATTCCATGGAGAAGACGCAAACAACAAAGCCACTAAATTCCTAGAATCAATAAAGGGCA\nAATTCACATCAACTAAAGATCCTAAGAAAAAAGATAGTATCATATCTGTCAACTCAATAGATATAGAAGTAACCAAAGAA\nAGCCCTATAACTTCAAATTCAACCATTATAAACCCTACAAATGAGACAGATGATACTACAGGGAACAAGCCCAATTATCA\nAAGAAAACCTCTAGTGAGTTTCAAAGAAGACCCTACGCCAAGTGATAATCCCTTTTCAAAACTATACAAAGAAACCATAG\nAAACATTTGATAACAATGAAGAAGAATCTAGCTATTCATATGAAGAAATAAATGATCAGACAAACGATAATATAACAGCA\nAGATTAGATAGGATTGATGAAAAATTAAGTGAAATACTAGGAATGCTTCACACACTAGTAGTAGCAAGTGCAGGACCTAC\nATCTGCTCGGGATGGTATAAGAGATGCCATGGTTGGTTTAAGAGAAGAAATGATAGAAAAAATCAGAACTGAAGCATTAA\nTGACCAATGATAGATTAGAAGCTATGGCAAGGCTCAGGAATGAAGAAAGTGAAAAGATGGCAAAAGACACATCAGATGAA\nGTGTCTCTCAATCCAACATCAGAGAAACTGAACAACCTGTTGGAAGGGAATGATAGTGACAATGATCTATCACTTGAAGA\nTTTCTGATCAGTTACCAATCTGCACATCAACACACAACACCAACAGAAGCCCAACAAACAAAACAACTCACCTATCCAAC\nTAAACATCTATCTGCCAATCAGCAAACCAGCCAAAAAAACACCCAGCCAATACAAAATTAGTCACCCGGAAAAAATCGAT\nACTATAGTTACAAAAAAAGATGGGGCAAATATGGAAACATACGTGAACAAACTTCACGAAGGCTCCACATACACAGCTGC\nTGTTCAATACAATGTCCTAGAAAAAGACGATGACCCTGCATCACTTACAATATGGGTGCCCATGTTCCAATCATCCATGC\nCAGCAGATTTACTTATAAAAGAACTAGCTAATGTCAACATACTAGTGAAACAAATATCCACACCCAAAGGACCTTCACTA\nAGAGTCATGATAAACTCGAGAAGTGCAGTGCTAGCACAAATGCCCAGCAAATTCACTATATGTGCCAATGTGTCCTTGGA\nTGAAAGAAGCAAGCTGGCATATGATGTAACCACACCCTGCGAAATCAAGGCATGTAGTCTAACATGCCTAAAATCAAAAA\nATATGTTAACTACAGTTAAAGATCTCACTATGAAAACACTCAACCCAACACATGACATCATTGCTTTATGTGAATTTGAA\nAATATAGTAACATCAAAAAAAGTCATAATACCAACATACTTAAGATCCATCAGTGTCAGAAATAAAGATCTGAACACACT\nTGAAAATATAACAACCACCGAATTCAAAAATGCCATCACAAATGCAAAAATCATCCCTTACTCAGGATTACTGTTAGTCA\nTCACAGTGACTGACAACAAAGGAGCATTCAAATACATAAAGCCACAAAGTCAATTCATAGTAGATCTTGGAGCTTACCTA\nGAAAAAGAAAGTATATATTATGTTACAACAAATTGGAAGCACACAGCTACACGATTTGCAATCAAACCCATGGAAGATTA\nACCTTTTTCTCTACATCAGTTAGTTGATTCATACACACTTTCTACCTACATTCTTCACTTCACAATCATAATCACCAACC\nCTCTGTGGTTTAACCAATCAAACAAAACTTATCTGGAGTCTCAGATCATCCCAAGTCATTGTTCATCAGATCTAGTACTC\nAAATAAGTTAATAAAAATACCCACATGGGGCAAATAATCATCGGAGGAAATCCAACCAATCACAATATCTGTCAACATAG\nACCAGTCAACACGCCAAACAAAATAAACCAATGGAAAATACATCCATAACAATAGAATTCTCAAGCAAATTCTGGCCTTA\nCTTTACACTAATACATATGATCACAACAATAATCTCTTTGCTAATCATAATCTCCATCATGATTGCAATACTAAACAAAC\nTCTGTGAATATAACGTATTCCATAACAAAACCTTTGAGCTACCAAGAGCTCGAGTCAATACATAGCATTCACCAATCTGA\nTGGCTCAAAACAGTAACCTTGCATGTGTAAGTGAACAATCTCCACCTTTCTACAAAATCACATCAACATCTCACCATGCA\nAGCCATCATCCATACTATAAAGTAGTTAATTAAAAATAGTCATAACAATGAACTAAGATATTAAGACTAACAACAACGTT\nGGGGCAAATGCAAACATGTCCAAAACCAAGGACCAACGCACCGCCAAGACACTAGAAAAGACCTGGGACACTCTCAATCA\nTCTATTATTCATATCATCGTGCTTATACAAGTTAAATCTTAAATCTATAGCACAAATCACATTATCCATTCTGGCAATGA\nTAATCTCAACTTCACTTATAATTGTAGCTATCATATTCATAGCCTCAGCAAACAACAAAGTCACACTAACAACTGCAATC\nATACAAGATGCAACAAGCCAGATCAAGAACACAACCCCAACATACCTGACCCAGAATCCCCAGCTTGGAATCAGCTTCTT\nCAATCTGTCTGGAACTATATCACAAACCACCACCATACCAGCTCCAACAACACCAAGTGTCGAGCCAATCCCGCAATCTA\nCAACAGTCAAGACCAAAAACACAACAACAACCCAAATACAACCCAGCAAGCTCACCACAAAACAACGCCAAAACAAACCA\nCCAAACAAACCCAATGATGATTTTCACTTTGAAGTGTACAACTTTGTACCCTGCAGCATATGCAGCAACAATCCAACTTG\nCTGGGCCATCTGCAAAAGAATACCAAGCAAAAAACCTGGAAAGAAAACCACCACCAAGCCCACGAAAAAACAAACCATCA\nAGACAACCAAAAAAGATATCAAACCTCAAACCACAAAACCAAAGGAAGCACCTACCACCAAGCCCACAGAAAAGCCAACC\nATCAACATCACCAAACCAAACATCAGAACTACACTGCTCACCAACAGTACCACAGGAAATCTAGAACGCACAAGTCAAGA\nGGAAACCCTCCATTCAACCTCCTCCGAAGGCAATACAAGCCCTTCACAAATCTATACAACATTCGGGTACCTATCACAAC\nCTCCATCTCCATCCAACATAACAGGCCAGTAGTCATTAAAAAGTGTATTATTGCAAAAAACCATGACCAAATCAAACAGA\nATCAAAATAAGCTCTGGGGCAAATAACAATGGATTTGCCAATCCTCAAAACAAATGCAATTACCACAATCCTTGCTGCAG\nTCTTACTCTGTTTCGCTTCCAGTCAAAACATCACTGAAGAATTTTATCAATCAACATGCAGTGCAGTTAGCAAAGGCTAT\nCTTAGTGCTTTAAGAACTGGTTGGTATACTAGTGTTATAACTATAGAATTAAGTAATATCAAGGAAAATAAGTGTAATGG\nAACAGACGCTAAGGTAAAATTGATAAAACAAGAATTAGATAAATATAAAAATGCTGTAACAGAATTGCAGTTGCTCATGC\nAAAGCACACCAGCAGCCAACAATCGAGCCAGAAGAGAACTACCAAGGTTTATGAATTATACACTCAACAATACCAAAAAT\nAACAATGTAACATTAAGCAAGAAAAGGAAAAGAAGATTTCTTGGCTTTTTGTTAGGTGTTGGATCTGCAATCGCCAGTGG\nCATTGCTGTATCTAAAGTCCTGCACCTAGAAGGGGAAGTGAACAAAATAAAAAGTGCTCTACTATCCACAAACAAGGCTG\nTAGTCAGCTTATCAAATGGAGTTAGTGTCTTAACCAGCAAAGTGTTAGACCTCAAAAACTATATAGATAAACAGTTGTTA\nCCCATTGTGAACAAGCAAAGCTGCAGCATATCAAACATTGAAACTGTGATAGAATTCCAACAAAAGAACAACAGACTACT\nAGAGATTACCAGGGAATTCAGTGTTAATGCAGGTGTAACTACACCTGTAAGCACTTACATGTTAACAAATAGTGAATTAT\nTATCATTAATCAATGATATGCCTATAACAAATGATCAGAAAAAGTTAATGTCTAACAATGTTCAAATAGTTAGACAGCAA\nAGTTACTCTATCATGTCCATAATAAAGGAGGAAGTCTTAGCATATGTAGTACAATTACCACTATATGGTGTAATAGATAC\nACCTTGTTGGAAATTACACACATCCCCTCTATGCACAACCAACACAAAGGAAGGGTCCAACATCTGTTTAACAAGAACCG\nACAGAGGATGGTACTGTGACAATGCAGGATCAGTTTCTTTCTTCCCACAAGCTGAAACATGCAAAGTTCAATCGAATCGA\nGTATTTTGTGACACAATGAACAGTTTAACATTACCAAGTGAAGTAAACCTCTGCAACATTGACATATTCAACCCTAAATA\nTGATTGCAAAATTATGACTTCAAAAACAGATGTAAGCAGCTCCGTTATCACATCTCTAGGAGCCATTGTGTCATGCTATG\nGCAAAACTAAATGTACAGCATCCAATAAAAATCGTGGAATCATAAAGACATTTTCTAACGGGTGTGATTATGTATCAAAT\nAAGGGGGTGGACACTGTATCTGTAGGTAATACATTATATTATGTAAATAAGCAAGAAGGAAAAAGTCTCTATGTAAAAGG\nTGAACCAATAATAAATTTCTATGACCCATTAGTGTTCCCTTCTGATGAATTTGATGCATCAATATCTCAAGTCAATGAGA\nAGATTAACCAGAGCCTAGCATTTATTCGTAAATCCGATGAATTATTACATAATGTAAATGTTGGTAAATCCACCACAAAT\nATCATGATAACTACTATAATTATAGTGATTATAGTAATATTGTTATTATTAATTGCAGTTGGGCTGTTCCTATACTGCAA\nGGCCAGAAGCACACCAGTCACACTAAGTAAGGATCAACTGAGTGGTATAAATAATATTGCATTTAGTAACTGAATAAAAA\nTAGTACCTAATCATGTTCTTACAATGGTTCACCATCCGACCATAGACGACCCATCTATCATTGGATTTTCTTAAAGTCTG\nAACTTCATCGCAACTCTCATCTATAAACCATCTCACTTACACTATTTAAGTAGATTCCTATTTTATAGTTATATAAAACT\nACTGAGTACCAGTTTAACTCACTATTTGTAAAAATTAGAAATGGGGCAAATATGTCACGAAGGAATCCTTGCAAATTTGA\nAATTCGAGGTCATTGCTTGAATGGTAAGAGGTGTCATTTTAGTCATAATTATTTTGAATGGCCACCTCATGCACTGCTTG\nTAAGACAAAACTTTATGTTAAACAGAATACTTAAGTCTATGGACAAAAGCATAGATACTTTATCAGAAATAAGTGGAGCT\nGCAGAGTTGGACAGAACTGAAGAGTATGCCCTCGGTGTAGTTGGAGTGCTAGAGAGTTATATAGGATCGATAAATAATAT\nAACTAAACAATCAGCATGTGTAGCCATGAGCAAACTCCTCACTGAACTCAACAGTGATGACATCAAGAAACTAAGAGACA\nATGAAGAGCCAAATTCACCTAAGATAAGAGTGTACAATACTGTCATATCATATATTGAAAGCAACAGGAAAAACAATAAA\nCAAACTATCCATCTGTTAAAAAGATTGCCAGCAGACGTATTGAAGAAAACCATCAAAAACACATTGGATATCCACAAGAG\nCATAACCATCAACAACCCAAAAGAATTAACTGTTAATGATACAAACGACCATGCCAAAAATAATGATACTACCTGACAAA\nTATCCTTGTAGTATAAATTCCATACTAATAACAAGTAGTTGTAGAGTTACTATGTATAATCAAAAGAACACACTATATTT\nCAATCAAAACAACCAAAATAACCATACATACTCACCAAATCAACCATTCAATGAAATCCATTGGACCTCTCAAGACTTGA\nTTGACGCAATTCAAAATTTTCTACAACATCTAGGTATTACTGATGATATATATACAATATATATATTAGTGTCATAACAC\nTCAATACCAATACTTACCACATCATCAAACTATTAATTCAAACAATTCAAACCATGGGACAAAATGGATCCCATTATTAA\nTGGAAATTCTGCTAATGTTTATCTAACCGATAGTTATTTAAAAGGTGTTATTTCTTTCTCAGAATGTAATGCTTTAGGAA\nGTTACATATTCAATGGTCCTTATCTCAAAAATGATTACACCAACTTAATTAGTAGACAAAATCCATTAATAGAACACATA\nAATCTAAAGAAATTAAATATAACACAGTCTTTAATATCTAAGTATCATAAAGGTGAAATAAAAATAGAAGAACCTACTTA\nTTTTCAGTCATTACTTATGACATACAAGAGTATGACCTCGTCTGAACAGATTACTACCACTAATTTACTTAAAAGGATAA\nTAAGAAGAGCTATAGAAATTAGTGATGTCAAAGTCTATGCTATATTGAATAAACTGGGGCTTAAAGAAAAAGACAAGATT\nAAATCCAACAATGAACAAGATGAAAACAACTCAGTTATTACAACCATAATCAAAGATGATATACTTTTAGCTGTTAAGGA\nTAATCAATCTCATCTTAAGGCAGGCAAAAATCACTCTACAAAACAAAAAGATACCATCAAAACAACACTCTTGAAAAAAT\nTAATGTGTTCGATGCAACATCCTCCATCATGGTTAATACATTGGTTTAATTTATACACAAAATTAAACAACATATTAACA\nCAATATCGATCAAATGAGGTAAAAAACCATGGTTTTATATTGATAGATAATCATACTCTCAATGGATTCCAATTTATTTT\nGAATCAATATGGTTGTATAGTTTATCATAAGGAACTCAAAAGAATTACTGTGACAACCTATAATCAATTCTTGACATGGA\nAAGATATTAGCCTTAGTAGATTAAATGTTTGTTTAATTACATGGATTAGCAACTGTTTGAACACATTAAACAAAAGCTTA\nGGCTTAAGATGTGGATTCAATAATGTTATCTTGACACAACTATTCCTTTATGGAGATTGTATATTAAAACTATTCCACAA\nTGAAGGGTTCTACATAATAAAAGAGGTAGAGGGTTTTATTATGTCTCTAATTTTAAACATAACAGAAGAAGATCAATTCA\nGGAAACGGTTTTATAATAGTATGCTCAACAACATCACAGATGCTGCTAATAAAGCTCAGAAAAATCTGCTATCAAGAGTA\nTGTCATACATTATTAGATAAGACAGTATCCGATAATATAATAAATGGCAGATGGATAATTCTATTAAGTAAGTTTCTTAA\nATTAATTAAGCTTGCAGGTGACAATAACCTTAACAATCTGAGTGAATTATATTTTTTATTCAGAATATTTGGACACCCAA\nTGGTAGATGAAAGACAAGCCATGGATGCTGTTAAAGTCAATTGCAATGAGACCAAATTTTACTTGTTAAGCAGTTTGAGT\nATGTTAAGAGGTGCCTTTATATATAGAATTATAAAAGGGTTTGTAAATAATTACAACAGATGGCCTACTTTAAGGAATGC\nTATTGTTTTACCCTTAAGATGGTTAACTTACTATAAACTAAACACTTATCCTTCATTATTGGAACTTACAGAAAGAGATT\nTGATTGTTTTATCAGGACTACGTTTCTATCGTGAGTTTCGGTTGCCTAAAAAAGTGGATCTTGAAATGATCATAAATGAT\nAAGGCTATATCACCTCCTAAAAATTTGATATGGACTAGTTTCCCTAGAAATTATATGCCGTCACACATACAAAATTATAT\nAGAACATGAAAAATTAAAATTTTCCGAGAGTGATAAATCAAGAAGAGTATTAGAGTACTATTTAAGAGATAACAAATTCA\nATGAATGTGATTTATATAACTGTGTAGTTAATCAAAGCTATCTTAACAACCCTAATCATGTGGTATCATTGACTGGCAAA\nGAAAGAGAACTCAGTGTAGGTAGAATGTTTGCAATGCAACCAGGAATGTTCAGACAAGTTCAAATATTAGCAGAGAAAAT\nGATAGCTGAAAACATTTTACAATTCTTTCCTGAAAGTCTTACAAGATATGGTGATCTAGAATTACAGAAAATATTAGAAT\nTGAAAGCGGGAATAAGTAACAAATCAAATCGTTACAATGACAATTACAACAATTACATCAGTAAGTGCTCTATCATCACA\nGATCTCAGCAAATTCAATCAAGCATTCCGGTATGAAACATCATGTATTTGTAGTGATGTACTGGATGAACTGCATGGTGT\nACAATCTCTATTTTCCTGGTTACATTTAACTATTCCTCATGTCACAATAATATGCACATATAGGCATGCACCCCCCTATA\nTAAGAGATCACATTGTAGATCTTAACAATGTAGATGAACAAAGTGGATTATATAGATATCATATGGGTGGTATCGAAGGG\nTGGTGTCAAAAACTATGGACCATAGAAGCTATATCACTATTGGATCTAATATCTCTCAAAGGGAAATTCTCAATTACTGC\nCTTAATTAATGGTGACAATCAATCAATAGATATAAGCAAACCAGTCAGACTCATGGAAGGTCAAACTCATGCTCAAGCAG\nATTATTTGCTAGCATTAAATAGTCTTAAATTGCTGTATAAAGAGTATGCAGGCATAGGCCACAAATTAAAAGGAACTGAG\nACTTATATATCAAGAGATATGCAATTTATGAGTAAAACAATTCAACATAACGGTGTATATTACCCAGCTAGTATAAAGAA\nAGTCCTAAGAGTGGGACCATGGATAAACACTATACTTGATGATTTCAAAGTGAGTCTAGAATCTATAGGTAGTTTGACAC\nAAGAATTAGAATATAGAGGTGAAAGTCTATTATGCAGTTTAATATTTAGAAATGTGTGGTTATATAATCAAATTGCTTTA\nCAACTAAAAAATCATGCATTATGTAACAATAAATTATATTTGGACATATTAAAGGTTCTGAAACACTTAAAAACCTTTTT\nTAATCTTGATAATATTGATACAGCATTAACATTGTATATGAATTTGCCCATGTTATTTGGTGGTGGTGATCCCAACTTGT\nTATATCGAAGTTTCTATAGAAGAACTCCTGATTTCCTCACAGAGGCTATAGTTCACTCTGTGTTCATACTTAGTTATTAT\nACAAACCATGATTTAAAGGATAAACTTCAAGATCTGTCAGACGATAGATTGAATAAGTTCTTAACATGCATAATCACGTT\nTGACAAAAACCCTAATGCTGAATTCGTAACATTGATGAGAGATCCTCAAGCTTTAGGGTCTGAGAGGCAAGCTAAAATTA\nCTAGCGAAATCAATAGACTGGCAGTTACTGAGGTTTTGAGCACAGCTCCAAACAAAATATTCTCTAAAAGTGCACAACAC\nTATACCACTACAGAGATAGATCTAAATGATATTATGCAAAATATAGAACCTACATATCCTCATGGGCTAAGAGTTGTTTA\nTGAAAGTTTACCCTTTTATAAAGCAGAGAAAATAGTAAATCTTATATCCGGTACAAAATCTATAACTAACATACTGGAAA\nAGACTTCTGCCATAGACTTAACAGATATTGATAGAGCCACTGAGATGATGAGGAAAAACATAACTTTGCTTATAAGGATA\nTTTCCATTAGATTGTAACAGAGATAAAAGAGAAATATTGAGTATGGAAAACCTAAGTATTACTGAATTAAGCAAATATGT\nTAGAGAAAGATCTTGGTCTTTATCCAATATAGTTGGTGTTACATCACCCAGTATCATGTATACAATGGACATCAAATATA\nCAACAAGCACTATAGCTAGTGGCATAATCATAGAGAAATATAATGTCAACAGTTTAACACGTGGTGAGAGAGGACCCACT\nAAACCATGGGTTGGTTCATCTACACAAGAGAAAAAAACAATGCCAGTTTATAATAGACAAGTTTTAACCAAAAAACAGAG\nAGATCAAATTGATCTATTAGCAAAATTGGATTGGGTGTATGCATCTATAGATAACAAGGATGAATTCATGGAAGAACTCA\nGCATAGGAACTCTTGGGTTAACATATGAGAAAGCCAAAAAATTATTTCCACAATATTTAAGTGTTAACTATTTGCATCGC\nCTTACAGTCAGTAGTAGACCATGTGAATTCCCTGCATCGATACCAGCTTATAGAACTACAAATTATCACTTTGATACAAG\nCCCTATTAATCGCATATTAACAGAAAAGTATGGTGATGAAGATATTGATATAGTATTCCAAAACTGTATAAGTTTTGGCC\nTTAGCTTAATGTCAGTAGTAGAGCAATTTACCAATGTATGTCCTAACAGAATTATTCTCATACCCAAGCTTAATGAGATA\nCATTTGATGAAACCTCCCATATTCACAGGTGATGTTGATATTCACAAGTTAAAACAAGTGATCCAAAAACAGCATATGTT\nTTTACCAGACAAAATAAGTTTGACTCAATATGTGGAATTATTCTTAAGTAATAAAACACTCAAATCTGGATCTCATGTTA\nATTCTAATTTAATATTGGCACATAAGATATCTGACTATTTTCATAATAATTACATTTTAAGTACTAATTTAGCTGGACAT\nTGGATTCTGATTATACAGCTTATGAAAGATTCTAAAGGTATTTTTGAAAAAGATTGGGGAGAGGGATATATAACTGATCA\nTATGTTCATTAATTTGAAAGTTTTCTTCAATGCTTATAAGACCTATCTCTTGTGTTTTCATAAAGGTTACGGCAGAGCAA\nAGCTGGAGTGTGATATGAATACTTCAGATCTCCTATGTGTATTGGAATTAATAGACAGTAGTTATTGGAAGTCTATGTCT\nAAGGTATTTTTAGAACAAAAAGTTATCAAATACATTCTCAGCCAGGATACAAGTTTACATAGAGTAAAAGGATGTCATAG\nCTTCAAACTATGGTTTCTTAAACGTCTTAATGTAGCAGAATTCACAGTTTGCCCTTGGGTTGTTAACATAGATTATCATC\nCAACACACATGAAAGCAATATTAACTTATATAGATCTTGTTAGAATGGGATTGATAAATATAGATAGAATATACATTAAA\nAATAAACACAAATTCAATGATGAATTTTATACTTCTAATCTCTTTTACATTAATTATAACTTCTCAGATAATACTCATTT\nATTAACTAAACATATAAGGATTGCTAATTCTGAATTAGAAAATAATTACAACAAATTATATCATCCTACACCTGAAACTC\nTAGAAAATATACTAACCAATCCGGTTAAATGTGATGACAAAAAGACACTAAATGACTATTGTATAGGTAAAAATGTTGAC\nTCAATAATGTTACCATTGTTATCTAATAAGAAGCTTATTAAATCGTCTACAACGATTAGAACCAATTACAGCAAACAAGA\nTTTGTATAATTTATTTCCTACGGTTGTGATTGATAAAATTATAGATCATTCAGGTAATACAGCCAAATCTAACCAACTTT\nACACTACTACTTCTCATCAAATATCTTTAGTACACAATAGCACATCACTTTATTGCATGCTTCCTTGGCATCATATTAAT\nAGATTCAATTTTGTGTTTAGTTCTACAGGTTGTAAAATTAGTATAGAGTATATTTTAAAAGACCTTAAAATTAAAGATCC\nTAGTTGTATAGCATTCATAGGTGAAGGAGCAGGGAATTTATTGTTGCGTACAGTAGTGGAACTTCATCCTGATATAAGAT\nATATTTACAGAAGTCTGAAAGATTGCAATGATCATAGTTTACCTATTGAGTTTTTAAGGCTGTACAATGGACATATCAAC\nATTGATTATGGTGAAAATTTGACCATTCCCGCTACAGATGCAACCAACAACATTCATTGGTCTTATTTGCATATAAAGTT\nTGCTGAACCTATCAGTCTCTTTGTTTGTGATGCTGAATTGCCTGTAACAGTCAACTGGAGTAAAATTATAATAGAGTGGA\nGCAAGCATGTAAGAAAATGCAAGTACTGTTCCTCAGTTAATAAATGTACGTTAATAGTAAAATACCATGCTCAAGATGAT\nATCGATTTCAAATTAGACAACATAACTATATTAAAAACTTATGTATGCTTAGGCAGTAAGTTAAAGGGGTCTGAAGTTTA\nCTTAGTCCTTACAATAGGTCCTGCAAATGTGTTCCCAGTATTTAATGTAGTACAAAATGCTAAATTGATACTATCAAGAA\nCCAAAAATTTCATCATGCCTAAGAAGGCTGATAAAGAGTCTATTGATGCAAATATTAAAAGTTTGATACCCTTTCTTTGT\nTACCCTATAACAAAAAAAGGAATTAATACTGCATTATCAAAACTAAAGAGTGTTGTTAGTGGAGATATACTATCATATTC\nTATAGCCGGACGTAATGAAGTTTTCAGCAATAAACTTATAAATCATAAGCATATGAACATCTTAAAGTGGTTCAACCATG\nTTTTAAATTTCAGATCAACAGAACTTAACTATAATCATTTATATATGGTAGAATCCACATATCCTTATCTAAGTGAATTG\nTTAAACAGCTTGACAACTAATGAACTTAAAAAACTGATTAAAATCACAGGTAGTTTGTTATACAACTTTCATAATGAATA\nATGAATAAAAATCTTATATTAAAAAATTCCCACAGCTACACACTAACACTGTATTCAATTATAGTTATTTAAAATTAAAA\nATTATATAATTTTTAATAACTTTTAGTGGTCTAATCCTAAAATTATCATTTTGATCTAGGAGGAATAAATTTAAATCCAA\nATCTAATTGGTTTATATGTATATTAACTAAACTACGAGA"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Human respiratory syncytial virus A"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Human orthopneumovirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "RSV-A/EMC53",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "011V-01969",
-      "search:title": "Human respiratory sysncytial virus",
-      "search:description": "hRSV type A",
-      "search:taxonLabel": "Human orthopneumovirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Human",
-      "search:collectionName": "ERASMUS-MC",
-      "search:countryOfCollection": "Netherlands (the)",
-      "search:providerName": "ERASMUS-MC",
-      "search:pathogenName": "Human respiratory syncytial virus A"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "ERASMUS-MC"
-      },
-      "EVORAO:refSku": "011V-01968",
-      "@id": "urn:evorao:EVA:ERASMUS-MC:011V-01968",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/human-respiratory-sysncytial-virus-0",
-      "dcterms:issued": "2016-10-04T09:48:51+02:00",
-      "dcterms:modified": "2023-12-13T13:04:25+01:00",
-      "dcterms:title": "Human respiratory sysncytial virus",
-      "dcterms:description": "hRSV type A",
-      "EVORAO:unitDefinition": "500 µL culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 500,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-10-04",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Netherlands (the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "virus culture / PCR",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:passage": 3,
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Hep-2 cells"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "3.24e5 PFU",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "nasal wash",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "ERASMUS-MC"
-      },
-      "EVORAO:isolationTechnique": "virus culture on HEp-2 cells",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "ERASMUS-MC",
-        "Category B",
-        "UN3373",
-        "Hep-2 cells",
-        "hRSV",
-        "Human respiratory syncytial virus A",
-        "Human virus",
-        "Netherlands (the)",
-        "respiratory sysncytial virus",
-        "RG2",
-        "RSV",
-        "Dry ice",
-        "Human orthopneumovirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2016-10-04",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">RSV_A_EMC35 011V-01968\nGGGCAAATAAGAATTTGATAAGTACCACTTAAATTTAACTCCTTTGGTTAGAGATGGGCAGCAACTCATTGAGTATGATA\nAAAGTTAGATTGCAAAATCTGTTTGACAATGATGAAGTAGCATTGTTAAAAATAACATGCTATACTGACAAATTAATACA\nGTTAACTAATGCTTTGGCTAAGGCAGTTATACATACAATCAAATTGAATGGCATTGTATTTGTGCATGTTATTACAAGTA\nGTGATATTTGCCCTAATAATAATATTGTAGTGAAATCCAATTTCACAACAATGCCAGTATTACAAAATGGAGGTTATATA\nTGGGAAATGATGGAATTAACACACTGCTCTCAACCTAATGGCCTAATAGATGACAATTGTGAAATTAAATTCTCCAAAAA\nACTAAGTGATTCAACAATGACCAATTATATGAATCAATTATCTGAATTACTTGGATTTGACCTCAATCCATAAATCATAA\nTAAATATCAACTAGCAAATCAATGTCACTAACACCATTAGTTAATATAAAACTTGACAGAAGATAAAAATGGGGCAAATA\nAATCAATTCAGCCGACCCAACCATGGACACAACACACAATGATACCACACCACAAAGACTGATGATCACAGACATGAGAC\nCATTATCACTTGAGACTATAATAACATCTCTAACCAGAGATATCATAACACATAAATTTATATACTTGATAAATCATGAA\nTGCATAGTGAGAAAACTTGATGAAAGACAGGCCACATTTACATTTCTGGTCAACTATGAAATGAAACTATTGCACAAAGT\nGGGAAGCACTAAATATAAAAAATATACTGAATACAACACAAAATATGGCACTTTCCCTATGCCAATATTTATCAATCATG\nATGGGTTCTTAGAATGCATTGGCATTAAGCCTACCAAGCACACACCCATAATATACAAGTATGATCTCAATCCATGAATA\nTCAAAACAAGATTCAAACAATCCGAAATAACAACTTTATGCATAATCACACTCCATAGTCCAAATGGAGCCTGAAAATTA\nTAGTTATTTAAAATTAAGGAGAGACATAAGATGAAAGATGGGGCAAATACAAAAATGGCTCTTAGCAAAGTCAAGTTGAA\nTGATACACTCAACAAAGATCAACTTCTATCATCCAGCAAATATACCATCCAACGGAGCACAGGAGACAGCATTGACACTC\nCTAATTATGATGTGCAGAAACACATTAATAAGTTATGTGGCATGTTATTAATCACAGAAGATGCTAATCATAAATTCACT\nGGGTTAATAGGTATGTTATATGCTATGTCTAGATTAGGAAGAGAAGACACCATAAAAATACTCAAAGATGCGGGATATCA\nTGTTAAGGCAAATGGAGTGGATGTAACAACACATCGTCAAGACATTAATGGGAAAGAAATGAAATTTGAAGTGTTAACAT\nTAGCAAGCTTAACAACTGAAATTCAAATCAACATTGAGATAGAATCTAGAAAATCCTACAAAAAAATGCTAAAAGAAATG\nGGAGAGGTGGCTCCAGAATACAGGCATGACTCTCCTGATTGTGGGATGATAATATTATGTATAGCAGCATTAGTAATAAC\nCAAATTAGCAGCAGGAGATAGATCAGGTCTTACAGCTGTGATTAGGAGAGCTAATAATGTCCTAAAAAATGAAATGAAAC\nGTTATAAAGGTTTATTACCCAAGGATATAGCCAACAGCTTCTATGAAGTGTTTGAAAAATATCCTCACTTTATAGATGTT\nTTTGTTCATTTTGGTATAGCACAATCTTCTACCAGAGGTGGCAGTAGAGTTGAAGGGATTTTTGCAGGATTGTTTATGAA\nTGCCTATGGTGCAGGGCAAGTGATGTTACGGTGGGGGGTCTTAGCAAAATCAGTTAAAAACATTATGTTAGGACACGCTA\nGTGTACAAGCAGAAATGGAACAAGTTGTGGAGGTGTATGAGTATGCTCAGAAATTGGGTGGAGAAGCAGGATTCTACCAT\nATATTGAACAACCCAAAAGCATCACTATTATCTTTGACTCAATTTCCTCACTTCTCTAGTGTAGTATTGGGCAATGCTGC\nTGGCCTAGGCATAATGGGAGAATACAGAGGTACACCAAGGAATCAAGATTTATATGATGCTGCAAAAGCATATGCTGAAC\nAACTCAAAGAAAATGGTGTGATTAACTACAGTGTATTAGACTTGACAGCAGAAGAACTAGAGGCTATCAAACATCAGCTT\nAATCCAAAAGATAATGATGTAGAGCTTTGAGTTAATAAAAAAGTGGGGCAAATAAATCATCATGGAAAAGTTTGCTCCTG\nAATTCCATGGAGAAGATGCAAACAACAGAGCCACCAAATTCCTAGAATCAATAAAGGGCAAATTCACATCACCCAAAGAT\nCCCAAGAAAAAAGATAGTATCATATCTGTCAACTCAATAGATATAGAAGTAACCAAAGAAAGCCCTATAACATCAAATTC\nAACCATTATAAACCCAATAAATGAGACAGATGATACTGTAGGGAACAAGCCCAATTATCAAAGAAAGCCTCTAGTAAGTT\nTCAAAGAAGACCCTACGCCAAGTGATAATCCTTTTTCAAAACTATACAAAGAAACCATAGAAACATTTGATAACAATGAA\nGAAGAATCTAGCTATTCATATGAAGAAATAAATGATCAGACAAACGATAATATAACAGCAAGATTAGATAGGATTGATGA\nGAAATTAAGTGAAATACTAGGAATGCTTCACACATTAGTAGTAGCGAGTGCAGGACCTACATCTGCTCGGGATGGTATAA\nGAGATGCCATGGTTGGTTTAAGAGAAGAAATGATAGAAAAAATCAGAACTGAAGCATTAATGACCAATGACAGACTAGAA\nGCTATGGCAAGACTCAGGAATGAAGAAAGTGAAAAGATGGCAAAAGACACATCAGATGAAGTGTCTCTCAATCCAACATC\nAGAGAAACTGAACAACCTGTTGGAAGGGAATGATAGTGACAATGATCTATCACTTGAAGATTTCTGATTAGCTACCAAAC\nTGTACATCAAAACACAACACCAATAGAAAACCAACAAACAAACCAACTCACCCATCCAACCAAACATCTATCTGCTGATT\nAGCCAACCAGCCAAAAAACAACCAGCCAATCTAAAACTAGCCACCCGGAAAAAATCGATACTATAGTTACAAAAAAAGAT\nGGGGCAAATATGGAAACATACGTGAATAAACTTCACGAGGGCTCCACATACACAGCTGCTGTTCAATACAATGTCCTAGA\nAAAAGACGATGATCCTGCATCACTTACAATATGGGTGCCCATGTTCCAATCATCCATGCCAGCAGATCTACTCATAAAAG\nAACTAGCCAATGTCAATATACTAGTGAAACAAATATCCACACCCAAGGGACCCTCATTAAGAGTCATGATAAACTCAAGA\nAGTGCAGTGCTAGCACAAATGCCCAGCAAATTTACCATATGTGCCAATGTGTCCTTGGATGAAAGAAGCAAGCTGGCATA\nTGATGTAACCACACCCTGTGAAATTAAGGCATGCAGTCTAACATGCCTAAAATCAAAAAATATGTTAACTACAGTTAAAG\nATCTCACTATGAAAACACTCAACCCAACACATGACATCATTGCTTTATGTGAATTTGAAAATATAGTAACATCAAAAAAA\nGTCATAATACCAACATACCTAAGATCTATCAGCGTCAGAAATAAAGATCTGAACACACTTGAAAATATAACAACCACTGA\nATTCAAAAATGCCATTACAAATGCAAAAATCATCCCTTACTCAGGATTACTGTTAGTCATCACAGTGACTGACAACAAAG\nGAGCATTCAAATACATAAAGCCACAAAGTCAATTCATAGTAGATCTTGGAGCTTACCTAGAAAAAGAAAGTATATATTAT\nGTTACAACAAATTGGAAGCACACAGCTACACGATTTGCAATCAAACCCATGGAAGATTAACCTTTTTCCTCTACATCAAT\nGAGTAGATTCATACAAACTTTCTAACTACATTCTTCACTTCACAATCATAATCACCAACCCTCTGTGGTTCAATCAATCA\nAACAAAACTCATCAGGAGTTCCAGATCATCCCAAGTCATTGTTCATCAGATCCAGTACTCAAATAAGTTAATAAAAAATC\nCACATGGGGCAAATAATCATTGAGGGAAATCCAACTAATCACAACATCTGTCAACATAGACAAGTCAACACGCTAGATAA\nAATCAACCAATGGAAAATACATCCATAACTATAGAATTCTCAAGCAAATTCTGGCCTTACTTTACACTAATACACATGAT\nAACAACAATAATCTCTTTGATAATCATAATCTCCATCATGATTGCAATACTAAACAAACTCTGCGAATATAATGTATTCC\nATAACAAAACCTTTGAGCTACCAAGAGCTCGAGTCAATACATAGCATTCACCAATCTGATAGCTCAAAACAGTAACCTTG\nCATTTGTAAATGAACTACCCTCACCTCTTCACAAAACCACATCAACATCTCACCATGCAAGCCATCATCTATACCATAAA\nGTAGTTAATTAAAAATAGTCATAACAATGAACTAGGATATTAAGACCAAAAACAACGCTGGGGCAAATGCAAACATGTCC\nAAAACCAAGGACCAACGCACCGCCAAGACACTAGAAAGGACCTGGGACACTCTCAATCATCTATTATTCATATCATCGTG\nCTTATACAAGTTAAATCTTAAATCTATAGCACAAATCACATTATCTATTTTGGCAATGATAATCTCAACCTCACTTATAA\nTTGCAGCCATCATATTCATAGCCTCGGCAAACCACAAAGTCACACTAACAACTGCAATCATACAAGATGCAACGAACCAG\nATCAAGAACACAACCCCAACATACCTCACCCAGAATCCCCAGCTTGGAATCAGCTTCTCCAATCTGTCCGGAACTACATC\nACAATCCACCACCATACTAGCTTCAACAACACCAAGTGCTGAGTCAACCCCACAATCCACAACAGTCAAGATCAAAAACA\nCAACAACAACCCAAATATTACCTAGCAAACCCACCACAAAACAACGCCAAAATAAACCACAAAACAAACCCAACAATGAT\nTTTCACTTTGAAGTGTTCAATTTTGTACCCTGCAGCATATGCAGCAACAATCCAACCTGCTGGGCCATCTGCAAGAGAAT\nACCAAACAAAAAACCTGGAAAGAAAACCACCACCAAGCCCACAAAAAAACCAACCCTCAAGACAACCAAAAAAGATCCCA\nAACCTCAAACCACAAAACCAAAGGAAGTACTCACCACCAAGCCTACAGAAAAGCCAACCATCAACACCACCAAAACAAAC\nATCAGAACTACACTGCTCACCTCCAACACCACAGGAAATCCAGAACACACAAGTCAAGAGGAAACCCTCCACTCAACCAC\nCTCCGAAGGCTATCTAAGCCCATCACAAGTCTATACAACATCCGAGTACCTATCACAATCTCCATCTTCATCCAACACAA\nCAAAATGATAGTCATTAAAAAGCGTATTGTTGCAAAAAGCCATGACCAAATCAAACAGAATCAAAATCAACTCTGGGGCA\nAATAACAATGGAGTTGCCAACCCTCAAAACAAATGCTATTACCACAATCCTTGCTGCAGTCACACTCTGTTTCGCTTCCA\nGTCAAAACATCACTGAAGAATTTTATCAATCAACATGCAGTGCAGTTAGCAAAGGCTATCTTAGTGCTCTAAGAACTGGT\nTGGTATACTAGTGTTATAACTATAGAATTAAGTAATATCAAGGAAAATAAGTGTAATGGTACAGACGCTAAGGTAAAATT\nAATAAAACAAGAATTAGATAAATATAAAAATGCTGTAACAGAATTGCAGTTGCTCATGCAAAGCACACCAGCAGCCAACA\nGTCGAGCCAGAAGAGAACTACCAAGATTTATGAATTATACACTCAACAATACCAAAAACACCAATGTAACATTAAGTAAG\nAAAAGGAAAAGAAGATTTCTTGGATTTTTGTTAGGTGTTGGATCTGCAATCGCCAGTGGCATTGCCGTATCCAAGGTCCT\nGCACCTAGAAGGGGAAGTGAACAAAATCAAAAGTGCTCTACTATCCACAAACAAGGCTGTAGTCAGCTTATCTAATGGAG\nTCAGTGTCTTAACCAGCAAAGTGTTAGACCTCAAAAACTATATAGATAAACAGTTGTTACCTATTGTTAACAAGCAAAGC\nTGCAGCATATCAAACATTGAAACTGTGATAGAGTTCCAACAAAAGAACAACAGACTACTAGAGATTACCAGAGAATTTAG\nTGTTAATGCAGGTGTAACTACACCTGTAAGCACTTATATGTTAACTAATAGTGAGTTATTATCATTAATCAATGATATGC\nCTATAACAAATGATCAGAAAAAGTTAATGTCCAGCAATGTTCAAATAGTTAGACAGCAAAGTTACTCTATCATGTCAATA\nATAAAAGAGGAAGTCTTAGCATATGTAGTACAATTACCACTATATGGTGTAATAGATACTCCTTGTTGGAAACTACACAC\nATCCCCTCTATGTACAACCAACACAAAGGAAGGATCCAACATCTGCTTAACAAGAACCGACAGAGGATGGTACTGTGACA\nATGCAGGATCAGTATCCTTTTTCCCACAAGCTGAAACATGTAAAGTTCAATCGAATCGGGTATTTTGTGACACAATGAAC\nAGTTTAACATTACCAAGTGAGGTAAATCTCTGCAACATTGACATATTCAACCCCAAATATGATTGCAAAATTATGACTTC\nAAAAACAGATGTAAGCAGCTCCGTTATCACATCTCTAGGAGCCATTGTGTCATGCTATGGCAAAACCAAATGTACAGCAT\nCCAATAAAAATCGTGGGATCATAAAGACATTCTCTAACGGGTGTGATTATGTATCAAATAAGGGGGTGGATACTGTGTCT\nGTAGGTAATACATTATATTATGTAAATAAGCAAGAAGGCAAAAGTCTCTATGTAAAAGGTGAACCAATAATAAATTTCTA\nTGATCCATTAGTGTTCCCCTCTGATGAATTTGATGCATCAATATCTCAAGTCAATGAGAAAATTAATCAGAGTCTAGCAT\nTTATCCGTAAATCAGATGAATTATTACATAATGTAAATGCTGGTAAATCCACCACAAATATCATGATAACTACCATAATT\nATAGTAATTATAGTAATATTGTTAGCATTAATTGCAGTTGGACTGCTTCTATACTGCAAGGCCAGAAGCACACCAGTCAC\nATTAAGTAAGGATCAACTGAGTGGTATAAATAATATTGCATTTAGTAACTGAATAAAAATAGCACCTAATCATATTCTTA\nCAATGGTTCGCTATTTGACCATAGATAACCCATCTATCATTGGATTATCCTAAAATTTGAACTTCATCACAACTTTCATC\nTATAAACCATCTCACTTACACTTTTTAAGTAGATTCCTATTTTATAGTTATATAAAACAATTGAATACCAAATTAACTTA\nCTATTTGTAAAAATGAGAACTGGGGCAAATATGTCACGAAGGAATCCTTGCAAATTCGAAATTCGAGGTCATTGCTTGAA\nTGGTAAAAGGTGTCATTTTAGTCATAATTATTTTGAATGGCCACCCCATGCACTGCTTGTAAGACAAAACTTTATGTTAA\nACAGAATACTTAAGTCTATGGATAAAAGCATAGATACTTTGTCAGAAATAAGTGGAGCTGCAGAGTTGGACAGAACAGAA\nGAGTATGCCCTCGGTGTAGTTGGAGTGCTAGAGAGTTATATAGGATCAATAAATAATATAACTAAACAATCAGCATGTGT\nTGCCATGAGCAAACTCCTCACTGAACTCAACAGCGATGACATCAAAAAACTAAGGGACAATGAAGAGCCAAACTCACCCA\nAAGTAAGAGTGTACAATACTGTCATATCATATATTGAAAGCAACAGGAAGAACAATAAACAAACTATCCATCTGTTAAAA\nAGATTGCCAGCAGACGTATTGAAGAAAACCATCAAAAACACATTGGATATCCACAAGAGCATAACCATCAATAACCCAAA\nAGAATCAACTGTTAGTGATACGAACGACCATGCCAAAAATAATGATACTACCTGACAAATATCCTTGTAGTATAAATTCC\nATACTAATAACAAGTAATTGTAGAGTCACTATGTATAATCAAAAAAACACACTATATATCAATCAAAACAACCAAAATAA\nCCATATATACCCACCGGATCAACCATTCAATGAAATCCATTGGACCTCTCAAGACTTGATTGATGCAACTCAAAATTTTC\nTACAACATCTAGGTATTACTGATGATATATGCACAATATATATATTAGTGTCATAATACTCAATCCTAATACTTACCACA\nTCATCAAATTATTAACTCAAACAATTCAAGCTATGGGACAAAATGGATCCCATTATTAGTGGAAATTCTGCTAATGTTTA\nTCTAACTGATAGTTATTTAAAAGGTGTTATTTCTTTCTCAGAATGTAACGCCTTAGGAAGTTACATATTCAATGGTCCTT\nATCTCAAAAATGATTATACCAACTTAATTAGTAGACAAAATCCATTAATAGAACACATAAATCTAAAGAAACTAAATATA\nACACAGTCCTTAATATCTAAGTATCATAAAGGTGAAATAAAAATAGAAGAACCTACTTACTTTCAGTCATTACTTATGAC\nATACAAGAGTATGACCTCGTCAGAACAGACTACTACTACTAATTTACTTAAAAAGATAATAAGAAGAGCTATAGAAATCA\nGTGATGTCAAAGTCTATGCTATATTGAATAAACTGGGGCTCAAAGAAAAAGACAAGATTAAATCCAATAATGGACAAGAT\nGAAGACAACTCAGTTATTACTACCATAATCAAAGATGATATACTTTTAGCTGTCAAGGATAATCAATCTCATCTTAAAGC\nAGACAAAAATCAATCCACAAAACAAAAAGATACAATCAAAACAACACTTTTGAAGAAATTAATGTGTTCGATGCAACATC\nCTCCATCATGGTTAATACATTGGTTTAATTTATACACAAAATTAAACAGCATATTAACACAATATCGATCTAGTGAGGTA\nAAAAACCATGGTTTTATATTGATAGATAATCATACTCTTAGTGGATTCCAATTTATTTTGAATCAATATGGTTGTATAGT\nTTATCATAAGGAACTCAAAAGAATTACTGTGACAACTTATAATCAATTCTTGACATGGAAAGATATTAGCCTTAGTAGAT\nTAAATGTTTGTTTGATTACATGGATTAGTAACTGTTTGAACACATTAAACAAAAGCTTAGGCTTAAGATGTGGATTCAAT\nAATGTTATCTTGACACAATTATTCCTTTATGGAGATTGTATACTAAAACTATTCCACAATGAGGGGTTCTACATAATAAA\nAGAGGTAGAGGGATTTATTATGTCTCTAATTTTAAATATAACAGAAGAAGATCAATTCAGAAAACGGTTTTATAATAGTA\nTGCTCAACAACATCACAGATGCCGCTAATAAAGCTCAAAAAAATCTGCTATCAAGAGTATGTCATACATTATTAGATAAG\nACAATATCAGATAATATAATAAATGGCAGATGGATAATTCTATTGAGTAAGTTCCTAAAATTAATTAAGCTTGCAGGTGA\nCAATAACCTCAACAATCTGAGTGAATTATATTTTTTGTTCAGAATATTTGGACACCCAATGGTAGATGAAAGACAAGCCA\nTGGATGCTGTTAAAGTTAATTGCAACGAGACCAAATTTTACTTGTTAAGTAGTTTGAGTATGTTAAGAGGAGCTTTTATA\nTATAGAATTATAAAAGGGTTTGTAAATAATTACAACAGATGGCCTACTTTAAGAAATGCCATTGTTTTACCCTTAAGATG\nGTTAACTTACTATAAACTAAACACTTATCCTTCCTTGTTGGAACTTACAGAAAGAGATTTGATTGTTCTATCAGGACTAC\nGTTTCTATCGAGAGTTTCGGTTGCCTAAAAAAGTGGATCTTGAAATGATCATAAATGATAAGGCTATATCACCTCCTAAA\nAATTTAATATGGACTAGTTTCCCTAGAAATTATATGCCGTCACACATACAAAATTATATAGAACATGAAAAATTAAAATT\nCTCTGATAGTGATAAATCAAGAAGAGTATTAGAGTATTATTTAAGAGATAACAAATTCAATGAATGTGATTTATACAACT\nGTGTAGTTAATCAAAGTTATCTTAACAACCCGAATCATGTGGTATCATTGACAGGCAAAGAAAGAGAACTCAGTGTAGGT\nAGAATGTTTGCAATGCAACCAGGAATGTTCAGACAAGTTCAAATATTAGCAGAGAAAATGATAGCAGAAAACATATTACA\nATTTTTCCCTGAAAGTCTTACAAGATATGGTGATCTAGAACTACAGAAAATATTAGAATTGAAAGCAGGAATAAGTAACA\nAATCAAATCGTTACAATGATAATTACAACAATTACATTAGTAAGTGCTCTATCATCACAGATCTCAGCAAATTCAATCAA\nGCATTTCGATATGAAACATCATGTATTTGTAGTGATGTACTGGATGAACTGCATGGTGTACAATCTCTATTTTCCTGGTT\nACATTTAACTATTCCTCATGTCACAATAATATGCACATATAGGCATGCACCCCCCTATATAAAGGATCATATTGTAGATC\nTTAACAATGTAGATGAGCAAAGTGGATTATATAGATATCATATGGGTGGTATCGAAGGGTGGTGTCAAAAACTATGGACC\nATAGAAGCTATATCACTATTAGATCTAATATCTCTCAAAGGGAAATTCTCAATTACTGCTTTAATTAATGGTGACAATCA\nATCAATAGATATAAGTAAACCAGTCAGACTCATGGAAGGTCAAACTCATGCTCAAGCAGATTATTTGCTAGCATTAAATA\nGTCTCAAATTACTGTATAAAGAGTATGCAGGAATAGGCCACAAATTAAAAGGAACTGAGACTTATATATCGAGAGATATG\nCAATTTATGAGTAAAACGATCCAACATAACGGTGTATATTACCCAGCTAGTATAAAGAAAGTCCTAAGAGTGGGACCGTG\nGATAAACACTATACTTGATGACTTCAAAGTGAGTCTAGAATCTATAGGTAGTTTGACACAAGAATTAGAATATAGAGGTG\nAAAGTCTATTATGCAGTTTAATATTTAGAAATGTATGGTTATATAATCAAATTGCATTACAACTTAAAAATCATGCATTA\nTGTAACAACAAATTATATTTGGATATATTAAAAGTTCTAAAACACTTAAAAACCTTTTTTAATCTTGATAACATTGATAC\nAGCATTAACATTGTATATGAATTTGCCCATGTTATTTGGTGGTGGTGATCCCAACTTGTTATATCGAAGTTTCTATAGAA\nGAACTCCTGATTTCCTCACAGAGGCTATAGTTCACTCTGTGTTCATACTTAGTTATTATACAAACCATGATTTAAAAGAT\nAAACTTCAAGATCTGTCAGATGATAGATTGAATAAGTTCTTAACATGCATAATCACGTTTGACAAAAACCCCAATGCTGA\nATTCGTTACATTGATGAGAGATCCTCAAGCTTTAGGATCTGAGAGGCAAGCTAAAATTACTAGCGAAATCAATAGACTGG\nCAGTTACCGAGGTTTTGAGCACAGCTCCAAACAAAATATTTTCCAAAAGTGCACAACACTATACCATTACAGAGATAGAT\nCTTAATGATATTATGCAAAATATAGAACCTACATATCCTCACGGGCTAAGAGTTGTTTATGAAAGTTTACCCTTTTATAA\nAGCAGAGAAAATAGTAAATCTTATATCCGGTACAAAATCTATAACTAACATACTGGAAAAGACTTCTGCCATAGACTTAA\nCAGATATTGATAGAGCCACTGAGATGATGAGGAAAAACATAACTTTGCTTATAAGGATATTACCATTAGATTGTAACAGA\nGATAAAAGAGAAATATTGAGTATGGAAAACCTAAGTATTACTGAATTAAGCAAATACGTTAGAGAAAGATCTTGGTCTTT\nATCCAATATAGTTGGTGTTACATCACCCAGTATCATGTATACAATGGACATAAAATATACAACAAGCACTATAGCTAGTG\nGCATAATCATAGAGAAATATAATGTCAACAGTTTAACACGTGGTGAGAGAGGACCCACTAAACCATGGGTTGGTTCATCT\nACACAAGAGAAAAAGACAATGCCAGTTTATAATAGACAAGTTTTAACCAAAAAACAGAGAGATCAAATAGATCTATTAGC\nAAAATTGGATTGGGTGTATGCATCTATAGATAACAAGGATGAATTTATGGAGGAACTTAGCATAGGAACTCTTGGGTTAA\nCATATGAGAAGGCCAAAAAATTATTCCCACAATATTTAAGTGTTAACTATTTGCATCGTCTTACAGTCAGTAGTAGACCA\nTGTGAATTCCCTGCATCTATACCAGCTTATAGAACTACAAATTATCACTTTGATACTAGCCCTATTAATCGCATATTAAC\nAGAAAAGTATGGTGATGAAGATATTGATATAGTATTCCAAAACTGTATAAGCTTTGGCCTTAGCTTAATGTCAGTAGTAG\nAACAATTTACTAATGTATGTCCTAACAGAATTATTCTCATACCCAAGCTTAATGAGATACATTTGATGAAACCTCCCATA\nTTCACAGGTGATGTTGATATTCACAAGTTAAAACAAGTGATACAAAAACAACATATGTTTTTACCAGACAAAATAAGTTT\nGACTCAATATGTGGAATTATTCTTAAGTAATAAAACACTCAAATCTGGATCTAATGTTAATTCTAATTTAATATTGGCGC\nATAAGATATCTGACTATTTTCATAATACTTACATTTTAAGTACTAATTTAGCTGGACATTGGATTCTTATTATACAACTT\nATGAAAGATTCTAAGGGTATTTTTGAAAAAGATTGGGGAGAGGGATATATAACTGATCATATGTTCATTAATTTGAAAGT\nTTTCTTCAATGCTTATAAGACATATCTCTTGTGTTTTCATAAAGGTTACGGCAGAGCAAAGCTGGAGTGTGATATGAATA\nCTTCAGATCTCCTATGTGTATTGGAATTAATAGACAGTAGTTATTGGAAGTCTATGTCTAAGGTGTTTTTAGAACAAAAA\nGTTATCAAATACATTCTTAGCCAGGATGCAAGTTTACATAGAGTAAAAGGATGTCATAGCTTCAAACTATGGTTTCTTAA\nACGTCTTAATGTAGCAGAATTCACAGTTTGCCCTTGGGTTGTTAACATAGATTATCATCCAACACATATGAAAGCAATAT\nTAACTTATATTGATCTTGTTAGAATGGGATTGATAAATATAGATAGAATATACATTAAAAATAAACACAAGTTCAATGAT\nGAGTTTTATACTTCTAATCTGTTTTACATTAATTATAACTTCTCAGATAATACTCATCTATTAACTAAACATATAAGGAT\nTGCTAATTCCGAATTAGAAAGTAATTACAACAAATTATATCATCCCACACCAGAAACCCTAGAAAATATACTAACCAATC\nCGGTTAAAAGTAATGAAAAAAAGACACTGAGTGACTATTGTATAGGTAAAAATGTTGACTCAATAATGTTACCATCGTTA\nTCTAATAAGAAGCTTATTAAATCGTCTACAATGATTAGAACCAATTACAGCAGACAAGATTTGTATAATTTATTTCCTAC\nGGTTGTGATTGATAAAATTATAGATCATTCAGGTAATACAGCCAAATCTAACCAACTTTACACTACTACTTCTCATCAAA\nTATCCTTAGTGCACAATAGCACATCACTTTATTGCATGCTTCCTTGGCATCATATTAATAGATTCAATTTTGTATTTAGT\nTCTACAGGTTGTAAAATTAGTATAGAGTATATTTTAAAAGATCTTAAAATTAAGGATCCTAATTGTATAGCATTCATAGG\nTGAAGGAGCAGGGAATTTATTATTGCGTACAGTAGTGGAACTTCATCCTGATATAAGATATATTTACAGAAGTCTGAAAG\nATTGCAATGATCATAGTTTACCAATTGAGTTTTTAAGGCTGTACAATGGACATATCAACATTGATTATGGTGAAAATTTG\nACCATTCCTGCTACAGATGCAACCAACAACATTCATTGGTCTTATTTACATATAAAGTTTGCTGAACCTATCAGTCTTTT\nTGTCTGTGATGCTGAATTGCCTGTAACAGTCAACTGGAGTAAGATTATAATAGAGTGGAGCAAGCATGTAAGAAAATGCA\nAGTACTGTTCTTCAGTTAATAAATGTACATTAATAGTAAAATATCATGCTCAAGATGATATCGATTTCAAATTAGACAAC\nATAACTATATTAAAAACTTATGTATGCTTAGGCAGTAAGTTAAAGGGATCTGAAGTTTACTTAGTCCTTACAATAGGTCC\nTGCAAATGTGTTCCCAGTATTTAATGTAGTACAAAATGCTAAATTGATACTATCAAGAACCAAAAATTTCATCATGCCTA\nAAAAAGCTGATAAAGAGTCTATTGATGCAAATATTAAGAGTTTGATACCCTTTCTTTGTTACCCTATAACAAAAAAAGGA\nATTAATACTGCATTGTCTAAATTAAAGAGTGTTGTTAGTGGAGATATACTATCATATTCTATAGCTGGACGTAATGAAGT\nTTTCAGCAATAAACTTATAAATCATAAGCATATGAACATCTTAAAGTGGTTCAATCATGTTTTAAATTTCAGATCAACAG\nAATTAAACTATAATCATTTATATATGGTAGAATCTACTTATCCTCATCTAAGTGAATTGTTAAACAGCTTGACAACCAAT\nGAACTTAAAAAACTGATTAAAATCACAGGTAGTTTGTTATACAACTTTTATAATGAATAATGAGCAAAAATCTTATAACA\nAAAATAGCTACACACTAACATTGTATTCAATTATAGTTATTTAAAATTAATAATTATATAATTTTTTAATAACTTCTAGT\nGAACTAATCCTAAAATTATCATTTTGATCTAGGAAGAATAAGTTTAAATCCAAATCTAATTGGTTTATATGTATATTAAC\nTAAA"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Human respiratory syncytial virus A"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Human orthopneumovirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "RSV-A/EMC35",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "011V-01968",
-      "search:title": "Human respiratory sysncytial virus",
-      "search:description": "hRSV type A",
-      "search:taxonLabel": "Human orthopneumovirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:collectionName": "ERASMUS-MC",
-      "search:countryOfCollection": "Netherlands (the)",
-      "search:providerName": "ERASMUS-MC",
-      "search:pathogenName": "Human respiratory syncytial virus A"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "ERASMUS-MC"
-      },
-      "EVORAO:refSku": "011V-01967",
-      "@id": "urn:evorao:EVA:ERASMUS-MC:011V-01967",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/human-respiratory-syncytial-virus",
-      "dcterms:issued": "2016-10-04T09:43:44+02:00",
-      "dcterms:modified": "2023-12-13T13:03:20+01:00",
-      "dcterms:title": "Human respiratory syncytial virus",
-      "dcterms:description": "hRSV type A",
-      "EVORAO:unitDefinition": "500 µL culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 500,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-10-04",
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Netherlands (the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "virus culture / PCR",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "EVORAO:passage": 3,
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Hep-2 cells"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "4.00e5 PFU",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "nasal wash",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "ERASMUS-MC"
-      },
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Human"
-      },
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "ERASMUS-MC",
-        "Category B",
-        "UN3373",
-        "Hep-2 cells",
-        "hRSV",
-        "Human",
-        "Human respiratory syncytial virus A",
-        "Human virus",
-        "Netherlands (the)",
-        "respiratory sysncytial virus",
-        "RG2",
-        "RSV",
-        "Dry ice",
-        "Human orthopneumovirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2016-10-04",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">RSV_A_EMC18 011V-01967\nCTTGCGTAAACCAAAAAAATGGGGCAAATAAGAATTTGATAAGTACCACTTAAATTTAACACCTTTGGTTAGAGATGGGC\nAGCAACTCATTGAGTATGATAAAAGTTAGATTGCAAAATCTGTTTGACAATGATGAAGTAGCATTGTTAAAAATAACATG\nCTATACTGACAAATTAATACAGTTAACTAATGCTTTGGCTAAGGCAGTTATACATACAATCAAATTGAATGGCATTGTAT\nTTGTGCATGTTATTACAAGTAGTGATATTTGCCCTAATAATAATATTGTAGTGAAATCCAATTTCACAACAATGCCAGTA\nTTACAAAATGGAGGTTATATATGGGAAATGATGGAATTAACACACTGCTCTCAACCTAATGGCCTAATAGATGACAATTG\nTGAAATTAAATTCTCCAAAAAACTAAGTGATTCAACAATGACCAATTATATGAATCAATTATCTGAATTACTTGGATTTG\nACCTCAATCCATAAATCATAATAAATATCAACTAGCAAATCAATGTCACTAACACCATTAGTTAATATAAAACTTGATAG\nAAGATAAAAATGGGGCAAATAAATCAATTCAGCCGACCCAACCATGGACACAACACACAATGATACCACACCACAAAGAC\nTGATGATCACAGACATGAGACCATTATCACTTGAGACTATAATAACATCTCTAACCAGAGATATCATAACACATAAATTT\nATATACTTGATAAATCATGAATGCATAGTGAGAAAACTTGATGAAAGACAGGCCACATTTACATTTCTGGTCAACTATGA\nAATGAAACTATTGCACAAAGTGGGAAGCACTAAATATAAAAAATATACTGAATACAACACAAAATATGGCACTTTTCCTA\nTGCCAATATTTATCAATCATGATGGGTTCTTAGAATGCATTGGCATTAAGCCTACCAAGCACACACCCATAATATACAAG\nTATGATCTCAATCCATGAATATCAAAACAAGATTCAAACAATCCGAAATAACAACTTTATGCATAATCACACTCCATAGT\nCCAAATGGAGCCTGAAAATTATAGTTATTTAAAATTAAGGAGAGACATAAGATGAAAGATGGGGCAAATACAAAAATGGC\nTCTTAGCAAAGTCAAGTTGAATGATACACTCAACAAAGATCAACTTCTATCATCCAGCAAATATACCATCCAACGGAGCA\nCAGGAGACAGCATTGACACTCCTAATTATGATGTGCAGAAACACATTAATAAGTTATGTGGCATGTTATTAATCACAGAA\nGATGCTAATCATAAATTCACTGGGTTAATAGGTATGTTATATGCTATGTCTAGATTAGGAAGAGAAGACACCATAAAAAT\nACTCAAAGATGCGGGATATCATGTTAAGGCAAATGGAGTGGATGTAACAACACATCGTCAAGACATTAATGGGAAAGAAA\nTGAAATTTGAAGTGTTAACATTAGCAAGCTTAACAACTGAAATTCAAATCAACATTGAGATAGAATCTAGAAAATCCTAC\nAAAAAAATGCTAAAAGAAATGGGAGAGGTGGCTCCAGAATACAGGCATGACTCTCCTGATTGTGGGATGATAATATTATG\nTATAGCAGCATTAGTAATAACCAAATTAGCAGCAGGAGATAGATCAGGTCTTACAGCTGTGATTAGGAGAGCTAATAATG\nTCCTAAAAAATGAAATGAAACGTTATAAAGGTTTATTACCCAAGGATATAGCCAACAGCTTCTATGAAGTGTTTGAAAAA\nTATCCTCACTTTATAGATGTATTTGTTCATTTTGGTATAGCACAATCTTCTACCAGAGGTGGCAGTAGAGTTGAAGGGAT\nTTTTGCAGGATTGTTTATGAATGCCTATGGTGCAGGGCAAGTGATGTTACGGTGGGGGGTCTTAGCAAAATCAGTTAAAA\nACATTATGTTAGGACACGCTAGTGTACAAGCAGAAATGGAACAAGTTGTGGAGGTGTATGAGTATGCTCAGAAATTGGGT\nGGAGAAGCAGGATTCTACCATATATTGAACAACCCAAAAGCATCACTATTATCTTTGACTCAATTTCCTCACTTCTCTAG\nTGTAGTATTGGGCAATGCTGCTGGCCTAGGCATAATGGGAGAATACAGAGGTACACCAAGGAATCAAGATTTATATGATG\nCTGCAAAAGCATATGCTGAACAACTCAAAGAAAATGGTGTGATTAACTACAGTGTATTAGACTTGACAGCAGAAGAACTA\nGAGGCTATCAAACATCAGCTTAATCCAAAAGATAATGATGTAGAGCTTTGAGTTAATAAAAAAGTGGGGCAAATAAATCA\nTCATGGAAAAGTTTGCTCCTGAATTCCATGGAGAAGATGCAAACAACAGAGCCACCAAATTCCTAGAATCAATAAAGGGC\nAAATTCACATCACCCAAAGATCCCAAGAAAAAAGATAGTATCATATCTGTCAACTCAATAGATATAGAAGTAACCAAAGA\nAAGCCCTATAACATCAAATTCAACCATTATAAACCCAATAAATGAGACAGATGATACTGTAGGGAACAAGCCCAATTATC\nAAAGAAAGCCTCTAGTAAGTTTCAAAGAAGACCCTACGCCAAGTGATAATCCTTTTTCAAAACTATACAAAGAAACCATA\nGAAACATTTGATAACAATGAAGAAGAATCTAGCTATTCATATGAAGAAATAAATGATCAGACAAACGATAATATAACAGC\nAAGATTAGATAGGATTGATGAGAAATTAAGTGAAATACTAGGAATGCTTCACACATTAGTAGTAGCGAGTGCAGGACCTA\nCATCTGCTCGGGATGGTATAAGAGATGCCATGGTTGGTTTAAGAGAAGAAATGATAGAAAAAATCAGAACTGAAGCATTA\nATGACCAATGACAGACTAGAAGCTATGGCAAGACTCAGGAATGAAGAAAGTGAAAAGATGGCAAAAGACACATCAGATGA\nAGTGTCTCTCAATCCAACATCAGAGAAACTGAACAACCTGTTGGAAGGGAATGATAGTGACAATGATCTATCACTTGAAG\nATTTCTGATTAGCTACCAAACTGTACATCAAAACACAACACCAATAGAAAACCAACAAACAAACCAACTCACCCATCCAA\nCCAAACATCTATCTGCTGATTAGCCGACCAGCCAAAAAACAACCAGCCAATCTAAAACTAACCACCCGGAAAAAATCGAT\nACTATAGTTACAAAAAAAGATGGGGCAAATATGGAAACATACGTGAATAAACTTCACGAGGGCTCCACATACACAGCTGC\nTGTTCAATACAATGTCCTAGAAAAAGACGATGATCCTGCATCACTTACAATATGGGTGCCCATGTTCCAATCATCCATGC\nCAGCAGATCTACTCATAAAAGAACTAGCCAATGTCAATATACTAGTGAAACAAATATCCACACCCAAGGGACCCTCATTA\nAGAGTCATGATAAACTCAAGAAGTGCAGTGCTAGCACAAATGCCCAGCAAATTTACCATATGTGCCAATGTGTCCTTGGA\nTGAAAGAAGCAAGCTGGCATATGATGTAACCACACCCTGTGAAATTAAGGCATGCAGTCTAACATGCCTAAAATCAAAAA\nATATGTTAACTACAGTTAAAGATCTAACTATGAAAACACTCAACCCAACACATGACATCATTGCTTTATGTGAATTTGAA\nAATATAGTAACATCAAAAAAAGTCATAATACCAACATACCTAAGATCTATCAGCGTCAGAAATAAAGATCTGAACACACT\nTGAAAATATAACAACCACTGAATTCAAAAATGCCATTACAAATGCAAAAATCATCCCTTACTCAGGATTACTGTTAGTCA\nTCACAGTGACTGACAACAAAGGAGCATTCAAATACATAAAGCCACAAAGTCAATTCATAGTGGATCTTGGAGCTTACCTA\nGAAAAAGAAAGTATATATTATGTTACAACAAATTGGAAGCACACAGCTACACGATTTGCAATCAAACCCATGGAAGATTA\nACCTTTTTCCTCTACATCAATGAGTAGATTCATACAAACTTTCTAACTACATTCTTCACTTCACAATCATAATCACCAAC\nCCTCTGTGGTTCAATCAATCAAACAAAACTCATCAGGAGTTCCAGATCATCCCAAGTCATTGTTCATCAGATCCAGTACT\nCAAATAAGTTAATAAAAAATCCACATGGGGCAAATAATCATTGAGGGAAATCCAACTAATCACAACATCTGTCAACATAG\nACAAGTCAACACGCTAGATAAAATCAACCAATGGAAAATACATCCATAACTATAGAATTCTCAAGCAAATTCTGGCCTTA\nCTTTACACTAATACACATGATAACAACAATAATCTCTTTGATAATCATAATCTCCATCATGATTGCAATACTAAACAAAC\nTCTGCGAATATAATGTATTCCATAACAAAACCTTTGAGCTACCAAGAGCTCAAGTCAATACATAGCATTCACCAATCTGA\nTAGCTCAAAACAGTAACCTTGCATTTGTAAATGAACTACCCTCACCTCTTCACAAAACCACATCAACATCTCACCATGCA\nAGCCATCATCTATACCATAAAGTAGTTAATTAAAAATAGTCATAACAATGAACTAGGATATTAAGAACAAAAACAACGCT\nGGGGCAAATGCAAACATGTCCAAAACCAAGGACCAACGCACCGCCAAGACACTAGAAAGGACCTGGGACACTCTCAATCA\nTCTATTATTCATATCATCGTGCTTATACAAGTTAAATCTTAAATCTATAGCACAAATCACATTATCTATTTTGGCAATGA\nTAATCTCAACCTCACTTATAATTGCAGCCATCATATTCATAGCCTCGGCAAACCACAAAGTCACACTAACAACTGCAATC\nATACAAGATGCAACGAACCAGATCAAGAACATAACCCCAACATACCTCACCCAGAATCCCCAGCTTGGAATCAGCTTCTC\nCAATCTGTCCGGAACTACATCACAATCCACCACCATACTAGCTTCAACAACACCAAGTGCTGAGTCAACCCCACAATCCA\nCAATAGTCAAGATCAAAAACACAACAACAACCCAAATATTACCTAGCAAACCCACCACAAAACAACGCCAAAATAAACCA\nCAAAACAAACCCAACAATGATTTTCACTTTGAAGTGTTCAATTTTGTACCCTGCAGCATATGCAGCAACAATCCAACCTG\nCTGGGCCATCTGCAAGAGAATACCCAACAAAAAACCTGGAAAGAAAACCACCACCAAGCCCACAAAAAAACCAACCCTCA\nAGACAACCAAAAAAGATCCCAAACCTCAAACCACAAAACCAAAGGAAGTACTCACCACCAAGCCTACAGAAAAGCCAACC\nATCGACACCACCAAAACAAACATCAGAACTACACTGCTCACCTCCAACACCACAGGAAATCCAGAACACACAAGTCAAGA\nGGAAACCCTCCACTCAACCACCTCCGAAGGCTATCTAAGCCCATCACAAGTCTATACAACATCCGAGTACCTATCACAAT\nCTCCATCTTCATCCAACACAACAAAATGATAGTCATTAAAAAGCGTATTGTTGCAAAAAGCCATGACCAAATCAAACAGA\nATCAAAATCAACTCTGGGGCAAATAACAATGGAGTTGCCAATCCTCAAAACAAATGCTATTACCACAATCCTTGCTGCAG\nTCACACTTTGTTTCGCTTCCAGTCAAAACATCACTGAAGAATTTTATCAATCAACATGCAGTGCAGTTAGCAAAGGCTAT\nCTTAGTGCTCTAAGAACTGGTTGGTATACTAGTGTTATAACTATAGAATTAAGTAATATCAAGGAAAATAAGTGTAATGG\nTACAGACGCTAAGGTAAAATTAATAAAACAAGAATTAGATAAATATAAAAATGCTGTAACAGAATTGCAGTTGCTCATGC\nAAAGCACACCAGCAGCCAACAGTCGAGCCAGAAGAGAACTACCAAGATTTATGAATTATACACTCAACAATACCAAAAAC\nACCAATGTAACATTAAGTAAGAAAAGGAAAAGAAGATTTCTTGGATTTTTGTTAGGTGTTGGATCTGCAATCGCCAGTGG\nCATTGCCGTATCCAAGGTCCTGCACCTAGAAGGGGAAGTGAACAAAATCAAAAGTGCTCTACTATCCACAAACAAGGCTG\nTAGTCAGCTTATCTAATGGAGTCAGTGTCTTAACCAGCAAAGTGTTAGACCTCAAAAACTATATAGATAAACAGTTGTTA\nCCTATTGTTAACAAGCAAAGCTGCAGCATATCAAACATTGAAACTGTGATAGAGTTCCAACAAAAGAACAACAGACTACT\nAGAGATTACCAGAGAATTTAGTGTTAATGCAGGTGTAACTACACCTGTAAGCACTTATATGTTAACTAATAGTGAGTTAT\nTATCATTAATCAATGATATGCCTATAACAAATGATCAGAAAAAGTTAATGTCCAGCAATGTTCAAATAGTTAGACAGCAA\nAGTTACTCTATCATGTCAATAATAAAAGAGGAAGTCTTAGCATATGTAGTACAATTACCACTATATGGTGTAATAGATAC\nTCCTTGTTGGAAACTACACACATCCCCTCTATGTACAACCAACACAAAGGAAGGATCCAACATCTGCTTAACAAGAACCG\nACAGAGGATGGTACTGTGACAATGCAGGATCAGTATCCTTTTTTCCACAAGCTGAAACATGTAAAGTTCAATCGAATCGG\nGTATTTTGTGACACAATGAACAGTTTAACATTACCAAGTGAGGTAAATCTCTGCAACATTGACATATTCAACCCCAAATA\nTGATTGCAAAATTATGACTTCAAAAACAGATGTAAGCAGCTCCGTTATCACATCTCTAGGAGCCATTGTGTCATGCTATG\nGCAAAACCAAATGTACAGCATCCAATAAAAATCGTGGGATCATAAAGACATTCTCTAACGGGTGTGATTATGTATCAAAT\nAAGGGGGTGGATACTGTGTCTGTAGGTAATACATTATATTATGTAAATAAGCAAGAAGGCAAAAGTCTCTATGTAAAAGG\nTGAACCAATAATAAATTTCTATGATCCATTAGTGTTCCCCTCTGATGAATTTGATGCATCAATATCTCAAGTCAATGAGA\nAAATTAATCAGAGTCTAGCATTTATCCGTAAATCAGATGAATTATTACATAATGTAAATGCTGGTAAATCCACCACAAAT\nATCATGATAACTACCATAATTATAGTAATTATAGTAATATTGTTAGCATTAATTGCAGTTGGACTGCTTCTATACTGCAA\nGGCCAGAAGCACACCAGTCACATTAAGTAAGGATCAACTGAGTGGTATAAATAATATTGCATTTAGTAACTGAATAAAAA\nTAGCACCTAATCATATTCTTACAATGGTTCGCTATTTAACCATAGATAACCCATCTATCATTGGATTATCCTAAAATTTG\nAACTTCATCACAACTTTCATCTATAAACCATCTCACTTACACTTTTTAAGTAGATTCCTATTTTATAGTTATATAAAACA\nATTGAATACCAGATTAACTTACTATTTGTAAAAATGAGAACTGGGGCAAATATGTCACGAAGGAATCCTTGCAAATTCGA\nAATTCGAGGTCATTGCTTGAATGGTAAAAGGTGTCATTTTAGTCATAATTATTTTGAATGGCCACCCCATGCACTGCTTG\nTAAGACAAAACTTTATGTTAAACAGAATACTTAAGTCTATGGATAAAAGCATAGATACTTTGTCAGAAATAAGTGGAGCT\nGCAGAGTTGGACAGAACAGAAGAGTATGCCCTCGGTGTAGTTGGAGTGCTAGAGAGTTATATAGGATCAATAAATAATAT\nAACTAAACAATCAGCATGTGTTGCCATGAGCAAACTCCTCACTGAACTCAACAGCGATGACATCAAAAAACTAAGGGACA\nATGAAGAGCCAAACTCACCCAAAGTAAGAGTGTACAATACTGTCATATCATATATTGAAAGCAACAGGAAGAACAATAAA\nCAAACTATCCATCTGTTAAAAAGATTGCCAGCAGACGTATTGAAGAAAACCATCAAAAACACATTGGATATCCACAAGAG\nCATAACCATCAATAACCCAAAAGAATCAACTGTTAGTGATACAAACGACCATGCCAAAAATAATGATACTACCTGACAAA\nTATCCTTGTAGTATAAATTCCATACTAATAACAAGTAATTGTAGAGTCACTATGTATAATCAAAAAAACACACTATATAT\nCAATCAAAACAACCAAAATAACCATATATACCCACCGGATCAACCATTCAATGAAATTCATTGGACCTCTCAAGACTTGA\nTTGATGCAACTCAAAATTTTCTACAACATCTAGGTATTACTGATGATATATACACAATATATATATTAGTGTCATAATAC\nTCAATCCTAATACTTACCACATCATCAAATTATTAACTCAAACAATTCAAGCTATGGGACAAAATGGATCCCATTATTAG\nTGGAAATTCTGCTAATGTTTATCTAACTGATAGTTATTTAAAAGGTGTTATTTCTTTCTCAGAATGTAACGCCTTAGGAA\nGTTACATATTCAATGGTCCTTATCTCAAAAATGATTATACCAACTTAATTAGTAGACAAAATCCATTAATAGAACACATA\nAATCTAAAGAAATTAAATATAACACAGTCCTTAATATCTAAGTATCATAAAGGTGAAATAAAAATAGAAGAACCTACTTA\nCTTTCAGTCATTACTTATGACATACAAGAGTATGACCTCGTCAGAACAGACTACTACTACTAATTTACTTAAAAAGATAA\nTAAGAAGAGCTATAGAAATCAGTGATGTCAAAGTCTATGCTATATTGAATAAACTGGGGCTCAAAGAAAAAGACAAGATT\nAAATCCAATAATGGACAAGATGAAGACAACTCAGTTATTACTACCATAATCAAAGATGATATACTTTTAGCTGTCAAGGA\nTAATCAATCTCATCTTAAAGCAGACAAAAATCAATCCACAAAACAAAAAGATACAATCAAAACAACACTTTTGAAGAAGT\nTAATGTGTTCGATGCAACATCCTCCATCATGGTTAATACATTGGTTTAATTTATACACAAAATTAAACAGCATATTAACA\nCAATATCGATCTAGTGAGGTAAAAAACCATGGTTTTATATTGATAGATAATCATACTCTTAGTGGATTCCAATTTATTTT\nGAATCAATATGGTTGTATAGTTTATCATAAGGAACTCAAAAGAATTACTGTGACAACTTATAATCAATTCTTGACATGGA\nAAGATATTAGCCTTAGTAGATTAAATGTTTGTTTGATTACATGGATTAGTAACTGTTTGAACACATTAAACAAAAGCTTA\nGGCTTAAGATGTGGATTCAATAATGTTATCTTGACACAATTATTCCTTTATGGAGATTGTATACTAAAACTATTCCACAA\nTGAGGGGTTCTATATAATAAAAGAGGTAGAGGGATTTATTATGTCTCTAATTTTAAATATAACAGAAGAAGATCAATTCA\nGAAAACGGTTTTATAATAGTATGCTCAACAACATCACAGATGCCGCTAATAAAGCTCAAAAAAATCTGCTATCAAGAGTA\nTGTCATACATTATTAGATAAGACAATATCAGATAATATAATAAATGGCAGATGGATAATTCTATTGAGTAAGTTCCTAAA\nATTAATTAAGCTTGCAGGTGACAATAACCTCAACAATCTGAGTGAATTATATTTTTTGTTCAGAATATTTGGACACCCAA\nTGGTAGATGAAAGACAAGCCATGGATGCTGTTAAAGTTAATTGCAACGAGACCAAATTTTACTTGTTAAGTAGTTTGAGT\nATGTTAAGAGGAGCTTTTATATATAGAATTATAAAAGGGTTTGTAAATAATTACAACAGATGGCCTACTTTAAGAAATGC\nCATTGTTTTACCCTTAAGATGGTTAACTTACTATAAACTAAACACTTATCCTTCCTTGTTGGAACTTACAGAAAGAGATT\nTGATTGTTCTATCAGGACTACGTTTCTATCGAGAGTTTCGGTTGCCTAAAAAAGTGGATCTTGAAATGATCATAAATGAT\nAAGGCTATATCACCTCCTAAAAATTTAATATGGACTAGTTTCCCTAGAAATTATATGCCGTCACACATACAAAATTATAT\nAGAACATGAAAAATTAAAATTCTCTGATAGTGATAAATCAAGAAGAGTATTAGAGTATTATTTAAGAGATAACAAATTCA\nATGAATGTGATTTATACAACTGTGTAGTTAATCAAAGTTATCTTAACAACCCGAATCATGTGGTATCATTGACAGGCAAA\nGAAAGAGAACTCAGTGTAGGTAGAATGTTTGCAATGCAACCAGGAATGTTCAGACAAGTTCAAATATTAGCAGAGAAAAT\nGATAGCTGAAAACATATTACAATTTTTCCCTGAAAGTCTTACAAGATATGGTGATCTAGAACTACAGAAAATATTAGAAT\nTGAAAGCAGGAATAAGTAACAAATCAAATCGTTACAATGATAATTACAACAATTACATTAGTAAGTGCTCTATCATCACA\nGATCTCAGCAAATTCAATCAAGCATTTCGATATGAAACATCATGTATTTGTAGTGATGTACTGGATGAACTGCATGGTGT\nACAATCTCTATTTTCCTGGTTACATTTAACTATTCCTCATGTCACAATAATATGCACATATAGGCATGCACCCCCCTATA\nTAAAGGATCATATTGTAGATCTTAACAATGTAGATGAGCAAAGTGGATTATATAGATATCATATGGGTGGTATCGAAGGG\nTGGTGTCAAAAACTATGGACCATAGAAGCTATATCACTATTAGATCTAATATCTCTCAAAGGGAAATTCTCAATTACTGC\nTTTAATTAATGGTGACAATCAATCAATAGATATAAGTAAACCAGTCAGACTCATGGAAGGTCAAACTCATGCTCAAGCAG\nATTATTTGCTAGCATTAAATAGTCTCAAATTACTGTATAAAGAGTATGCAGGAATAGGCCACAAATTAAAAGGAACTGAG\nACTTATATATCGAGAGATATGCAATTTATGAGTAAAACGATCCAACATAACGGTGTATATTACCCAGCTAGTATAAAGAA\nAGTCCTAAGAGTGGGACCGTGGATAAACACTATACTTGATGACTTCAAAGTGAGTCTAGAATCTATAGGTAGTTTGACAC\nAAGAATTAGAATATAGAGGTGAAAGTCTATTATGCAGTTTAATATTTAGAAATGTATGGTTATATAATCAAATTGCATTA\nCAACTTAAAAATCATGCATTATGTAACAACAAATTATATTTGGATATATTAAAAGTTCTAAAACACTTAAAAACCTTTTT\nTAATCTTGATAACATTGATACAGCATTAACATTGTATATGAATTTGCCCATGTTATTTGGTGGTGGTGATCCCAACTTGT\nTATATCGAAGTTTCTATAGAAGAACTCCTGATTTCCTCACAGAGGCTATAGTTCACTCTGTGTTCATACTTAGTTATTAT\nACAAACCATGATTTAAAAGATAAACTTCAAGATCTGTCAGATGATAGATTGAATAAGTTCTTAACATGCATAATCACGTT\nTGACAAAAACCCCAATGCTGAATTCGTTACATTGATGAGAGATCCTCAAGCTTTAGGATCTGAGAGACAAGCTAAAATTA\nCTAGCGAAATCAATAGACTGGCAGTTACCGAGGTTCTGAGCACAGCTCCAAACAAAATATTTTCCAAAAGTGCACAACAC\nTATACCACTACAGAGATAGATCTTAATGATATTATGCAAAATATAGAACCTACATATCCTCACGGGCTAAGAGTTGTTTA\nTGAAAGTTTACCCTTTTATAAAGCAGAGAAAATAGTAAATCTTATATCCGGTACAAAATCTATAACTAACATACTGGAAA\nAGACTTCTGCCATAGACTTAACAGATATTGATAGAGCCACTGAGATGATGAGGAAAAACATAACTTTGCTTATAAGGATA\nTTACCATTAGATTGTAACAGAGATAAAAGAGAAATATTGAGTATGGAAAACCTAAGTATTACTGAATTAAGCAAATACGT\nTAGAGAAAGATCTTGGTCTTTATCCAATATAGTTGGTGTTACATCACCCAGTATCATGTATACAATGGACATAAAATATA\nCAACAAGCACTATAGCTAGTGGCATAATCATAGAGAAATATAATGTCAACAGTTTAACACGTGGTGAGAGAGGACCCACT\nAAACCATGGGTTGGTTCATCTACACAAGAGAAAAAGACAATGCCAGTTTATAATAGACAAGTTTTAACCAAAAAACAGAG\nAGATCAAATAGATCTATTAGCAAAATTGGATTGGGTGTATGCATCTATAGATAACAAGGATGAATTTATGGAGGAACTTA\nGCATAGGAACTCTTGGGTTAACATATGAGAAGGCCAAAAAATTATTCCCACAATATTTAAGTGTTAACTATTTGCATCGT\nCTTACAGTCAGTAGTAGACCATGTGAATTCCCTGCATCTATACCAGCTTATAGAACTACAAATTATCACTTTGATACTAG\nCCCTATTAATCGCATACTAACAGAAAAGTATGGTGATGAAGATATTGATATAGTATTCCAAAACTGTATAAGCTTTGGCC\nTTAGCTTAATGTCAGTAGTAGAACAATTTACTAATGTATGTCCTAACAGAATTATTCTCATACCCAAGCTTAATGAGATA\nCATTTGATGAAACCTCCCATATTCACAGGTGATGTTGATATTCACAAGTTAAAACAAGTGATACAAAAACAACATATGTT\nTTTACCAGACAAAATAAGTTTGACTCAATATGTGGAATTATTCTTAAGTAATAAAACACTCAAATCTGGATCTAATGTTA\nATTCTAATTTAATATTGGCGCATAAGATATCTGACTATTTTCATAATACTTACATTTTAAGTACTAATTTAGCTGGACAT\nTGGATTCTTATTATACAACTTATGAAAGATTCTAAGGGTATTTTTGAAAAAGATTGGGGAGAGGGATATATAACTGATCA\nTATGTTCATTAATTTGAAAGTTTTCTTCAATGCTTATAAGACATATCTCTTGTGTTTTCATAAAGGTTACGGCAGAGCAA\nAGCTGGAGTGTGATATGAATACTTCAGATCTCCTATGTGTATTGGAATTAATAGACAGTAGTTATTGGAAGTCTATGTCT\nAAGGTGTTTTTAGAACAAAAAGTTATCAAATACATTCTTAGCCAGGATGCAAGTTTACATAGAGTAAAAGGATGTCATAG\nCTTCAAACTATGGTTTCTTAAACGTCTTAATGTAGCAGAATTCACAGTTTGCCCTTGGGTTGTTAACATAGATTATCATC\nCAACACATATGAAAGCAATATTAACTTATATTGATCTTGTTAGAATGGGATTGATAAATATAGATAGAATATACATTAAA\nAATAAACACAAGTTCAATGATGAGTTTTATACTTCTAATCTGTTTTACATTAATTATAACTTCTCAGATAATACTCATCT\nATTAACTAAACATATAAGGATTGCTAATTCCGAATTAGAAAGTAATTACAACAAATTATATCATCCCACACCAGAAACCC\nTAGAAAATATACTAACCAATCCGGTTAAAAGTAATGAAAAAAAGACACTGAGTGACTATTGTATAGGTAAAAATGTTGAC\nTCAATAATGTTACCATCGTTATCTAATAAGAAGCTTATTAAATCGTCTACAATGATTAGAACCAATTACAGCAGACAAGA\nTTTGTATAATTTATTTCCTACGGTTGTGATTGATAAAATTATAGATCATTCAGGTAATACAGCCAAATCTAACCAACTTT\nACACTACTACTTCTCATCAAATATCCTTAGTGCACAATAGCACATCACTTTATTGCATGCTTCCTTGGCATCATATTAAT\nAGATTCAATTTTGTATTTAGTTCTACAGGTTGTAAAATTAGTATAGAGTATATTTTAAAAGATCTTAAAATTAAGGATCC\nTAATTGTATAGCATTCATAGGTGAAGGAGCAGGGAATTTATTATTGCGTACAGTAGTGGAACTTCATCCTGATATAAGAT\nATATTTACAGAAGTCTGAAAGATTGCAATGATCATAGTTTACCAATTGAGTTTTTAAGGCTGTACAATGGGCATATCAAC\nATTGATTATGGTGAAAATTTGACCATTCCTGCTACAGATGCAACCAACAACATTCATTGGTCTTATTTACATATAAAGTT\nTGCTGAACCTATCAGTCTTTTTGTCTGTGATGCTGAATTGCCTGTAACCGTCAACTGGAGTAAGATTATAATAGAGTGGA\nGCAAGCATGTAAGAAAATGCAAGTACTGTTCTTCAGTTAATAAATGTACATTAATAGTAAAATATCATGCTCAAGATGAT\nATCGATTTCAAATTAGACAACATAACTATATTAAAAACTTATGTATGCTTAGGCAGTAAGTTAAAGGGATCTGAAGTTTA\nCTTAGTCCTTACAATAGGTCCTGCAAATGTGTTCCCAGTATTTAATGTAGTACAAAATGCTAAATTGATACTATCAAGAA\nCCAAAAATTTCATCATGCCTAAAAAAGCTGATAAAGAGTCTATTGATGCAAATATTAAGAGTTTGATACCCTTTCTTTGT\nTACCCTATAACAAAAAAAGGAATTAATACTGCATTGTCTAAATTAAAGAGTGTTGTTAGTGGAGATATACTATCATATTC\nTATAGCTGGACGTAATGAAGTTTTCAGCAATAAACTTATAAATCATAAGCATATGAACATCTTAAAGTGGTTCAATCATG\nTTTTAAATTTCAGATCAACAGAATTAAACTATAATCATTTATATATGGTAGAATCTACTTATCCTCATCTAAGTGAATTG\nTTAAACAGCTTGACAACCAATGAACTTAAAAAACTGATCAAAATCACAGGTAGTTTGTTATACAACTTTTATAATGAATA\nATGAGCAAAAATCTTATAACAAAAATAGCTACACACTAACATTGTATTCAATTATAGTTATTTAAAATTAATAATTATAT\nAATTTTTTTAATAACTTCTAGTGAACTAATCCTAAAATTATCATTTTGATCTAGGAAGAATAAGTTTAAATCCAAATCTA\nATTGGTTTATATGTATATTAACTAAA"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Human respiratory syncytial virus A"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Human orthopneumovirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "RSV-A/EMC18",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "011V-01967",
-      "search:title": "Human respiratory syncytial virus",
-      "search:description": "hRSV type A",
-      "search:taxonLabel": "Human orthopneumovirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Human",
-      "search:collectionName": "ERASMUS-MC",
-      "search:countryOfCollection": "Netherlands (the)",
-      "search:providerName": "ERASMUS-MC",
-      "search:pathogenName": "Human respiratory syncytial virus A"
-    },
-    {
-      "@type": "EVORAO:Virus",
-      "EVORAO:provider": {
-        "@type": "EVORAO:Provider",
-        "foaf:name": "ERASMUS-MC"
-      },
-      "EVORAO:refSku": "011V-01971",
-      "@id": "urn:evorao:EVA:ERASMUS-MC:011V-01971",
-      "EVORAO:accessPointUrl": "https://www.european-virus-archive.com/virus/human-respiratory-sysncytial-virus-3",
-      "dcterms:issued": "2016-10-04T10:07:23+02:00",
-      "dcterms:modified": "2023-12-13T13:02:06+01:00",
-      "dcterms:title": "Human respiratory sysncytial virus ",
-      "dcterms:description": "hRSV type A",
-      "EVORAO:unitDefinition": "500 µL culture supernatant",
-      "EVORAO:category": {
-        "@type": "EVORAO:ProductCategory",
-        "dcterms:title": "virus"
-      },
-      "EVORAO:additionalCategory": [
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "antigen"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "diagnostic reagent"
-        },
-        {
-          "@type": "EVORAO:ProductCategory",
-          "dcterms:title": "cultivable virus"
-        }
-      ],
-      "EVORAO:unitCost": 500,
-      "EVORAO:unitCostCurrency": "EUR",
-      "EVORAO:availability": "In stock",
-      "EVORAO:biologicalMaterialOrigin": {
-        "@type": "EVORAO:BiologicalMaterialOrigin",
-        "dcterms:description": "Natural origin",
-        "EVORAO:biologicalPartOrigin": {
-          "@type": "EVORAO:NaturalPartOrigin",
-          "EVORAO:collectionDate": "2016-10-04",
-          "EVORAO:collectedBeforeDate": true,
-          "EVORAO:countryOfCollection": {
-            "@type": "EVORAO:Country",
-            "dcterms:title": "Netherlands (the)"
-          }
-        },
-        "EVORAO:recombinantMaterial": false,
-        "EVORAO:biologicalSourceType": true
-      },
-      "EVORAO:biosafetyRestrictions": "BSL2",
-      "EVORAO:canBeUsedToProduceGmo": false,
-      "EVORAO:iataClassification": "Category B, UN3373",
-      "EVORAO:infectivity": "Infectivity tested and quantified",
-      "EVORAO:infectivityTest": "virus culture / PCR",
-      "EVORAO:mycoplasmicContent": "Mycoplasma free",
-      "skos:note": "RSV type B PCR positive with ct value of 36,2",
-      "EVORAO:passage": 3,
-      "EVORAO:qualityGrading": "Silver",
-      "EVORAO:productPicture": {
-        "@type": "EVORAO:Image",
-        "EVORAO:contentUrl": "https://cdn.european-virus-archive.comhttps://cdn.european-virus-archive.com/sites/default/files/default_images/VirusProduct_381_0.jpg"
-      },
-      "EVORAO:riskGroup": {
-        "@type": "EVORAO:RiskGroup",
-        "dcterms:title": "RG2"
-      },
-      "EVORAO:productionCellLine": {
-        "@type": "EVORAO:ProductionCellLine",
-        "dcterms:title": "Hep-2 cells"
-      },
-      "EVORAO:genomeSequencing": "Partial sequence",
-      "EVORAO:shippingConditions": "Dry ice",
-      "EVORAO:storageConditions": "Viral Storage Medium -80C",
-      "EVORAO:titer": "1.43e5 PFU",
-      "EVORAO:cultivability": "Cultivable virus",
-      "EVORAO:clinicalInformation": "nasal wash",
-      "EVORAO:collection": {
-        "@type": "EVORAO:Collection",
-        "dcterms:title": "ERASMUS-MC"
-      },
-      "EVORAO:isolationHost": {
-        "@type": "EVORAO:IsolationHost",
-        "dcterms:title": "Human"
-      },
-      "EVORAO:isolationTechnique": "virus culture on HEp-2 cells",
-      "dcat:keyword": [
-        "Cultivable virus",
-        "Antigen",
-        "Diagnostic reagent",
-        "Virus",
-        "ERASMUS-MC",
-        "Category B",
-        "UN3373",
-        "Hep-2 cells",
-        "hRSV",
-        "Human",
-        "Human respiratory syncytial virus B",
-        "Human virus",
-        "Netherlands (the)",
-        "respiratory sysncytial virus",
-        "RG2",
-        "RSV",
-        "Dry ice",
-        "Human orthopneumovirus"
-      ],
-      "dcterms:publisher": {
-        "@type": "EVORAO:ResearchInfrastructure",
-        "foaf:name": "European Virus Archive",
-        "EVORAO:alternateName": "EVA",
-        "EVORAO:homepage": "https://www.european-virus-archive.com",
-        "EVORAO:rorId": "https://ror.org/05qrk8753"
-      },
-      "search:category": "virus",
-      "search:additionalCategory": [
-        "antigen",
-        "diagnostic reagent",
-        "cultivable virus"
-      ],
-      "search:collectionDate": "2016-10-04",
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceFasta": ">RSV-A EMC_67 011V-01971\nGGGGCAAATAAGAATTTGATAAGTACCACTTAAATTTAACTCCTTTGGTTAGAGATGGGCAGCAACTCATTGAGTATGAT\nAAAAGTTAGATTGCAAAATCTGTTTGACAATGATGAAGTAGCATTGTTAAAAATAACATGCTATACTGACAAATTAATAC\nAGTTAACTAATGCTTTGGCTAAGGCAGTTATACATACAATCAAATTGAATGGCATTGTATTTGTGCATGTTATTACAAGT\nAGTGATATTTGCCCTAATAATAATATTGTAGTGAAATCCAATTTCACAACAATGCCAGTATTACAAAATGGAGGTTATAT\nATGGGAAATGATGGAATTAACACACTGCTCTCAACCTAATGGCCTAATAGATGACAATTGTGAAATTAAATTCTCCAAAA\nAACTAAGTGATTCAACAATGACCAATTATATGAATCAATTATCTGAATTACTTGGATTTGACCTCAATCCATAAATCATA\nATAAATATCAACTAGCAAATCAATGTCACTAACACCATTAGTTAATATAAAACTTGACAGAAGATAAAAATGGGGCAAAT\nAAATCAATTCAACCGACCCAACCATGGACACAACACACAATGATACCACACCACAAAGACTGATGATCACAGACATGAGA\nCCATTATCACTTGAGACTATAATAACATCTCTAACCAGAGATATCATAACACATAAATTTATATACTTGATAAATCATGA\nATGCATAGTGAGAAAACTTGATGAAAGACAGGCCACATTTACATTTCTGGTCAACTATGAAATGAAACTATTGCACAAAG\nTGGGAAGCACTAAATATAAAAAATATACTGAATACAACACAAAATATGGCACTTTCCCTATGCCAATATTTATCAATCAT\nGATGGGTTCTTAGAATGCATTGGCATTAAGCCTACCAAGCACACACCCATAATATACAAGTATGATCTCAATCCATGAAT\nATCAAAACAAGATTCAAACAATCCGAAATAACAACTTTATGCATAATCACACTCCATAGTCCAAATGGAGCCTGAAAATT\nATAGTTATTTAAAATTAAGGAGAGACATAAGATGAAAGATGGGGCAAATACAAAAATGGCTCTTAGCAAAGTCAAGTTGA\nATGATACACTCAACAAAGATCAACTTCTATCATCCAGCAAATATACCATCCAACGGAGCACAGGAGACAGCATTGACACT\nCCTAATTATGATGTGCAGAAACACATTAATAAGTTATGTGGCATGTTATTAATCACAGAAGATGCTAATCATAAATTCAC\nTGGGTTAATAGGTATGTTATATGCTATGTCTAGATTAGGAAGAGAAGACACCATAAAAATACTCAAAGATGCGGGATATC\nATGTTAAGGCAAATGGAGTGGATGTAACAACACATCGTCAAGACATTAATGGGAAAGAAATGAAATTTGAAGTGTTAACA\nTTAGCAAGCTTAACAACTGAAATTCAAATCAACATTGAGATAGAATCTAGAAAATCCTACAAAAAAATGCTAAAAGAAAT\nGGGAGAGGTGGCTCCAGAATACAGGCATGACTCTCCTGATTGTGGGATGATAATATTATGTATAGCAGCATTAGTAATAA\nCCAAATTAGCAGCAGGAGATAGATCTGGTCTTACAGCTGTGATTAGGAGAGCTAATAATGTCCTAAAAAATGAAATGAAA\nCGTTATAAAGGTTTATTACCCAAGGATATAGCCAACAGCTTCTATGAAGTGTTTGAAAAATATCCTCACTTTATAGATGT\nTTTTGTTCATTTTGGTATAGCACAATCTTCTACCAGAGGTGGCAGTAGAGTTGAAGGGATTTTTGCAGGATTGTTTATGA\nATGCCTATGGTGCAGGGCAAGTGATGTTACGGTGGGGGGTCTTAGCAAAATCAGTTAAAAACATTATGTTAGGACACGCT\nAGTGTACAAGCAGAAATGGAACAAGTTGTGGAGGTGTATGAGTATGCTCAGAAATTGGGTGGAGAAGCAGGATTCTACCA\nTATATTGAACAACCCAAAAGCATCACTATTATCTTTGACCCAATTTCCTCACTTCTCTAGTGTAGTATTGGGCAATGCTG\nCTGGCCTAGGCATAATGGGAGAATACAGAGGTACACCAAGGAATCAAGATTTATATGATGCTGCAAAAGCATATGCTGAA\nCAACTCAAAGAAAATGGTGTGATTAACTACAGTGTATTAGACTTGACAGCAGAAGAACTAGAGGCTATCAAACATCAGCT\nTAATCCAAAAGATAATGATGTAGAGCTTTGAGTTAATAAAAAAGTGGGGCAAATAAATCATCATGGAAAAGTTTGCTCCT\nGAATTCCATGGAGAAGATGCAAACAACAGAGCCACCAAATTCCTAGAATCAATAAAGGGCAAATTCACATCACCCAAAGA\nTCCCAAGAAAAAAGATAGTATCATATCTGTCAACTCAATAGATATAGAAGTAACCAAAGAAAGCCCTATAACATCAAATT\nCAACCATTATAAACCCAATAAATGAGACAGATGATACTGTAGGGAACAAGCCCAATTATCAAAGAAAGCCTCTAGTAAGT\nTTCAAAGAAGACCCTACGCCAAGTGATAATCCTTTTTCAAAACTATACAAAGAAACCATAGAAACATTTGATAACAATGA\nAGAAGAATCTAGCTATTCATATGAAGAAATAAATGATCAGACAAACGATAATATAACAGCAAGATTAGATAGGATTGATG\nAGAAATTAAGTGAAATACTAGGAATGCTTCACACATTAGTAGTAGCGAGTGCAGGACCTACATCTGCTCGGGATGGTATA\nAGAGATGCCATGGTTGGTTTAAGAGAAGAAATGATAGAAAAAATCAGAACTGAAGCATTAATGACCAATGACAGACTAGA\nAGCTATGGCAAGACTCAGGAATGAGGAAAGTGAAAAGATGGCAAAAGACACATCAGATGAAGTGTCTCTCAATCCAACAT\nCAGAGAAACTGAACAACCTGTTGGAAGGGAATGATAGTGACAATGATCTATCACTTGAAGATTTCTGATTAGCTACCAAA\nCTGTACATCAAAACACAACACCAATAGAAAACCAACAAACAAACCAACTCACCCATCCAACCAAACATCTATCTGCCGAT\nTAGCCAACCAGCCAAAAAACAACCAGCCAATCTAAAACTAGCCACCCGGAAAAAATCGATACTATAGTTACAAAAAAAGG\nATGGGGCAAATATGGAAACATACGTGAACAAACTTCACGAGGGCTCCACATACACAGCTGCTGTTCAATACAATGTCCTA\nGAAAAAGACGATGATCCTGCATCACTTACAATATGGGTGCCCATGTTCCAATCATCCATGCCAGCAGATCTACTCATAAA\nAGAACTAGCCAATGTCAATATACTAGTGAAACAAATATCCACACCCAAAGGACCCTCATTAAGAGTCATGATAAACTCAA\nGAAGTGCAGTGCTAGCACAAATGCCCAGCAAATTTACCATATGTGCCAATGTGTCCTTGGATGAAAGAAGCAAGCTGGCA\nTATGATGTAACCACACCCTGTGAAATTAAGGCATGCAGTCTAACATGCCTAAAATCAAAAAATATGTTAACTACAGTTAA\nAGATCTCACTATGAAAACACTCAACCCAACACATGACATCATTGCTTTATGTGAATTTGAAAATATAGTAACATCAAAAA\nAAGTCATAATACCAACATACCTAAGATCTATCAGCGTCAGAAATAAAGATCTGAACACACTTGAAAATATAACAACCACT\nGAATTCAAAAATGCCATTACAAATGCAAAAATCATCCCTTACTCAGGATTACTGTTAGTCATCACAGTGACTGACAACAA\nAGGAGCATTCAAATACATAAAGCCACAAAGTCAATTCATAGTAGATCTTGGAGCTTACCTAGAAAAAGAAAGTATATATT\nATGTTACAACAAATTGGAAGCACACAGCTACACGATTTGCAATCAAACCCATGGAAGATTAACCTTTTTCCTCTACATCA\nATGAGTAGATTAATACAAACTTTCTAACTACATTCTTCACTTCACAATCATAATCACCAACCCTCTGTGGTTCAGTCAAT\nCAAACAAAACTCATCAGGAGTTCCAGATCATCCCAAGTCATTGTTCATCAGATCCAGTACTCAAATAAGTTAATAAAAAA\nTCCACATGGGGCAAATAATCATTGAGGGAAATCCAACTAATCACAACATCTGTCAACATAGACAAGTCAACACGCTAGAT\nAAAATCAACCAATGGAAAATACATCCATAACTATAGAATTCTCAAGCAAATTCTGGCCTTACTTTACACTAATACACATG\nATAACAACAATAATCTCTTTGATAATCATAATCTCCATCATGATTGCAATACTAAACAAACTCTGCGAATATAATGTATT\nCCATAACAAAACCTTTGAGCTACCAAGAGCCCGAGTCAATACATAGCATTCACCAATCTGATAGCTCAAAACAGTAACCT\nTGCATTTGTAAGTGAACTACCCTCACCTCTTCACAAAACCACATCAACATCTCACCATGCAAGCCATCATCTATACCATA\nAAGTAGTTAATTAAAAATAGTCATAACAATGAACTAGGATATTAAGACCAAAAACAACGCTGGGGCAAATGCAAACATGT\nCCAAAACCAAGGACCAACGCACCGCCAAGACACTAGAAAGGACCTGGGACACTCTCAATCATCTATTATTCATATCATCG\nTGCTTATACAAGTTAAATCTTAAATCTATAGCACAAATCACATTATCTATTTTGGCAATGATAATCTCAACCTCACTTAT\nAATTGCAGCCATCATATTCATAGCCTCGGCAAACCACAAAGTCACACTAACAACTGCAATCATACAAGATGCAACGAACC\nAGATCAAGAACACAACCCCAACATACCTTACCCAGAATCCCCAGCTTGGAATCAGCTTCTCCAATCTGTCCGGAACTACA\nTCACAATCCACTACCATACTAGCTTCAACAACACCAAGTGCTGAGTCAACCCCACAATCCACAACAGTCAAGATCAAAAA\nCACAACAACAACCCAAATACAACCTAGCAAACCCACCACAAAACAACGCCAAAATAAACCACAAAACAAACCCAACAATG\nATTTTCACTTTGAAGTGTTCAATTTTGTACCCTGCAGCATATGCAGCAACAATCCAACCTGCTGGGCCATCTGCAAGAGA\nATACCAAACAAAAAACCTGGAAAGAAAACCACCACCAAGCCCACAAAAAAACCAACCATCAAGACAACCAAAAAAAGATC\nCCAAACCTCAAACCACAAAACCAAAGGAAGTACTCACCACCAAGCCCACAGAAAAGCCAACCATCGACACCACCAAAACA\nAACATCAGAACTACACTGCTCACCTCCAACACCACAGGAAATCCAGAACACACAAGTCAAGAGGAAACCCTCCACTCAAC\nCACCTCCGAAGGCAATCTAAGCCCATCACAAGTCTATACAACATCCGAGTACCTATCACAATCTCCATCTTCATCCAACA\nCAACAAAATGATAGTCATTAAAAAGCGTATTATTGCAAAAAGCCATGACCAAATCAAACAGAATCAAAATCAACTCTGGG\nGCAAATAACAATGGAGTTGCCAATCCTCAAAACAAATGCTATTACCACAATCCTTGCTGCAGTCACACTCTGTTTCGCTT\nCCAGTCAAAACATCACTGAAGAATTTTATCAATCAACATGCAGTGCAGTTAGCAAAGGCTATCTTAGTGCTCTAAGAACT\nGGTTGGTATACTAGTGTTATAACTATAGAATTAAGTAATATCAAGGAAAATAAGTGTAATGGTACAGACGCTAAGGTAAA\nATTAATAAAACAAGAATTAGATAAATATAAAAATGCTGTAACAGAATTGCAGTTGCTCATGCAAAGCACACCAGCAGCCA\nACAGTCGAGCCAGAAGAGAACTACCAAGATTTATGAATTATACACTCAACAATACCAAAAACACCAATGTAACATTAAGC\nAAGAAAAGGAAAAGAAGATTTCTTGGATTTTTGTTAGGTGTTGGATCTGCAATCGCCAGTGGCATTGCCGTATCCAAGGT\nCCTGCACCTAGAAGGGGAAGTGAACAAAATCAAAAGTGCTCTACTATCCACAAACAAGGCTGTAGTCAGCTTATCTAATG\nGAGTCAGTGTCTTAACCAGCAAAGTGTTAGACCTCAAAAACTATATAGATAAACAGTTGTTACCCATTGTTAACAAGCAA\nAGCTGCAGCATATCAAACATTGAAACTGTGATAGAGTTCCAACAAAAGAACAACAGACTACTAGAGATTACCAGAGAATT\nTAGTGTTAATGCAGGTGTAACCACACCTGTAAGCACTTATATGTTAACTAATAGTGAGTTATTATCATTAATCAATGATA\nTGCCTATAACAAATGATCAGAAAAAGTTAATGTCCAGCAATGTTCAAATAGTTAGACAGCAAAGTTACTCTATCATGTCA\nATAATAAAAGAGGAAGTCTTAGCATATGTAGTACAATTACCACTATATGGTGTAATAGATACTCCTTGTTGGAAACTACA\nCACATCCCCTCTATGTACAACCAACACAAAGGAAGGATCCAACATCTGCTTAACAAGAACCGATAGAGGATGGTACTGCG\nACAATGCAGGATCAGTATCCTTTTTCCCACAAGCTGAAACATGTAAAGTTCAATCGAATCGGGTATTTTGTGACACAATG\nAACAGTTTAACATTACCAAGTGAGGTAAATCTCTGCAACATTGACATATTCAACCCCAAATATGATTGCAAAATTATGAC\nATCAAAAACAGATGTAAGCAGCTCCGTTATCACATCTCTAGGAGCCATTGTGTCATGCTATGGAAAAACCAAATGTACAG\nCATCCAATAAAAATCGTGGGATCATAAAGACATTCTCTAACGGGTGTGATTATGTATCAAATAAGGGGGTGGATACTGTG\nTCTGTAGGTAATACATTATATTATGTAAATAAGCAAGAAGGCAAAAGTCTCTATGTAAAAGGTGAACCAATAATAAATTT\nCTATGATCCATTAGTGTTCCCCTCTGATGAATTTGATGCATCAATATCTCAAGTCAATGAGAAAATTAATCAGAGTCTAG\nCATTTATCCGTAAATCAGATGAATTATTACATAATGTAAATGCTGGTAAATCCACCACAAATATCATGATAACTACTATA\nATTATAGTAATTATAGTAATATTGTTAGCATTAATTGCAGTTGGACTGCTTCTATACTGCAAGGCCAGAAGCACACCAGT\nCACATTAAGTAAGGATCAACTGAGTGGTATAAATAATATTGCATTTAGTAACTGAATAAAAATAGCACCTAATCATATTC\nTTACAATGGTTCACTATTTGACCATAGATAACCCATCTATCATTGGATTATCCTAAAATTTGAACTTCATCACAACTTTC\nATCTATAAACCATCTCACTTACACTATTTAAGTAGATTCCTATTTTATAGTTATATAAAACAATTGAATACCAAATTAAC\nTTACTATTTGTAAAAATGAGAACTGGGGCAAATATGTCACGAAGGAATCCTTGCAAATTTGAAATTCGAGGTCATTGCTT\nGAATGGTAAAAGGTGTCATTTTAGTCATAATTATTTTGAATGGCCACCCCATGCACTGCTTGTAAGACAAAACTTTATGT\nTAAACAGAATACTTAAGTCTATGGATAAAAGCATAGATACTTTGTCAGAAATAAGTGGAGCTGCAGAGTTGGACAGAACA\nGAAGAGTATGCCCTCGGTGTAGTTGGAGTGCTAGAGAGTTATATAGGATCAATAAATAATATAACTAAACAATCAGCATG\nTGTTGCCATGAGCAAACTCCTCACTGAACTCAACAGCGATGACATCAAAAAACTAAGGGACCATGAAGAGCCAAACTCAC\nCCAAAGTAAGAGTGTACAATACTGTCATATCATATATTGAAAGCAACAGGAAGAACAATAAACAAACTATCCATCTGTTA\nAAAAGATTGCCAGCAGACGTATTGAAGAAAACCATCAAAAACACATTGGATATCCACAAGAGCATAACCATCAATAACCC\nAAAAGAATCAACTGTTAGTGATACGAACGACCATGCCAAAAATAATGATACTACCTGACAAATATCCTTGTAGTATAAAT\nTCCATACTAATAACAAGTAATTGTAGAGTCACTATGTATAATCAAAAAAACACACTATATATCAATCAAAACAACCAAAA\nTAACCATATATACCCACCGGATCAACCATTCAATGAAATCCATTGGACCTCTCAAGACTTGATTGATGCAACTCAAAATT\nTTCTACAACATCTAGGTATTACTGATGATATATACACAATATATATATTAGTGTCATAATACTCAATCCTAATACTTACC\nACATCATCAAATTATTAACTCAAACAATTCAAGCTATGGGACAAAATGGATCCCATTATTAGTGGAAATTCTGCTAATGT\nTTATCTAACTGATAGTTATTTAAAAGGTGTTATTTCTTTCTCAGAATGTAACGCCTTAGGAAGTTACATATTCAATGGTC\nCTTATCTCAAAAATGATTATACCAACTTAATTAGTAGACAAAATCCATTAATAGAACACATAAATCTAAAGAAACTAAAT\nATAACACAGTCCTTANNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN\nNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNTACTAATTTACTTAAAAAGATAATAAGGAGAGCTATAGAAA\nTCAGTGATGTCAAAGTCTATGCTATATTGAATAAACTGGGGCTCAAAGAAAAAGACAAGATTAAATCCAATAATGGACAA\nGATGAAGACAACTCAGTTATTACTACCATAATCAAAGATGATATACTTTTAGCTGTCAAGGATAATCAATCTCATCTTAA\nAGCAGACAAAAATCAATCCACAAAACAAAAAGATACAATCAAAACAACACTTTTGAAGAAATTAATGTGTTCGATGCAAC\nATCCTCCATCATGGTTAATACATTGGTTTAATTTATACACAAAATTAAACAGCATATTAACACAGTATCGATCTAGTGAG\nGTGAAAAACCATGGTTTTATATTGATAGATAATCATACTCTTAGTGGATTCCAATTTATTTTGAATCAATATGGTTGTAT\nAGTTTATCATAAGGAACTCAAAAGAATTACTGTGACAACTTATAATCAATTCTTGACATGGAAAGATATTAGCCTTAGTA\nGATTAAATGTTTGTTTGATTACATGGATTAGTAACTGTTTGAACACATTAAACAAAAGCTTAGGCTTAAGATGTGGATTC\nAATAATGTTATCTTGACACAATTATTCCTTTATGGAGATTGTATACTAAAACTATTCCACAATGAGGGGTTCTACATAAT\nAAAAGAGGTAGAGGGATTTATTATGTCTCTAATTTTAAATATAACAGAAGAAGATCAATTCAGAAAACGGTTTTATAATA\nGTATGCTCAACAACATCACAGATGCCGCTAATAAAGCTCAGAAAAATCTGCTATCAAGAGTATGTCATACATTATTAGAT\nAAGACAATATCAGATAATATAATAAATGGCAGATGGATAATTCTATTGAGTAAGTTCCTTAAATTAATTAAGCTTGCAGG\nTGACAATAACCTCAACAATCTGAGTGAATTATATTTTTTGTTCAGAATATTTGGACACCCAATGGTAGATGAAAGACAAG\nCCATGGATGCTGTTAAAGTTAATTGCAACGAGACCAAATTTTACTTGTTAAGTAGTTTGAGTATGTTAAGAGGAGCTTTT\nATATATAGAATTATAAAAGGGTTTGTAAATAATTACAACAGATGGCCTACTTTAAGAAATGCCATTGTTTTACCCTTAAG\nATGGTTAACTTACTATAAACTAAACACTTATCCTTCCTTGTTGGAACTTACAGAAAGAGATTTGATTGTTCTATCAGGAC\nTACGTTTCTATCGAGAGTTTCGGTTGCCTAAAAAAGTGGATCTTGAAATGATCATAAATGATAAGGCTATATCACCTCCT\nAAAAATTTAATATGGACTAGTTTCCCTAGAAATTATATGCCGTCACACATACAAAATTATATAGAACATGAAAAATTAAA\nATTCTCTGATAGTGATAAATCAAGAAGAGTATTAGAGTATTATTTAAGAGATAACAAATTCAATGAATGTGATTTATACA\nACTGTGTAGTTAATCAAAGTTATCTTAACAACCCGAATCATGTGGTATCATTGACAGGCAAAGAAAGAGAACTCAGTGTA\nGGTAGAATGTTTGCAATGCAACCAGGAATGTTCAGACAAGTTCAAATATTAGCAGAGAAAATGATAGCTGAAAACATATT\nACAATTTTTCCCTGAAAGTCTTACAAGATATGGTGATCTAGAACTACAGAAAATATTAGAATTGAAAGCAGGAATAAGTA\nACAAATCAAATCGTTACAATGATAATTACAACAATTACATTAGTAAGTGCTCTATCATCACAGATCTCAGCAAATTCAAT\nCAAGCATTTCGATATGAAACATCATGTATTTGTAGCGATGTACTGGATGAACTGCATGGTGTACAATCTCTATTTTCCTG\nGTTACATTTAACTATTCCTCATGTCACAATAATATGCACATATAGGCATGCACCCCCCTATATAAAGGATCATATTGTAG\nATCTTAACAATGTAGATGAGCAAAGTGGATTATATAGATATCATATGGGTGGTATCGAAGGGTGGTGTCAAAAACTATGG\nACCATAGAAGCTATATCACTATTAGATCTAATATCTCTCAAAGGGAAATTCTCAATTACTGCTTTAATTAATGGTGACAA\nTCAATCAATAGATATAAGTAAACCAGTCAGACTCATGGAAGGTCAAACTCATGCTCAAGCAGATTATTTGCTAGCGTTAA\nATAGTCTTAAATTACTGTATAAAGAGTATGCAGGAATAGGCCACAAATTAAAAGGAACTGAGACTTATATATCGAGAGAT\nATGCAATTTATGAGTAAAACGATCCAACATAACGGTGTATATTACCCAGCTAGTATAAAGAAAGTCCTAAGAGTGGGACC\nGTGGATAAACACTATACTTGATGACTTCAAAGTGAGTCTAGAATCTATAGGTAGTTTGACACAAGAATTAGAATATAGAG\nGTGAAAGTCTATTATGTAGTTTAATATTTAGAAATGTATGGTTATATAATCAAATTGCATTACAACTTAAAAATCATGCA\nTTATGTAACAACAAATTATATTTGGACATATTAAAAGTTCTAAAACACTTAAAAACCTTTTTTAATCTTGATAACATTGA\nTACAGCATTAACATTGTATATGAATTTGCCCATGTTATTTGGTGGTGGTGATCCCAACTTGTTATATCGAAGTTTCTATA\nGAAGAACTCCTGATTTCCTCACAGAGGCTATAGTTCACTCTGTGTTCATACTTAGTTATTATACAAACCATGATTTAAAA\nGATAAACTTCAAGATCTGTCAGATGATAGATTGAATAAGTTCTTAACATGCATAATCACGTTTGACAAAAACCCCAATGC\nTGAATTCGTTACATTGATGAGAGATCCTCAAGCTTTAGGATCTGAGAGGCAAGCTAAAATTACTAGCGAAATCAATAGAC\nTGGCAGTTACCGAGGTTTTGAGCACAGCTCCAAACAAAATATTCTCCAAAAGTGCACAACACTATACCACTACAGAGATA\nGATCTTAATGATATTATGCAAAATATAGAACCTACATATCCTCACGGGCTAAGAGTTGTTTATGAAAGTTTACCCTTTTA\nTAAAGCAGAGAAAATAGTAAATCTTATATCTGGTACAAAATCTATAACTAACATACTGGAAAAGACTTCTGCCATAGACT\nTAACAGATATTGATAGAGCCACTGAGATGATGAGGAAAAACATAACTTTGCTTATAAGGATATTACCATTAGATTGTAAC\nAGAGATAAAAGAGAAATATTGAGTATGGAAAACCTAAGTATTACTGAATTAAGCAAATACGTTAGAGAAAGATCTTGGTC\nTTTATCCAATATAGTTGGTGTTACATCACCCAGTATCATGTATACAATGGACATAAAATATACAACAAGCACTATAGCTA\nGTGGCATAATCATAGAGAAATATAATGTCAACAGTTTAACACGTGGTGAAAGAGGACCCACTAAACCATGGGTTGGTTCA\nTCTACACAAGAGAAAAAGACAATGCCAGTTTATAATAGACAAGTTTTAACCAAAAAACAGAGAGATCAAATAGATCTATT\nAGCAAAATTGGATTGGGTGTATGCATCTATAGATAACAAGGATGAATTTATGGAGGAACTTAGCATAGGAACTCTTGGGT\nTAACATATGAGAAGGCCAAAAAATTATTTCCACAATATTTAAGTGTTAACTATTTGCATCGTCTTACAGTCAGTAGTAGA\nCCATGTGAATTCCCTGCATCTATACCAGCTTATAGAACTACAAATTATCACTTTGATACTAGCCCTATTAATCGCATATT\nAACAGAAAAGTATGGTGATGAAGATATTGATATAGTATTCCAAAACTGTATAAGCTTTGGCCTTAGCTTAATGTCAGTAG\nTAGAACAATTTACTAATGTATGTCCTAACAGAATTATACTCATACCCAAGCTTAATGAGATACATTTGATGAAACCTCCC\nATATTCACAGGTGATGTTGATATTCACAAGTTAAAACAAGTGATACAAAAACAACATATGTTTTTACCAGACAAAATAAG\nTTTGACTCAATATGTGGAATTATTCTTAAGTAATAAAACACTCAAATCTGGATCTAATGTTAATTCTAATTTAATATTGG\nCGCATAAGATATCTGACTATTTTCATAATACTTACATTTTAAGTACTAATTTAGCTGGACATTGGATTCTTATTATACAA\nCTTATGAAAGATTCTAAGGGTATTTTTGAAAAAGATTGGGGAGAGGGATATATAACTGATCATATGTTCATTAATTTGAA\nAGTTTTCTTCAATGCTTATAAGACATATCTCTTGTGTTTTCATAAAGGTTACGGCAGAGCAAAGCTGGAGTGTGATATGA\nATACTTCAGATCTCCTATGTGTATTGGAATTAATAGACAGTAGTTATTGGAAGTCTATGTCTAAGGTGTTTTTAGAACAA\nAAAGTTATCAAATACATTCTTAGCCAGGATGCAAGTTTACATAGAGTAAAAGGATGTCATAGCTTCAAACTATGGTTTCT\nTAAACGTCTTAATGTAGCAGAATTCACAGTTTGCCCTTGGGTTGTTAACATAGATTATCATCCAACACATATGAAAGCAA\nTATTAACTTATATTGATCTTGTTAGAATGGGATTGATAAATATAGATAGAATATACATTAAAAATAAACACAAGTTCAAT\nGATGAATTTTATACTTCTAATCTTTTTTACATTAATTATAACTTCTCAGATAATACTCATCTATTAACTAAACATATAAG\nGATTGCTAATTCTGAATTAGAAAGTAATTACAACAAATTATATCATCCTACACCAGAAACCCTAGAAAATATACTAACCA\nATCCGGTTAAAAGTAATGATAAAAAGACACTGAGTGACTATTGTATAGGTAAAAATGTTGACTCAATAATGTTACCATCG\nTTATCTAATAAGAAGCTTATTAAATCGTCTACAATGATTAGAACCAATTACAGCAGACAAGATTTGTATAATTTATTTCC\nTACGGTTGTGATTGATAAAATTATAGATCATTCAGGTAATACAGCCAAATCTAACCAACTTTACACTACTACTTCTCATC\nAAATATCCTTAGTGCACAATAGCACATCACTTTATTGCATGCTTCCTTGGCATCATATTAATAGATTCAATTTTGTATTT\nAGTTCTACAGGTTGTAAAATTAGTATAGAGTATATTTTAAAAGATCTTAAAATTAAGGATCCTAATTGTATAGCATTCAT\nAGGTGAAGGAGCAGGGAATTTATTATTGCGTACAGTGGTGGAACTTCATCCTGATATAAGATATATTTACAGAAGTCTGA\nAAGATTGCAATGATCATAGTTTACCAATTGAGTTTTTAAGGCTGTACAATGGGCATATCAACATTGATTATGGTGAAAAT\nTTGACCATTCCTGCTACAGATGCAACCAACAACATTCATTGGTCTTATTTACATATAAAGTTTGCTGAACCTATCAGTCT\nTTTTGTCTGTGATGCTGAATTGCCTGTAACAGTCAACTGGAGTAAGATTATAATAGAGTGGAGCAAGCATGTAAGAAAAT\nGCAAGTACTGTTCTTCAGTTAATAAATGTACATTAATAGTAAAATATCATGCTCAAGATGATATCGATTTCAAATTAGAC\nAACATAACTATATTAAAAACTTATGTATGCTTAGGCAGTAAGTTAAAGGGATCTGAAGTTTACTTAGTCCTTACAATAGG\nTCCTGCAAATGTGTTCCCAGTATTTAATGTAGTACAAAATGCTAAATTGATACTATCAAGAACCAAAAATTTCATCATGC\nCTAAAAAAGCTGATAAAGAGTCTATTGATGCAAATATTAAGAGTTTGATACCCTTTCTTTGTTACCCTATAACAAAAAAA\nGGAATTAATACTGCATTGTCTAAATTAAAGAGTGTTGTTAGTGGAGATATACTATCATATTCTATAGCTGGACGTAATGA\nAGTTTTCAGCAATAAACTTATAAATCATAAGCATATGAACATCTTAAAGTGGTTCAATCATGTTTTAAATTTCAGATCAA\nCAGAATTAAACTATAATCATTTATATATGGTAGAATCTACTTATCCTCATCTAAGTGAATTGTTAAACAGCTTGACAACC\nAATGAACTTAAAAAACTGATTAAAATCACAGGTAGTTTGTTATACAACTTTAATAATGAATAATGAGCAAAAATCTTATA\nACAAAAATAGCTACACACTAACATTGTATTCAATTATAGTTATTTAAAATTAATAATTATATAATTTTTTAATAACTTCT\nAGTGAACTAATCCTAAAATTATCATTTTGATCTAGGAAGAATAAGTTTAAATCCAAATCTAATTGGTTTATATGTATATT\nAACTAAAC"
-      },
-      "EVORAO:pathogenIdentification": {
-        "@type": "EVORAO:PathogenIdentification",
-        "EVORAO:pathogenName": {
-          "@type": "EVORAO:VirusName",
-          "dcterms:title": "Human respiratory syncytial virus B"
-        },
-        "EVORAO:taxon": {
-          "@type": "EVORAO:Taxon",
-          "dcterms:title": "Human orthopneumovirus"
-        },
-        "EVORAO:pathogenType": "Virus",
-        "EVORAO:strain": "RSV-B/EMC67",
-        "EVORAO:hostType": "Human"
-      },
-      "search:sku": "011V-01971",
-      "search:title": "Human respiratory sysncytial virus ",
-      "search:description": "hRSV type A",
-      "search:taxonLabel": "Human orthopneumovirus",
-      "search:publisherName": "European Virus Archive",
-      "search:riskGroupLabel": "RG2",
-      "search:isolationHostLabel": "Human",
-      "search:collectionName": "ERASMUS-MC",
-      "search:countryOfCollection": "Netherlands (the)",
-      "search:providerName": "ERASMUS-MC",
-      "search:pathogenName": "Human respiratory syncytial virus B"
     }
   ]
 }
