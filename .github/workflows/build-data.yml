@@ -80,53 +80,82 @@ jobs:
           echo "FAIRSHARING_LOGIN=${{ secrets.FAIRSHARING_LOGIN }}" >> $GITHUB_ENV
           echo "FAIRSHARING_PWD=${{ secrets.FAIRSHARING_PWD }}" >> $GITHUB_ENV
 
+      - name: Prepare temporary partner workspace
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d "$RUNNER_TEMP/partner-inputs.XXXXXXXX")
+          echo "PARTNER_WORK=$work" >> "$GITHUB_ENV"
+          mkdir -p "$work/data/portal" "$work/data/eva"
+          cp data/portal/catalog_node.jsonld "$work/data/portal/"
+          cp data/ictv_cache.json "$work/data/"
+          cp data/eva-page-count.json "$work/data/eva/.meta.json"
+
       - name: Fetch EVA JSON-LD pages
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/eva-data/fetch_eva_jsonld.py
+          python "$GITHUB_WORKSPACE"/scripts/eva-data/fetch_eva_jsonld.py
 
       - name: Merge EVA JSON-LD pages
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/eva-data/merge_eva_jsonld.py
+          python "$GITHUB_WORKSPACE"/scripts/eva-data/merge_eva_jsonld.py
 
       - name: Fetch ERINHA catalogue from Google Sheet
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/erinha-data/fetch_erinha_csv.py
+          python "$GITHUB_WORKSPACE"/scripts/erinha-data/fetch_erinha_csv.py
 
       - name: Convert ERINHA CSV to EVORAO JSON-LD
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/erinha-data/erinha_to_evorao.py
+          python "$GITHUB_WORKSPACE"/scripts/erinha-data/erinha_to_evorao.py
 
       - name: Fetch FAIRsharing curated collections
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/fairsharing-data/fetch_fairsharing_elixir.py --collection-id 5449
-          python scripts/fairsharing-data/fetch_fairsharing_elixir.py --collection-id 7589
+          python "$GITHUB_WORKSPACE"/scripts/fairsharing-data/fetch_fairsharing_elixir.py --collection-id 5449
+          python "$GITHUB_WORKSPACE"/scripts/fairsharing-data/fetch_fairsharing_elixir.py --collection-id 7589
 
       - name: Convert FAIRsharing → EVORAO Services
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/fairsharing-data/fairsharing_to_evorao.py --collection-id 5449
-          python scripts/fairsharing-data/fairsharing_to_evorao.py --collection-id 7589
+          python "$GITHUB_WORKSPACE"/scripts/fairsharing-data/fairsharing_to_evorao.py --collection-id 5449
+          python "$GITHUB_WORKSPACE"/scripts/fairsharing-data/fairsharing_to_evorao.py --collection-id 7589
 
       - name: Enrich partner data with ICTV taxonomy
-        run: python scripts/ictv-enrich/run_catalogue_enrichment.py
+        working-directory: ${{ env.PARTNER_WORK }}
+        run: python "$GITHUB_WORKSPACE"/scripts/ictv-enrich/run_catalogue_enrichment.py
 
       - name: Cache missing ICTV parent metadata
         if: github.ref == 'refs/heads/main'
+        working-directory: ${{ env.PARTNER_WORK }}
         run: >-
-          python scripts/ictv_parent_annotations.py data/ictv_cache.json
+          python "$GITHUB_WORKSPACE"/scripts/ictv_parent_annotations.py data/ictv_cache.json
           data/eva/eva_merged_enriched.jsonld data/erinha/erinha_services_enriched.jsonld
 
       - name: Merge all partner data for portal
         id: merge
+        working-directory: ${{ env.PARTNER_WORK }}
         run: |
           set -e
-          python scripts/merge_all_partners.py
+          python "$GITHUB_WORKSPACE"/scripts/merge_all_partners.py
+          cp data/portal/evora_portal_all.jsonld "$GITHUB_WORKSPACE/data/portal/"
+          cp data/ictv_cache.json "$GITHUB_WORKSPACE/data/"
+          cp data/eva/.meta.json "$GITHUB_WORKSPACE/data/eva-page-count.json"
    
+      - name: Remove temporary partner inputs
+        if: ${{ always() && env.PARTNER_WORK != '' }}
+        run: |
+          set -euo pipefail
+          [[ "$PARTNER_WORK" == "$RUNNER_TEMP"/partner-inputs.* ]]
+          rm -rf -- "$PARTNER_WORK"
+
       - name: Generate compact index and matching details
         run: node scripts/build_compact_index.mjs data/portal/evora_portal_all.jsonld "$RUNNER_TEMP/compact-review"
 
@@ -137,7 +166,7 @@ jobs:
           set -e
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add -- data/portal/evora_portal_all.jsonld data/ictv_cache.json data/eva-page-count.json
           if git diff --cached --quiet; then
             echo "No data changes to commit."
           else

@@ -36,7 +36,6 @@ def load_json_secret(raw: str):
         pass
 
     print("❌ ERINHA_GSHEET_SA_JSON is not valid JSON.")
-    print("Received (first 200 chars):", raw[:200])
     raise SystemExit(1)
 
 def main() -> int:
@@ -63,10 +62,6 @@ def main() -> int:
     client = gspread.authorize(creds)
 
     spreadsheet = client.open_by_key(sheet_id)
-    # Debug: list worksheets
-    for ws in spreadsheet.worksheets():
-        print(f"✅ Worksheet: {ws.title} (GID={ws.id})")
-
     worksheet = next(ws for ws in spreadsheet.worksheets() if str(ws.id) == sheet_gid)
     rows = worksheet.get_all_values()
 

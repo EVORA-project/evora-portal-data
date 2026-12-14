@@ -32,11 +32,9 @@ def fetch_page(page: int, token: str, retries: int = 4, base_wait: float = 2.0) 
             resp.raise_for_status()
             return resp.json()
         except Exception as e:
-            print(f"⚠️  Error fetching EVA page {page}: {e}", file=sys.stderr)
+            print(f"EVA page {page}, attempt {attempt}: {type(e).__name__}", file=sys.stderr)
             if attempt == retries:
-                print(f"❌ Giving up on page {page} after {retries} attempts.", file=sys.stderr)
-                # Return an empty @graph to stop pagination gracefully
-                return {"@graph": []}
+                raise RuntimeError(f"EVA page {page} could not be downloaded") from None
             time.sleep(wait)
             wait *= 2  # exponential backoff
 
@@ -54,14 +52,14 @@ def main() -> int:
     for page in itertools.count(1):
         if page > MAX_PAGES:
             print(f"🚨 Reached MAX_PAGES={MAX_PAGES}, stopping.", file=sys.stderr)
-            break
+            return 1
 
         data = fetch_page(page, token)
         graph: List[Dict[str, Any]] = data.get("@graph") or []
 
-        # Stop when graph is empty (only schema/context or fetch failed)
+        # Stop when graph is empty (only schema/context)
         if not graph:
-            print(f"✅ Page {page} has empty @graph (or fetch failed), stopping pagination.")
+            print(f"✅ Page {page} has empty @graph, stopping pagination.")
             break
 
         if not context_seen and "@context" in data:
