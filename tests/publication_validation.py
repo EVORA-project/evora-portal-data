@@ -216,6 +216,23 @@ class PublicationTests(unittest.TestCase):
         for record in run("Different"):
             self.assertNotIn("EVORAO:collection", record["EVORAO:itemsOfTheBundle"][0])
 
+    def test_eva_protein_default_is_scoped_and_attributed(self):
+        flag = "EVORAO:modificationsFromTheReferenceSequences"
+        origin_key, part_key = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"
+        record = {"@id": "urn:fixture:protein", "@type": "EVORAO:Protein", "search:publisherName": "European Virus Archive",
+                  origin_key: {"@type": "EVORAO:BiologicalMaterialOrigin", "dcterms:description": "Synthetic origin"}}
+        def convert_row(row):
+            return publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
+        result = convert_row(record)
+        self.assertIs(result[origin_key][part_key][flag], False)
+        self.assertIn("EVA assigns false", result["skos:note"])
+        self.assertNotIn(flag, convert_row({**record, "@type": "EVORAO:Virus"})[origin_key][part_key])
+        for explicit in (True, False):
+            part = {"@type": "EVORAO:SyntheticPartOrigin", flag: explicit}
+            result = convert_row({**record, origin_key: {**record[origin_key], part_key: part}})
+            self.assertIs(result[origin_key][part_key][flag], explicit)
+            self.assertNotIn("EVA assigns false", result["skos:note"])
+
     def test_caption_and_exact_member_identity(self):
         item = {"@id": "urn:item", "@type": "EVORAO:Protein", "EVORAO:refSku": "X", "dcterms:title": "Current"}
         unmatched = {**item, "@id": "urn:other", "dcterms:title": "Other"}

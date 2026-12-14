@@ -691,6 +691,30 @@ def structure_declared_origin(origin, label, changes):
         changes["partTypeFromDeclaredOrigin"] += 1
 
 
+PROTEIN_MODIFICATION_DEFAULT = (
+    "EVA assigns false when the reference-modification flag is unreported for this synthetic protein part."
+)
+
+
+def apply_eva_protein_default(record, origin, changes):
+    if (record.get("@type") != "EVORAO:Protein" or "@id" in origin
+            or origin.get("EVORAO:biologicalSourceType") is not False):
+        return
+    parts = as_list(origin.get("EVORAO:biologicalPartOrigin"))
+    if len(parts) != 1 or not isinstance(parts[0], dict):
+        return
+    part = parts[0]
+    if part.get("@type") != "EVORAO:SyntheticPartOrigin" or "@id" in part:
+        return
+    flag = "EVORAO:modificationsFromTheReferenceSequences"
+    description = "EVORAO:descriptionOfModificationsMadeFromTheReferenceSequences"
+    if any(flag in node or description in node for node in (record, origin, part)):
+        return
+    part[flag] = False
+    record["skos:note"] += "\n" + PROTEIN_MODIFICATION_DEFAULT
+    changes["evaProteinReferenceModificationDefault"] += 1
+
+
 def preserve_origin_label(record, changes):
     origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
     if len(origins) != 1 or not isinstance(origins[0], dict) or origins[0].get("@type") != "EVORAO:BiologicalMaterialOrigin":
@@ -706,6 +730,8 @@ def preserve_origin_label(record, changes):
         structure_declared_origin(origin, label, changes)
         caption = "Biological material origin: " + label
         record["skos:note"] = note + "\n" + caption if note else caption
+        if label.strip().casefold() == "synthetic origin":
+            apply_eva_protein_default(record, origin, changes)
         del origin["dcterms:description"]
         changes["originCaptionPreservedInNote"] += 1
 
@@ -846,6 +872,8 @@ if __name__ == "__main__":
             "literal": NOT_REPORTED, "fields": list(REPORTABLE_TEXT),
             "meaning": "No assertion found for this EVA catalogue record in the merged source. Treat as missing data.",
             "scope": "Required text on EVA catalogue records and identified bundle-only members."}
+    if changes["evaProteinReferenceModificationDefault"]:
+        audit["proteinReferenceModificationConvention"] = PROTEIN_MODIFICATION_DEFAULT
     if changes["collectionDateFromCalendarDay"]:
         audit["collectionDatePrecision"] = "Source calendar days are encoded at 00:00:00 without a timezone. The source supplies day precision."
     evidence.with_name("source-reconciliation.json").write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")
