@@ -454,6 +454,30 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(country, one)
         self.assertEqual(many[country], row[country])
 
+    def test_declared_sequence_can_omit_payload_in_release_shape(self):
+        from pyshacl import validate
+        from rdflib import Graph, Namespace, RDF, SH, URIRef
+
+        evora = Namespace("https://w3id.org/evorao/")
+        model = Path(os.environ["EVORAO_MODEL_DIR"]) / "evora_schema.shacl.ttl"
+        shapes = Graph().parse(data=model.read_bytes(), format="turtle")
+        prop, = (p for p in shapes.objects(evora.Protein, SH.property) if shapes.value(p, SH.path) == evora.sequence)
+        # Exercise only this Protein property, plus the complete release shape on Sequence.
+        root, probe = URIRef("urn:fixture:record"), URIRef("urn:fixture:sequence-property")
+        shapes.add((probe, RDF.type, SH.NodeShape))
+        shapes.add((probe, SH.targetNode, root))
+        shapes.add((probe, SH.property, prop))
+        for value, expected in (({"@type": "EVORAO:Sequence"}, True), ("See source record", False), (None, False)):
+            with self.subTest(value=value):
+                row = {"@id": str(root), "@type": "EVORAO:Protein"}
+                if value is not None:
+                    row["EVORAO:sequence"] = value
+                doc = publication_document({"@context": {"EVORAO": str(evora)}, "@graph": [row]})
+                data = Graph().parse(data=json.dumps(doc), format="json-ld")
+                data.remove((root, RDF.type, evora.Protein))
+                conforms, _, _ = validate(data, shacl_graph=shapes)
+                self.assertEqual(conforms, expected)
+
     def test_source_serialization(self):
         eva = {"@id": "urn:a", "@type": "EVORAO:Service", "search:publisherName": "European Virus Archive",
                "EVORAO:doi": "doi: https://doi.org/10.1234/Example", "EVORAO:unitCost": 550}
