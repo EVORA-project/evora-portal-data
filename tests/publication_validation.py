@@ -16,6 +16,67 @@ from scripts.ictv_parent_annotations import index_terms, missing_parents, parent
 
 
 class PublicationTests(unittest.TestCase):
+    def test_recombinant_default_only_on_unambiguous_eva_protein(self):
+        flag = "EVORAO:recombinantMaterial"
+        origin_key = "EVORAO:biologicalMaterialOrigin"
+        def project(title="Example", kind="Protein", **origin_fields):
+            record = {"@id": "urn:fixture:protein", "@type": "EVORAO:" + kind,
+                      "search:publisherName": "European Virus Archive", "dcterms:title": title,
+                      origin_key: {"@type": "EVORAO:BiologicalMaterialOrigin",
+                                   "dcterms:description": "Synthetic origin", **origin_fields}}
+            return publication_document({"@context": {}, "@graph": [record]})["@graph"][0]
+
+        inferred = project()
+        self.assertIs(inferred[origin_key][flag], False)
+        self.assertIn("EVA assigns false when the recombinant-material flag", inferred["skos:note"])
+        self.assertIs(project(**{flag: True})[origin_key][flag], True)
+        for record in (project(kind="Virus"), project(kind="NucleicAcid"), project("Fusion protein"),
+                       project("Recombinant protein"), project(**{"@id": "urn:fixture:shared"})):
+            self.assertNotIn(flag, record[origin_key])
+
+    def test_eva_country_caption_requires_matching_independent_value(self):
+        field = "EVORAO:countryOfCollection"
+        part_key = "EVORAO:biologicalPartOrigin"
+        origin_key = "EVORAO:biologicalMaterialOrigin"
+
+        def project(title, copies=1, **country_metadata):
+            country = {"@type": "EVORAO:Country", "dcterms:title": title, **country_metadata}
+            part = {"@type": "EVORAO:NaturalPartOrigin", field: country}
+            node = {"@id": "urn:fixture:country", "@type": "EVORAO:NucleicAcid",
+                    "search:publisherName": "European Virus Archive", field: "Australia",
+                    origin_key: {"@type": "EVORAO:BiologicalMaterialOrigin", part_key: [part] * copies}}
+            result = publication_document({"@context": {}, "@graph": [node]})["@graph"][0]
+            self.assertEqual(country["dcterms:title"], title)
+            return result[origin_key][part_key][0][field]["dcterms:title"], field in result
+
+        for title in ("AustraliaIsolation host: example", "Australia Suspected epidemiological origin : example"):
+            self.assertEqual(project(title), ("Australia", False))
+            self.assertEqual(project(title, copies=2), (title, True))
+            self.assertEqual(project(title, **{"@id": "urn:fixture:named-country"}), (title, True))
+        for title in ("Australia, 2000", "Australiana", "ItalyIsolation host: example"):
+            self.assertEqual(project(title), (title, True))
+
+    def test_eva_controlled_terms_in_publication(self):
+        method = "EVORAO:antibodyCharacterizationMethod"
+        function = "EVORAO:typeOfFunctionalCharacterization"
+        purity = "EVORAO:proteinPurification"
+
+        def project(field, value, source="European Virus Archive"):
+            node = {"@id": "urn:fixture:method", "@type": "EVORAO:Protein",
+                    "search:publisherName": source, field: value}
+            return publication_document({"@context": {}, "@graph": [node]})["@graph"][0][field]
+
+        self.assertEqual(project(method, ["ELISA, Western Blot", "ELISA"]), ["ELISA", "Western blot"])
+        self.assertEqual(project(method, "western blot"), "Western blot")
+        self.assertEqual(project(method, ["ELISA"]), ["ELISA"])
+        self.assertEqual(project(function, "Enzymatic, Antigenic"), ["Enzymatic", "Antigenic"])
+        self.assertEqual(project(purity, ">95%"), "Greater than 95 percent")
+        for value in (">=95%", "95%"):
+            self.assertEqual(project(purity, value), value)
+        for value in ("ELISA, Other", "ELISA,", ["ELISA", {"@id": "urn:fixture:method-name"}]):
+            self.assertEqual(project(method, value), value)
+        self.assertEqual(project(method, "Western Blot", source="ERINHA"), "Western Blot")
+
     def test_source_backed_mapping(self):
         record = {
             "@id": "urn:fixture:service", "@type": "EVORAO:Service",
@@ -225,13 +286,13 @@ class PublicationTests(unittest.TestCase):
             return publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
         result = convert_row(record)
         self.assertIs(result[origin_key][part_key][flag], False)
-        self.assertIn("EVA assigns false", result["skos:note"])
+        self.assertIn("EVA assigns false when the reference-modification flag", result["skos:note"])
         self.assertNotIn(flag, convert_row({**record, "@type": "EVORAO:Virus"})[origin_key][part_key])
         for explicit in (True, False):
             part = {"@type": "EVORAO:SyntheticPartOrigin", flag: explicit}
             result = convert_row({**record, origin_key: {**record[origin_key], part_key: part}})
             self.assertIs(result[origin_key][part_key][flag], explicit)
-            self.assertNotIn("EVA assigns false", result["skos:note"])
+            self.assertNotIn("EVA assigns false when the reference-modification flag", result["skos:note"])
 
     def test_caption_and_exact_member_identity(self):
         item = {"@id": "urn:item", "@type": "EVORAO:Protein", "EVORAO:refSku": "X", "dcterms:title": "Current"}

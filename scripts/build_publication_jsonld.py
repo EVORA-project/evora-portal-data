@@ -497,6 +497,65 @@ def normalize_eva_sequence_notice(record, changes):
     changes["evaSequenceSourceNotice"] += 1
 
 
+# Controlled terms in the released EVORAO 1.2.0 shapes.
+EVA_METHOD_LABELS = {
+    "EVORAO:antibodyCharacterizationMethod": (
+        "Western blot", "ELISA", "IFA", "Neutralisation", "Immunoprecipitation", "Biophysical method",
+    ),
+    "EVORAO:typeOfFunctionalCharacterization": ("Enzymatic", "Antigenic"),
+}
+
+
+def correct_eva_country_caption(record, changes):
+    field = "EVORAO:countryOfCollection"
+    outer = record.get(field)
+    if not isinstance(outer, str) or not outer.strip():
+        return
+    origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
+    if len(origins) != 1 or not isinstance(origins[0], dict) or "@id" in origins[0]:
+        return
+    parts = as_list(origins[0].get("EVORAO:biologicalPartOrigin"))
+    if any(not isinstance(p, dict) or p.get("@type") not in
+           ("EVORAO:NaturalPartOrigin", "EVORAO:SyntheticPartOrigin") for p in parts):
+        return
+    natural = [p for p in parts if p["@type"] == "EVORAO:NaturalPartOrigin"]
+    if len(natural) != 1 or "@id" in natural[0]:
+        return
+    country = natural[0].get(field)
+    if not isinstance(country, dict) or "@id" in country or country.get("@type") != "EVORAO:Country":
+        return
+    title = country.get("dcterms:title")
+    if isinstance(title, str) and title.startswith(outer):
+        # The complete provider caption remains in the source companion.
+        if re.match(r"\s*(?:Isolation host|Suspected epidemiological origin)\s*:", title[len(outer):], re.I):
+            country["dcterms:title"] = outer
+            changes["evaCollectionCountryCaption"] += 1
+
+
+def normalize_eva_method_labels(record, changes):
+    for field, labels in EVA_METHOD_LABELS.items():
+        original = record.get(field)
+        if not original:
+            continue
+        terms = {label.casefold(): label for label in labels}
+        values = as_list(original)
+        if not all(isinstance(value, str) for value in values):
+            continue
+        pieces = [piece.strip().casefold() for value in values for piece in value.split(",")]
+        if not all(piece in terms for piece in pieces):
+            continue
+        mapped = list(dict.fromkeys(terms[piece] for piece in pieces))
+        result = mapped if isinstance(original, list) or len(mapped) > 1 else mapped[0]
+        if original != result:
+            record[field] = result
+            changes["evaControlledTerm:" + field] += 1
+    field = "EVORAO:proteinPurification"
+    value = record.get(field)
+    if isinstance(value, str) and re.fullmatch(r"\s*>\s*95\s*%\s*", value):
+        record[field] = "Greater than 95 percent"
+        changes["evaControlledTerm:" + field] += 1
+
+
 def normalize_source_fields(record, source, changes, doi_repairs=None):
     if source == "ERINHA":
         identification = record.get("EVORAO:pathogenIdentification")
@@ -516,6 +575,8 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
                 identification["EVORAO:pathogenType"] = "Virus"
                 changes["classFromDeclaredVirusesTaxon"] += 1
     if source == "European Virus Archive":
+        correct_eva_country_caption(record, changes)
+        normalize_eva_method_labels(record, changes)
         normalize_eva_sequence_notice(record, changes)
         previous_name = record.get("EVORAO:previouslyKnownAs")
         note = record.get("skos:note", "")
@@ -742,7 +803,12 @@ PROTEIN_MODIFICATION_DEFAULT = (
 )
 
 
-def apply_eva_protein_default(record, origin, changes):
+PROTEIN_RECOMBINANT_DEFAULT = (
+    "EVA assigns false when the recombinant-material flag is unreported for this protein."
+)
+
+
+def apply_eva_protein_origin_defaults(record, origin, changes):
     if (record.get("@type") != "EVORAO:Protein" or "@id" in origin
             or origin.get("EVORAO:biologicalSourceType") is not False):
         return
@@ -752,6 +818,17 @@ def apply_eva_protein_default(record, origin, changes):
     part = parts[0]
     if part.get("@type") != "EVORAO:SyntheticPartOrigin" or "@id" in part:
         return
+
+    flag = "EVORAO:recombinantMaterial"
+    nodes = (record, origin, part)
+    supplied = any(flag in node or "EVORAO:recombinantPartIdentification" in node for node in nodes)
+    # Free text can indicate a conflicting declaration. Leave those cases for review.
+    captions = [record.get(key, "") for key in ("dcterms:title", "dcterms:description", "skos:note")]
+    if (not supplied and all(isinstance(text, str) for text in captions)
+            and not any(re.search(r"recombin|fusion", text, re.I) for text in captions)):
+        origin[flag] = False
+        record["skos:note"] += "\n" + PROTEIN_RECOMBINANT_DEFAULT
+        changes["evaProteinRecombinantDefault"] += 1
     flag = "EVORAO:modificationsFromTheReferenceSequences"
     description = "EVORAO:descriptionOfModificationsMadeFromTheReferenceSequences"
     if any(flag in node or description in node for node in (record, origin, part)):
@@ -777,7 +854,7 @@ def preserve_origin_label(record, changes):
         caption = "Biological material origin: " + label
         record["skos:note"] = note + "\n" + caption if note else caption
         if label.strip().casefold() == "synthetic origin":
-            apply_eva_protein_default(record, origin, changes)
+            apply_eva_protein_origin_defaults(record, origin, changes)
         del origin["dcterms:description"]
         changes["originCaptionPreservedInNote"] += 1
 
@@ -918,6 +995,8 @@ if __name__ == "__main__":
             "literal": NOT_REPORTED, "fields": list(REPORTABLE_TEXT),
             "meaning": "No assertion found for this EVA catalogue record in the merged source. Treat as missing data.",
             "scope": "Required text on EVA catalogue records and identified bundle-only members."}
+    if changes["evaProteinRecombinantDefault"]:
+        audit["proteinRecombinantConvention"] = PROTEIN_RECOMBINANT_DEFAULT
     if changes["evaProteinReferenceModificationDefault"]:
         audit["proteinReferenceModificationConvention"] = PROTEIN_MODIFICATION_DEFAULT
     if changes["collectionDateFromCalendarDay"]:
