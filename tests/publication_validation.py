@@ -50,6 +50,16 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(project(values), values)
         self.assertEqual(project([left, right], source="Other"), [left, right])
 
+    def test_additional_confirmed_variant_labels(self):
+        from scripts.eva_catalogue_metadata import restore_eva_variant_label
+        for label in ("20I/501Y.V1/Alpha, V1 (B.1.1.7)", "20J/501Y.V3/Gamma, V3 (P.1)"):
+            part = {"EVORAO:variant": [{"@type": "EVORAO:Variant", "dcterms:title": v}
+                                       for v in label.split(", ")]}
+            row = {"EVORAO:pathogenIdentification": part}
+            self.assertEqual(restore_eva_variant_label(row), 1)
+            self.assertEqual(part["EVORAO:variant"]["dcterms:title"], label)
+            self.assertEqual(restore_eva_variant_label(row), 0)
+
     def test_source_scoped_publication_fields(self):
         def project(kind, fields, source="European Virus Archive"):
             node = {"@id": "urn:fixture:source", "@type": "EVORAO:" + kind,
@@ -634,6 +644,25 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Sequence information is absent from this export.", missing["skos:note"])
         self.assertEqual(apply({field: {**seq, fasta: "source literal"}})[field][fasta], "source literal")
 
+    def test_provider_confirmed_protein_page_reference(self):
+        field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+        link = "https://www.european-virus-archive.com/protein/example"
+        ref = "EVORAO:externalRelatedReference"
+        row = {"@id": "urn:fixture:protein-page", "@type": "EVORAO:Protein",
+               "search:publisherName": "European Virus Archive", "EVORAO:refSku": "006P-01990",
+               "EVORAO:accessPointUrl": link, ref: {"@id": "urn:fixture:previous-reference"}}
+        def project(record):
+            return publication_document({"@context": {}, "@graph": [record]})["@graph"][0]
+        result = project(row)
+        self.assertEqual(result[field], {"@type": "EVORAO:Sequence"})
+        old, source = result[ref]
+        self.assertEqual(old, row[ref])
+        self.assertEqual(source["EVORAO:referenceProviderPrefix"] + source["EVORAO:reference"], link)
+        self.assertNotIn(field, project({**row, "EVORAO:refSku": "unconfirmed"}))
+        self.assertNotIn(field, project({**row, "EVORAO:accessPointUrl": "https://example.org/"}))
+        supplied = {"@type": "EVORAO:Sequence", fasta: "fixture"}
+        self.assertEqual(project({**row, field: supplied})[field], supplied)
+
     def test_declared_sequence_can_omit_payload_in_release_shape(self):
         from pyshacl import validate
         from rdflib import Graph, Namespace, RDF, SH, URIRef
@@ -756,6 +785,17 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(output[1][field], "2002-02-02")
         self.assertEqual(output[2], {**sources[2], "EVORAO:biologicalMaterialOrigin":
                          {"EVORAO:biologicalPartOrigin": [typed_part, typed_part]}})
+
+    def test_eva_part_provenance_is_not_copied_between_parts(self):
+        field, key = "EVORAO:countryOfCollection", "EVORAO:biologicalPartOrigin"
+        origin = "EVORAO:biologicalMaterialOrigin"
+        def natural(country):
+            return {"@type": "EVORAO:NaturalPartOrigin", field: {"dcterms:title": country}}
+        row = {"@id": "urn:fixture:origin", "@type": "EVORAO:Virus", "search:publisherName": "European Virus Archive",
+               field: "A", origin: {key: [natural("A"), natural("B")]}}
+        doc, = publication_document({"@context": {}, "@graph": [row]})["@graph"]
+        self.assertNotIn(field, doc)
+        self.assertEqual(doc[origin][key], [natural("A"), natural("B")])
 
     def test_ictv_taxonomy_descriptions_use_the_taxonomy_release(self):
         taxonomy = {"@type": "EVORAO:Taxonomy", "dcterms:title": "ICTV", "dcat:version": "MSL41"}

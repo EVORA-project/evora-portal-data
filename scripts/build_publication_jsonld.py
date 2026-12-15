@@ -331,7 +331,7 @@ def supplied_classes(graph, parent_ids):
     return direct, genera
 
 
-def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=None):
+def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=None, eva_provenance=False):
     if ncbi_root:
         for identification in as_list(record.get("EVORAO:pathogenIdentification")):
             if not isinstance(identification, dict):
@@ -369,23 +369,28 @@ def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=Non
                for part in parts):
         return
     natural = [part for part in parts if part["@type"] == "EVORAO:NaturalPartOrigin"]
-    if len(natural) != 1:
+    if not natural or (len(natural) > 1 and not eva_provenance):
         return
     for field in ("EVORAO:collectionDate", "EVORAO:countryOfCollection"):
         outer = record.get(field)
-        inner = natural[0].get(field)
-        if field == "EVORAO:countryOfCollection" and isinstance(inner, dict):
-            inner = inner.get("dcterms:title")
-        if (field not in natural[0] and len(parts) == 1 and isinstance(outer, str) and outer.strip()):
+        if not isinstance(outer, str) or not outer.strip():
+            continue
+        supplied = [part.get(field) for part in natural]
+        if field == "EVORAO:countryOfCollection":
+            supplied = [item.get("dcterms:title") if isinstance(item, dict) else item for item in supplied]
+        if outer in supplied:
+            # The natural parts retain each individual assertion, including distinct countries.
+            del record[field]
+            changes["duplicateOriginFieldRemoved:" + field] += 1
+        elif (len(natural) == 1 and field not in natural[0] and "@id" not in natural[0]
+              and (len(parts) == 1 or eva_provenance)
+              and not any(field in part for part in parts if part is not natural[0])):
             if field == "EVORAO:collectionDate" and not isinstance(collection_datetime(outer, Counter()), dict):
                 continue
             natural[0][field] = ({"@type": "EVORAO:Country", "dcterms:title": outer}
                                  if field == "EVORAO:countryOfCollection" else outer)
             del record[field]
             changes["collectionFieldOnSingleNaturalPart:" + field] += 1
-        elif isinstance(outer, str) and outer.strip() and outer == inner:
-            del record[field]
-            changes["duplicateOriginFieldRemoved:" + field] += 1
 
 
 def identify_shared_service_nodes(node, scope, path=()):
@@ -456,6 +461,32 @@ def verified_doi_prefixes(portal, lookup=crossref_doi):
     return repairs
 
 
+# EVA has confirmed sequence documentation on the supplier page for these protein records.
+EVA_DOCUMENTED_PROTEINS = {"006P-01990"}
+
+
+def reference_documented_protein_page(record, changes):
+    if record.get("@type") != "EVORAO:Protein" or record.get("EVORAO:refSku") not in EVA_DOCUMENTED_PROTEINS:
+        return False
+    url = record.get("EVORAO:accessPointUrl")
+    if not isinstance(url, str):
+        return False
+    prefix = "https://www.european-virus-archive.com/"
+    if not url.startswith(prefix + "protein/") or not url[len(prefix + "protein/"):].strip("/"):
+        return False
+    references = list(as_list(record.get("EVORAO:externalRelatedReference")))
+    page = {"@type": "EVORAO:ExternalRelatedReference",
+            "EVORAO:referenceLabel": "Sequence information on the EVA product record",
+            "EVORAO:referenceProviderName": "European Virus Archive",
+            "EVORAO:referenceProviderPrefix": prefix, "EVORAO:reference": url[len(prefix):]}
+    if page not in references:
+        references.append(page)
+    record["EVORAO:externalRelatedReference"] = references
+    record["EVORAO:sequence"] = {"@type": "EVORAO:Sequence"}
+    changes["evaProteinSequenceDocumentedOnProductPage"] += 1
+    return True
+
+
 def normalize_eva_sequence_notice(record, changes):
     """Recognize an explicit source-page notice without interpreting sequence content."""
     if record.get("@type") not in ("EVORAO:Protein", "EVORAO:NucleicAcid"):
@@ -478,6 +509,8 @@ def normalize_eva_sequence_notice(record, changes):
     if not explicit:
         if not values and not record.get(fasta) and record.get("EVORAO:accessPointUrl"):
             caption = "Sequence information is absent from this export. See the EVA product record."
+            if reference_documented_protein_page(record, changes):
+                caption = "See the EVA product record for sequence information."
             if caption not in note.splitlines():
                 record["skos:note"] = note + "\n" + caption if note else caption
                 changes["evaMissingSequenceNotice"] += 1
@@ -1046,7 +1079,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                     if (isinstance(member, dict) and member.get("EVORAO:refSku") and member.get("@id")
                             and member["@id"] not in catalogue):
                         mark_unreported_eva_text(member, supplied, changes)
-            reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root)
+            reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root,
+                             eva_provenance=source.get("search:publisherName") == "European Virus Archive")
             if source.get("search:publisherName") == "ERINHA":
                 for identification in as_list(record.get("EVORAO:pathogenIdentification")):
                     if (isinstance(identification, dict) and "@id" not in identification

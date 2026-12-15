@@ -1,13 +1,17 @@
 """Align EVA catalogue metadata in paginated and archived exports."""
 
-# EVA exports the two sides of this single vocabulary label as separate nodes.
-EVA_BETA_VARIANT_LABEL = "20H/501Y.V2/Beta, V2 (B.1.351)"
+# Single controlled terms whose internal comma is split by the EVA export.
+EVA_VARIANT_LABELS = (
+    "20I/501Y.V1/Alpha, V1 (B.1.1.7)",
+    "20H/501Y.V2/Beta, V2 (B.1.351)",
+    "20J/501Y.V3/Gamma, V3 (P.1)",
+)
 
 
 def restore_eva_variant_label(record):
     count = 0
-    pieces = [{"@type": "EVORAO:Variant", "dcterms:title": text}
-              for text in EVA_BETA_VARIANT_LABEL.split(", ")]
+    pairs = [([{"@type": "EVORAO:Variant", "dcterms:title": text}
+               for text in label.split(", ")], label) for label in EVA_VARIANT_LABELS]
     identifications = record.get("EVORAO:pathogenIdentification")
     if not isinstance(identifications, list):
         identifications = [identifications]
@@ -20,8 +24,10 @@ def restore_eva_variant_label(record):
         restored = []
         index = 0
         while index < len(variants):
-            if variants[index:index + 2] == pieces:
-                restored.append({"@type": "EVORAO:Variant", "dcterms:title": EVA_BETA_VARIANT_LABEL})
+            pair = variants[index:index + 2]
+            label = next((title for pieces, title in pairs if pieces == pair), None)
+            if label is not None:
+                restored.append({"@type": "EVORAO:Variant", "dcterms:title": label})
                 count += 1
                 index += 2
             else:

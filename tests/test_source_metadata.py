@@ -76,6 +76,23 @@ class EvaMergeTests(unittest.TestCase):
             self.assertFalse(eva.reconcile_eva_collection_date(case, 2026))
             self.assertEqual(case, snapshot)
 
+    def test_each_reviewed_natural_date_keeps_its_own_bound(self):
+        field, before = "EVORAO:collectionDate", "EVORAO:collectedBeforeDate"
+        def part(country):
+            return {"@type": "EVORAO:NaturalPartOrigin", field: "2026-10-19",
+                    "EVORAO:countryOfCollection": {"dcterms:title": country}}
+        parts = [part("Japan"), part("Australia")]
+        row = {"EVORAO:refSku": "024V-06108", field: "2000-01-01",
+               "EVORAO:biologicalMaterialOrigin": {"EVORAO:biologicalPartOrigin": parts}}
+        self.assertTrue(eva.reconcile_eva_collection_date(row, 2026))
+        self.assertEqual([p[field] for p in parts], ["2024-10-14", "2024-10-14"])
+        self.assertIs(parts[0][before], True)
+        self.assertNotIn(before, parts[1])
+        self.assertFalse(eva.reconcile_eva_collection_date(row, 2026))
+        parts[:] = [part("Australia"), part("Australia")]
+        self.assertFalse(eva.reconcile_eva_collection_date(row, 2026))
+        self.assertEqual(parts[0][field], "2026-10-19")
+
     def test_merge_repairs_split_variant_from_paginated_source(self):
         def variant(label):
             return {"@type": "EVORAO:Variant", "dcterms:title": label}
