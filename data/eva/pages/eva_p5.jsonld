@@ -5793,14 +5793,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "No RG"
       },
-      "EVORAO:sequence": {
-        "@type": "EVORAO:Sequence",
-        "EVORAO:sequenceReference": {
-          "@type": "EVORAO:SequenceReference",
-          "EVORAO:sequenceProvider": "GenBank",
-          "EVORAO:accessionNumber": "EF614258"
-        }
-      },
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
       "EVORAO:shippingConditions": "Dry ice",
@@ -5835,6 +5827,15 @@
         "viral RNA",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "ATGGATTCTGAACACATTGTGTTTAGGGTCAGAAATGAAATAGTGACTCTCAAACCCGAAGTGATATCCGACCAGTATGAATATAAATATCCTGCCATTACAGATAAGAAAAAACCCTCCATAACACTCGGGAGGGCTCCCGATCTGAGCATTGCCTACAGGTCGATTCTGTCAGGGTTCAATGCTGCTAAGTTGGATCCAGATGATGTGTGCTCCTATCTAGCAGCTGCTATGCCATTGTTCGAAGGGGTTTGCCCAGAGGATTGGATCAGTTACGGGATCATTATAGCAAGGAAGGGAGACAAGATTAACCCTAGTCACCTGGTAGATATAATGAGGACAGAAGTGGAAGGTAACTGGTCTCAATCTGGAGGCGCTGACGTGACTAGAAATCCCACCGTTGCT",
+        "EVORAO:sequenceReference": {
+          "@type": "EVORAO:SequenceReference",
+          "EVORAO:sequenceProvider": "GenBank",
+          "EVORAO:accessionNumber": "EF614258"
+        }
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -5907,7 +5908,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pending",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
       "EVORAO:storageConditions": "Nuclease-Free Water -80C",
@@ -5940,6 +5940,10 @@
         "diagnostic reagent",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pending"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -6018,7 +6022,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pending",
       "EVORAO:regionEncompassedInThisProduct": "pending",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
@@ -6054,6 +6057,10 @@
         "cloned nucleic acid",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pending"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -6132,7 +6139,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pending",
       "EVORAO:regionEncompassedInThisProduct": "pending",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
@@ -6168,6 +6174,10 @@
         "cloned nucleic acid",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pending"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -6238,7 +6248,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pend",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
       "EVORAO:shippingConditions": "Dry ice",
@@ -6273,6 +6282,10 @@
         "diagnostic reagent",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pend"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -6343,7 +6356,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pending",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Fully sequenced",
       "EVORAO:shippingConditions": "Dry ice",
@@ -6378,6 +6390,10 @@
         "diagnostic reagent",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pending"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
@@ -6456,7 +6472,6 @@
         "@type": "EVORAO:RiskGroup",
         "dcterms:title": "RG1"
       },
-      "EVORAO:sequence": "pending",
       "EVORAO:regionEncompassedInThisProduct": "pending",
       "EVORAO:sequenceChecked": true,
       "EVORAO:sequencing": "Partly sequenced",
@@ -6491,6 +6506,10 @@
         "cloned nucleic acid",
         "derived product"
       ],
+      "EVORAO:sequence": {
+        "@type": "EVORAO:Sequence",
+        "EVORAO:sequenceFasta": "pending"
+      },
       "EVORAO:pathogenIdentification": {
         "@type": "EVORAO:PathogenIdentification",
         "EVORAO:pathogenName": {
