@@ -556,6 +556,76 @@ def normalize_eva_method_labels(record, changes):
         changes["evaControlledTerm:" + field] += 1
 
 
+def eva_sop_file(value, changes):
+    if not isinstance(value, str) or not value.strip() or any(c.isspace() for c in value):
+        return value
+    try:
+        url = urlsplit(value)
+    except ValueError:
+        return value
+    if url.scheme not in ("http", "https") or not url.hostname:
+        return value
+    name = unquote(url.path.rsplit("/", 1)[-1])
+    if not name.lower().endswith(".pdf"):
+        return value
+    changes["evaSopPdfAsFile"] += 1
+    return {"@type": "EVORAO:File", "foaf:name": name,
+            "EVORAO:contentUrl": value, "EVORAO:format": "application/pdf"}
+
+
+def preserve_bundle_variant_labels(record, changes):
+    note = record.get("skos:note", "")
+    if not isinstance(note, str):
+        return
+    for identification in as_list(record.get("EVORAO:pathogenIdentification")):
+        if not isinstance(identification, dict) or "@id" in identification:
+            continue
+        variants = identification.get("EVORAO:variant")
+        if not isinstance(variants, list) or len(variants) < 2:
+            continue
+        if not all(isinstance(v, dict) and set(v) == {"@type", "dcterms:title"}
+                   and v["@type"] == "EVORAO:Variant" and isinstance(v["dcterms:title"], str)
+                   and v["dcterms:title"].strip() for v in variants):
+            continue
+        labels = list(dict.fromkeys(v["dcterms:title"] for v in variants))
+        if len(labels) == 1:
+            identification["EVORAO:variant"] = variants[0]
+        else:
+            caption = "Variants listed by EVA for this bundle: " + "; ".join(labels)
+            note = note + "\n" + caption if note else caption
+            record["skos:note"] = note
+            del identification["EVORAO:variant"]
+        changes["evaBundleVariantList"] += 1
+
+
+EVA_TAG_LABELS = {"His Cterm", "His Nterm", "FLAG-Tag", "Strep", "GST", "TRX"}
+
+
+def align_eva_product_fields(record, changes):
+    kind = record.get("@type")
+    if kind in ("EVORAO:Virus", "EVORAO:NucleicAcid", "EVORAO:Antibody", "EVORAO:DetectionKit"):
+        if "EVORAO:specialFeature" in record:
+            del record["EVORAO:specialFeature"]
+            changes["evaSpecialFeatureOutsideReleaseDomain"] += 1
+    if kind == "EVORAO:Bundle":
+        preserve_bundle_variant_labels(record, changes)
+    if kind == "EVORAO:DetectionKit" and "EVORAO:standardOperatingProcedureFile" in record:
+        field = "EVORAO:standardOperatingProcedureFile"
+        value = record[field]
+        record[field] = ([eva_sop_file(item, changes) for item in value]
+                         if isinstance(value, list) else eva_sop_file(value, changes))
+    if kind in ("EVORAO:Protein", "EVORAO:NucleicAcid"):
+        field = "EVORAO:tagSequence"
+        value = record.get(field)
+        if value == "No Tag" and isinstance(record.get("skos:note", ""), str):
+            note = record.get("skos:note", "")
+            record["skos:note"] = (note + "\n" if note else "") + "EVA tag annotation: No Tag"
+            del record[field]
+            changes["evaExplicitNoTag"] += 1
+        elif isinstance(value, str) and value in EVA_TAG_LABELS:
+            record[field] = labelled_reference(value, "EVORAO:TagSequence", changes)
+
+
 def normalize_source_fields(record, source, changes, doi_repairs=None):
     if source == "ERINHA":
         identification = record.get("EVORAO:pathogenIdentification")
@@ -575,6 +645,7 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
                 identification["EVORAO:pathogenType"] = "Virus"
                 changes["classFromDeclaredVirusesTaxon"] += 1
     if source == "European Virus Archive":
+        align_eva_product_fields(record, changes)
         correct_eva_country_caption(record, changes)
         normalize_eva_method_labels(record, changes)
         normalize_eva_sequence_notice(record, changes)
@@ -952,6 +1023,13 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                             and member["@id"] not in catalogue):
                         mark_unreported_eva_text(member, supplied, changes)
             reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root)
+            if source.get("search:publisherName") == "ERINHA":
+                for identification in as_list(record.get("EVORAO:pathogenIdentification")):
+                    if (isinstance(identification, dict) and "@id" not in identification
+                            and identification.get("@type") == "EVORAO:PathogenIdentification"
+                            and "EVORAO:pathogenType" not in identification):
+                        identification["EVORAO:pathogenType"] = "Virus"
+                        changes["erinhaVirusCatalogueScope"] += 1
             for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin")):
                 if isinstance(origin, dict):
                     for part in as_list(origin.get("EVORAO:biologicalPartOrigin")):

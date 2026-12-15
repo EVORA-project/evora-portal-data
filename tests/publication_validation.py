@@ -16,6 +16,51 @@ from scripts.ictv_parent_annotations import index_terms, missing_parents, parent
 
 
 class PublicationTests(unittest.TestCase):
+    def test_source_scoped_publication_fields(self):
+        def project(kind, fields, source="European Virus Archive"):
+            node = {"@id": "urn:fixture:source", "@type": "EVORAO:" + kind,
+                    "search:publisherName": source, **fields}
+            return publication_document({"@context": {}, "@graph": [node]})["@graph"][0]
+
+        sop = "EVORAO:standardOperatingProcedureFile"
+        url = "https://example.org/files/Quality%20control.PDF?version=1"
+        for value in (url, [url]):
+            doc = project("DetectionKit", {sop: value})[sop]
+            obj = doc[0] if isinstance(doc, list) else doc
+            self.assertEqual(obj, {"@type": "EVORAO:File", "foaf:name": "Quality control.PDF",
+                                   "EVORAO:contentUrl": url, "EVORAO:format": "application/pdf"})
+        for value in ("https://example.org/page?file=doc.pdf", "not a URL", {"@id": "urn:existing"}):
+            self.assertEqual(project("DetectionKit", {sop: value})[sop], value)
+        tag = "EVORAO:tagSequence"
+        self.assertEqual(project("Protein", {tag: "Strep"})[tag], {"@type": "EVORAO:TagSequence",
+                                                                   "dcterms:title": "Strep"})
+        doc = project("Protein", {tag: "No Tag", "skos:note": "Original note"})
+        self.assertNotIn(tag, doc)
+        self.assertEqual(doc["skos:note"], "Original note\nEVA tag annotation: No Tag")
+        self.assertEqual(project("Protein", {tag: "Unrecognized"})[tag], "Unrecognized")
+        feature = "EVORAO:specialFeature"
+        self.assertNotIn(feature, project("Antibody", {feature: "example"}))
+        self.assertEqual(project("Protein", {feature: "example"})[feature], "example")
+        self.assertIn(feature, project("Antibody", {feature: "example"}, "Other"))
+
+        pid, kind = "EVORAO:pathogenIdentification", "EVORAO:pathogenType"
+        ids = [{"@type": "EVORAO:PathogenIdentification"},
+               {"@type": "EVORAO:PathogenIdentification", kind: "Bacterium"},
+               {"@id": "urn:fixture:existing", "@type": "EVORAO:PathogenIdentification"}]
+        observed = project("Service", {pid: ids}, "ERINHA")[pid]
+        self.assertEqual([o.get(kind) for o in observed], ["Virus", "Bacterium", None])
+        self.assertNotIn(kind, project("Service", {pid: ids}, "Other")[pid][0])
+
+        variant = "EVORAO:variant"
+        labels = [{"@type": "EVORAO:Variant", "dcterms:title": label} for label in ("A", "B")]
+        bundle = {pid: {"@type": "EVORAO:PathogenIdentification", variant: labels}}
+        doc = project("Bundle", bundle)
+        self.assertNotIn(variant, doc[pid])
+        self.assertIn("A; B", doc["skos:note"])
+        self.assertEqual(project("Service", bundle)[pid][variant], labels)
+        labels[0]["@id"] = "urn:fixture:variant"
+        self.assertEqual(project("Bundle", bundle)[pid][variant], labels)
+
     def test_recombinant_default_only_on_unambiguous_eva_protein(self):
         flag = "EVORAO:recombinantMaterial"
         origin_key = "EVORAO:biologicalMaterialOrigin"
