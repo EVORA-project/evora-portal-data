@@ -33,6 +33,34 @@ def sample_collection():
 
 
 class EvaMergeTests(unittest.TestCase):
+    def test_eva_display_date_repair_requires_exact_parser_result(self):
+        field, before = "EVORAO:collectionDate", "EVORAO:collectedBeforeDate"
+        origins, parts = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"
+        def record(sku, outer, inner):
+            return {"EVORAO:refSku": sku, field: outer, "search:collectionDate": inner,
+                    origins: {parts: {"@type": "EVORAO:NaturalPartOrigin", field: inner}}}
+        row = record("006N-00921", "2010-09-01", "2026-09-02")
+        self.assertTrue(eva.reconcile_eva_collection_date(row, 2026))
+        self.assertEqual(row[origins][parts][field], "2010-09-01")
+        self.assertEqual(row["search:collectionDate"], "2010-09-01")
+        self.assertIs(row[origins][parts][before], True)
+        self.assertFalse(eva.reconcile_eva_collection_date(row, 2026))
+        other = record("example", "2010-09-01", "2026-09-02")
+        self.assertTrue(eva.reconcile_eva_collection_date(other, 2026))
+        self.assertNotIn(before, other[origins][parts])
+        explicit = record("006N-00921", "2010-09-01", "2026-09-02")
+        explicit[origins][parts][before] = False
+        eva.reconcile_eva_collection_date(explicit, 2026)
+        self.assertIs(explicit[origins][parts][before], False)
+        multiple = record("example", "2010-09-01", "2026-09-02")
+        multiple[origins][parts] = [multiple[origins][parts], {"@type": "EVORAO:NaturalPartOrigin"}]
+        for case in (multiple, record("example", "2010-09-01", "2026-09-03"),
+                     record("example", "1969-09-01", "2026-09-02"),
+                     record("example", "unknown", "2026-09-02")):
+            snapshot = copy.deepcopy(case)
+            self.assertFalse(eva.reconcile_eva_collection_date(case, 2026))
+            self.assertEqual(case, snapshot)
+
     def test_merge_repairs_split_variant_from_paginated_source(self):
         def variant(label):
             return {"@type": "EVORAO:Variant", "dcterms:title": label}

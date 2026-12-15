@@ -14,10 +14,12 @@ from urllib.request import Request, urlopen
 
 
 if __package__:
+    from .eva_collection_dates import calendar_day, reconcile_eva_collection_date
     from .eva_variant_labels import restore_eva_variant_label
     from .erinha_taxonomy import normalize_service_scope
     from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 else:
+    from eva_collection_dates import calendar_day, reconcile_eva_collection_date
     from eva_variant_labels import restore_eva_variant_label
     from erinha_taxonomy import normalize_service_scope
     from ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
@@ -1010,6 +1012,9 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     if generated is None:
         generated = Counter()
     catalogue = {item["@id"]: item for item in portal["@graph"]}
+    modified = next((item.get("dcterms:modified") for item in portal["@graph"]
+                     if item.get("@type") == "dcat:Catalog"), None)
+    export_day = calendar_day(modified[:10]) if isinstance(modified, str) else None
     aliases = eva_kit_member_aliases(portal["@graph"], catalogue)
     signatures = bundle_collection_signatures(portal["@graph"])
     members = collection_members(portal["@graph"])
@@ -1022,6 +1027,9 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     for source in portal["@graph"]:
         record = convert(source, changes)
         if source["@type"] != "dcat:Catalog":
+            if source.get("search:publisherName") == "European Virus Archive":
+                if reconcile_eva_collection_date(record, export_day.year if export_day else None):
+                    changes["evaCollectionDateReconciled"] += 1
             normalize_source_fields(record, source.get("search:publisherName"), changes, doi_repairs)
             attribute_service_homepages(record, source.get("search:publisherName"), changes)
             if source.get("search:publisherName") == "FAIRsharing":
