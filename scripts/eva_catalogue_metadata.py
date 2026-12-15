@@ -1,4 +1,4 @@
-"""Repair confirmed splits of EVA vocabulary labels in paginated and archived exports."""
+"""Align EVA catalogue metadata in paginated and archived exports."""
 
 # EVA exports the two sides of this single vocabulary label as separate nodes.
 EVA_BETA_VARIANT_LABEL = "20H/501Y.V2/Beta, V2 (B.1.351)"
@@ -30,3 +30,17 @@ def restore_eva_variant_label(record):
         if len(restored) < len(variants):
             identification["EVORAO:variant"] = restored[0] if len(restored) == 1 else restored
     return count
+
+
+def combine_originator_credit(record):
+    field = "EVORAO:originator"
+    originators = record.get(field)
+    if not isinstance(originators, list) or len(originators) < 2:
+        return False
+    if not all(isinstance(item, dict) and set(item) == {"@type", "foaf:name"}
+               and item["@type"] == "EVORAO:Originator" and isinstance(item["foaf:name"], str)
+               and item["foaf:name"].strip() for item in originators):
+        return False
+    record[field] = {"@type": "EVORAO:Originator",
+                     "foaf:name": ", ".join(item["foaf:name"] for item in originators)}
+    return True

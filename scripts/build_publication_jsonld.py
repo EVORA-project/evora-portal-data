@@ -15,12 +15,12 @@ from urllib.request import Request, urlopen
 
 if __package__:
     from .eva_collection_dates import calendar_day, reconcile_eva_collection_date
-    from .eva_variant_labels import restore_eva_variant_label
+    from .eva_catalogue_metadata import combine_originator_credit, restore_eva_variant_label
     from .erinha_taxonomy import normalize_service_scope
     from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 else:
     from eva_collection_dates import calendar_day, reconcile_eva_collection_date
-    from eva_variant_labels import restore_eva_variant_label
+    from eva_catalogue_metadata import combine_originator_credit, restore_eva_variant_label
     from erinha_taxonomy import normalize_service_scope
     from ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 
@@ -661,6 +661,8 @@ def normalize_source_fields(record, source, changes, doi_repairs=None):
                 identification["EVORAO:pathogenType"] = "Virus"
                 changes["classFromDeclaredVirusesTaxon"] += 1
     if source == "European Virus Archive":
+        if combine_originator_credit(record):
+            changes["evaSingleOriginatorCredit"] += 1
         align_eva_product_fields(record, changes)
         correct_eva_country_caption(record, changes)
         normalize_eva_method_labels(record, changes)

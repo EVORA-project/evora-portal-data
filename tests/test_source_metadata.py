@@ -33,6 +33,21 @@ def sample_collection():
 
 
 class EvaMergeTests(unittest.TestCase):
+    def test_originator_credit_preserves_all_source_names_in_order(self):
+        field = "EVORAO:originator"
+        def credit(name):
+            return {"@type": "EVORAO:Originator", "foaf:name": name}
+
+        row = {field: [credit("Unit A, Example"), credit("Unit B")]}
+        self.assertTrue(eva.combine_originator_credit(row))
+        self.assertEqual(row[field], credit("Unit A, Example, Unit B"))
+        self.assertFalse(eva.combine_originator_credit(row))
+        for value in (credit("A"), [credit("A"), {**credit("B"), "@id": "urn:fixture:b"}],
+                      [credit("A"), {**credit("B"), "foaf:homepage": "https://example.org/"}]):
+            original = {field: copy.deepcopy(value)}
+            self.assertFalse(eva.combine_originator_credit(original))
+            self.assertEqual(original[field], value)
+
     def test_eva_display_date_repair_requires_exact_parser_result(self):
         field, before = "EVORAO:collectionDate", "EVORAO:collectedBeforeDate"
         origins, parts = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"

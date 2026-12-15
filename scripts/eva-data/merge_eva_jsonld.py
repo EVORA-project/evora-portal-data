@@ -10,7 +10,7 @@ from typing import Any, Dict, List
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from eva_collection_dates import reconcile_eva_collection_date
-from eva_variant_labels import restore_eva_variant_label
+from eva_catalogue_metadata import combine_originator_credit, restore_eva_variant_label
 
 PAGES_DIR = "data/eva/pages"
 MERGED_PATH = "data/eva/eva_merged.jsonld"
@@ -96,12 +96,15 @@ def main() -> int:
     merged_graph = list(unique.values())
     restored = 0
     collection_dates = 0
+    originator_credits = 0
     export_year = date.today().year
     for entity in merged_graph:
         add_eva_metadata_license(entity)
         restored += restore_eva_variant_label(entity)
+        originator_credits += combine_originator_credit(entity)
         collection_dates += reconcile_eva_collection_date(entity, export_year)
-    print(f"EVA variant labels restored: {restored}; collection date records reconciled: {collection_dates}")
+    print(f"EVA variant labels restored: {restored}; collection date records reconciled: {collection_dates}; "
+          f"originator credits combined: {originator_credits}")
 
     os.makedirs(os.path.dirname(MERGED_PATH), exist_ok=True)
     merged = {"@context": context, "@graph": merged_graph}
