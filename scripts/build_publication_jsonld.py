@@ -641,8 +641,28 @@ def preserve_bundle_variant_labels(record, changes):
 EVA_TAG_LABELS = {"His Cterm", "His Nterm", "FLAG-Tag", "Strep", "GST", "TRX"}
 
 
+def remove_redundant_eva_accession(record, changes):
+    field = "EVORAO:accessionNumber"
+    outer = as_list(record.get(field))
+    if not outer or not all(isinstance(value, str) and value.strip() for value in outer):
+        return
+    supplied = set()
+    for sequence in as_list(record.get("EVORAO:sequence")):
+        if not isinstance(sequence, dict) or sequence.get("@type") != "EVORAO:Sequence":
+            continue
+        for ref in as_list(sequence.get("EVORAO:sequenceReference")):
+            if (isinstance(ref, dict) and ref.get("@type") == "EVORAO:SequenceReference"
+                    and ref.get("EVORAO:sequenceProvider") == "GenBank"):
+                supplied.update(value for value in as_list(ref.get(field)) if isinstance(value, str))
+    if supplied.issuperset(outer):
+        del record[field]
+        changes["evaDuplicateProductAccessionRemoved"] += 1
+
+
 def align_eva_product_fields(record, changes):
     kind = record.get("@type")
+    if kind in ("EVORAO:Virus", "EVORAO:NucleicAcid", "EVORAO:Protein", "EVORAO:Antibody", "EVORAO:Hybridoma"):
+        remove_redundant_eva_accession(record, changes)
     if kind in ("EVORAO:Virus", "EVORAO:NucleicAcid", "EVORAO:Antibody", "EVORAO:DetectionKit"):
         if "EVORAO:specialFeature" in record:
             del record["EVORAO:specialFeature"]

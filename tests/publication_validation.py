@@ -644,6 +644,25 @@ class PublicationTests(unittest.TestCase):
         self.assertIn("Sequence information is absent from this export.", missing["skos:note"])
         self.assertEqual(apply({field: {**seq, fasta: "source literal"}})[field][fasta], "source literal")
 
+    def test_remove_only_fully_duplicated_eva_product_accessions(self):
+        field, sequence, reference = "EVORAO:accessionNumber", "EVORAO:sequence", "EVORAO:sequenceReference"
+        def project(root, nested, provider="GenBank", source="European Virus Archive"):
+            ref = {"@type": "EVORAO:SequenceReference", "EVORAO:sequenceProvider": provider, field: nested}
+            node = {"@id": "urn:fixture:duplicate", "@type": "EVORAO:Protein", "search:publisherName": source,
+                    field: root, sequence: {"@type": "EVORAO:Sequence", reference: ref}}
+            return publication_document({"@context": {}, "@graph": [node]})["@graph"][0]
+        for value in ("example", ["example", "other"]):
+            result = project(value, value)
+            self.assertNotIn(field, result)
+            self.assertEqual(result[sequence][reference][field], value)
+        result = project(42, 42)
+        self.assertNotIn(field, result)
+        self.assertEqual(result[sequence][reference][field], "42")
+        for result in (project(["example", "other"], "example"), project("example", "different"),
+                       project("example", "example", provider="Other"),
+                       project("example", "example", source="Other")):
+            self.assertIn(field, result)
+
     def test_provider_confirmed_protein_page_reference(self):
         field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
         link = "https://www.european-virus-archive.com/protein/example"
