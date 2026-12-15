@@ -58,6 +58,8 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(variant, doc[pid])
         self.assertIn("A; B", doc["skos:note"])
         self.assertEqual(project("Service", bundle)[pid][variant], labels)
+        separate = {pid: [bundle[pid], {"@type": "EVORAO:PathogenIdentification"}]}
+        self.assertEqual(project("Bundle", separate)[pid][0][variant], labels)
         labels[0]["@id"] = "urn:fixture:variant"
         self.assertEqual(project("Bundle", bundle)[pid][variant], labels)
 

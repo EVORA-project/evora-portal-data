@@ -577,25 +577,28 @@ def preserve_bundle_variant_labels(record, changes):
     note = record.get("skos:note", "")
     if not isinstance(note, str):
         return
-    for identification in as_list(record.get("EVORAO:pathogenIdentification")):
-        if not isinstance(identification, dict) or "@id" in identification:
-            continue
-        variants = identification.get("EVORAO:variant")
-        if not isinstance(variants, list) or len(variants) < 2:
-            continue
-        if not all(isinstance(v, dict) and set(v) == {"@type", "dcterms:title"}
-                   and v["@type"] == "EVORAO:Variant" and isinstance(v["dcterms:title"], str)
-                   and v["dcterms:title"].strip() for v in variants):
-            continue
-        labels = list(dict.fromkeys(v["dcterms:title"] for v in variants))
-        if len(labels) == 1:
-            identification["EVORAO:variant"] = variants[0]
-        else:
-            caption = "Variants listed by EVA for this bundle: " + "; ".join(labels)
-            note = note + "\n" + caption if note else caption
-            record["skos:note"] = note
-            del identification["EVORAO:variant"]
-        changes["evaBundleVariantList"] += 1
+    identifications = as_list(record.get("EVORAO:pathogenIdentification"))
+    if len(identifications) != 1:
+        return
+    identification = identifications[0]
+    if not isinstance(identification, dict) or "@id" in identification:
+        return
+    variants = identification.get("EVORAO:variant")
+    if not isinstance(variants, list) or len(variants) < 2:
+        return
+    if not all(isinstance(v, dict) and set(v) == {"@type", "dcterms:title"}
+               and v["@type"] == "EVORAO:Variant" and isinstance(v["dcterms:title"], str)
+               and v["dcterms:title"].strip() for v in variants):
+        return
+    labels = list(dict.fromkeys(v["dcterms:title"] for v in variants))
+    if len(labels) == 1:
+        identification["EVORAO:variant"] = variants[0]
+    else:
+        caption = "Variants listed by EVA for this bundle: " + "; ".join(labels)
+        note = note + "\n" + caption if note else caption
+        record["skos:note"] = note
+        del identification["EVORAO:variant"]
+    changes["evaBundleVariantList"] += 1
 
 
 EVA_TAG_LABELS = {"His Cterm", "His Nterm", "FLAG-Tag", "Strep", "GST", "TRX"}
