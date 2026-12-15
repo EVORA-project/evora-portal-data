@@ -33,6 +33,26 @@ def sample_collection():
 
 
 class EvaMergeTests(unittest.TestCase):
+    def test_merge_repairs_split_variant_from_paginated_source(self):
+        def variant(label):
+            return {"@type": "EVORAO:Variant", "dcterms:title": label}
+
+        full = "20H/501Y.V2/Beta, V2 (B.1.351)"
+        key, field = "EVORAO:pathogenIdentification", "EVORAO:variant"
+        row = {"@id": "urn:fixture:variant", key: {field: [variant(label) for label in full.split(", ")]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp)
+            page = directory / "eva_p1.jsonld"
+            before = json.dumps({"@context": {}, "@graph": [row]}).encode()
+            page.write_bytes(before)
+            output = directory / "merged.jsonld"
+            with patch.object(eva, "PAGES_DIR", directory), patch.object(eva, "MERGED_PATH", output):
+                self.assertEqual(eva.main(), 0)
+            merged, = json.loads(output.read_bytes())["@graph"]
+            self.assertEqual(merged[key][field], variant(full))
+            self.assertEqual(eva.restore_eva_variant_label(merged), 0)
+            self.assertEqual(page.read_bytes(), before)
+
     def test_merge_preserves_separate_origins_and_commas_within_titles(self):
         field = "EVORAO:suspectedEpidemiologicalOrigin"
         origin = {"@type": "EVORAO:GeographicalOrigin", "dcterms:title": "City, Region"}

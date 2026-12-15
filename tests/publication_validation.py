@@ -16,6 +16,18 @@ from scripts.ictv_parent_annotations import index_terms, missing_parents, parent
 
 
 class PublicationTests(unittest.TestCase):
+    def test_erinha_taxon_spelling_preserves_source_and_other_properties(self):
+        pid, taxon = "EVORAO:pathogenIdentification", "EVORAO:taxon"
+        original = {"@type": "EVORAO:Taxon", "dcterms:title": "Orthoeboavirus restonense"}
+        row = {"@id": "urn:fixture:spelling", "@type": "EVORAO:Service", "search:publisherName": "ERINHA",
+               pid: {"@type": "EVORAO:PathogenIdentification", taxon: original}}
+        def projected(record):
+            return publication_document({"@context": {}, "@graph": [record]})["@graph"][0][pid][taxon]
+
+        self.assertEqual(projected(row), {**original, "dcterms:title": "Orthoebolavirus restonense"})
+        self.assertEqual(original["dcterms:title"], "Orthoeboavirus restonense")
+        self.assertEqual(projected({**row, "search:publisherName": "Other"}), original)
+
     def test_confirmed_comma_inside_eva_variant_label(self):
         field = "EVORAO:variant"
         pid = "EVORAO:pathogenIdentification"

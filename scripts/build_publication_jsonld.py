@@ -14,9 +14,11 @@ from urllib.request import Request, urlopen
 
 
 if __package__:
+    from .eva_variant_labels import restore_eva_variant_label
     from .erinha_taxonomy import normalize_service_scope
     from .ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 else:
+    from eva_variant_labels import restore_eva_variant_label
     from erinha_taxonomy import normalize_service_scope
     from ictv_parent_annotations import identified_taxa, parent_ids_from_cache, verified_viruses_root
 
@@ -573,33 +575,6 @@ def eva_sop_file(value, changes):
             "EVORAO:contentUrl": value, "EVORAO:format": "application/pdf"}
 
 
-# EVA exports the two sides of this single vocabulary label as separate nodes.
-EVA_BETA_VARIANT_LABEL = "20H/501Y.V2/Beta, V2 (B.1.351)"
-
-
-def restore_eva_variant_label(record, changes):
-    pieces = [{"@type": "EVORAO:Variant", "dcterms:title": text}
-              for text in EVA_BETA_VARIANT_LABEL.split(", ")]
-    for identification in as_list(record.get("EVORAO:pathogenIdentification")):
-        if not isinstance(identification, dict) or "@id" in identification:
-            continue
-        variants = identification.get("EVORAO:variant")
-        if not isinstance(variants, list) or len(variants) < 2:
-            continue
-        restored = []
-        index = 0
-        while index < len(variants):
-            if variants[index:index + 2] == pieces:
-                restored.append({"@type": "EVORAO:Variant", "dcterms:title": EVA_BETA_VARIANT_LABEL})
-                changes["evaVariantLabelCommaRestored"] += 1
-                index += 2
-            else:
-                restored.append(variants[index])
-                index += 1
-        if len(restored) < len(variants):
-            identification["EVORAO:variant"] = restored[0] if len(restored) == 1 else restored
-
-
 def preserve_bundle_variant_labels(record, changes):
     note = record.get("skos:note", "")
     if not isinstance(note, str):
@@ -637,7 +612,9 @@ def align_eva_product_fields(record, changes):
         if "EVORAO:specialFeature" in record:
             del record["EVORAO:specialFeature"]
             changes["evaSpecialFeatureOutsideReleaseDomain"] += 1
-    restore_eva_variant_label(record, changes)
+    restored = restore_eva_variant_label(record)
+    if restored:
+        changes["evaVariantLabelCommaRestored"] += restored
     if kind == "EVORAO:Bundle":
         preserve_bundle_variant_labels(record, changes)
     if kind == "EVORAO:DetectionKit" and "EVORAO:standardOperatingProcedureFile" in record:
@@ -660,6 +637,12 @@ def align_eva_product_fields(record, changes):
 def normalize_source_fields(record, source, changes, doi_repairs=None):
     if source == "ERINHA":
         identification = record.get("EVORAO:pathogenIdentification")
+        for item in as_list(identification):
+            taxon = item.get("EVORAO:taxon") if isinstance(item, dict) else None
+            if (isinstance(taxon, dict) and taxon.get("@type") == "EVORAO:Taxon"
+                    and taxon.get("dcterms:title") == "Orthoeboavirus restonense"):
+                taxon["dcterms:title"] = "Orthoebolavirus restonense"
+                changes["erinhaTaxonLabelSpelling"] += 1
         status = normalize_service_scope(identification, record, "skos:note")
         if status:
             changes[status] += 1

@@ -3,7 +3,12 @@ import copy
 import glob
 import json
 import os
+import sys
+from pathlib import Path
 from typing import Any, Dict, List
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from eva_variant_labels import restore_eva_variant_label
 
 PAGES_DIR = "data/eva/pages"
 MERGED_PATH = "data/eva/eva_merged.jsonld"
@@ -87,8 +92,11 @@ def main() -> int:
             unique[id(e)] = e  # fallback safety
 
     merged_graph = list(unique.values())
+    restored = 0
     for entity in merged_graph:
         add_eva_metadata_license(entity)
+        restored += restore_eva_variant_label(entity)
+    print(f"EVA variant labels restored: {restored}")
 
     os.makedirs(os.path.dirname(MERGED_PATH), exist_ok=True)
     merged = {"@context": context, "@graph": merged_graph}
