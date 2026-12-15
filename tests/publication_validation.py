@@ -16,6 +16,28 @@ from scripts.ictv_parent_annotations import index_terms, missing_parents, parent
 
 
 class PublicationTests(unittest.TestCase):
+    def test_confirmed_comma_inside_eva_variant_label(self):
+        field = "EVORAO:variant"
+        pid = "EVORAO:pathogenIdentification"
+        def term(label):
+            return {"@type": "EVORAO:Variant", "dcterms:title": label}
+
+        def project(values, source="European Virus Archive"):
+            record = {"@id": "urn:fixture:variant", "@type": "EVORAO:DetectionKit",
+                      "search:publisherName": source, pid: {"@type": "EVORAO:PathogenIdentification",
+                                                            field: values}}
+            return publication_document({"@context": {}, "@graph": [record]})["@graph"][0][pid][field]
+
+        left, right = term("20H/501Y.V2/Beta"), term("V2 (B.1.351)")
+        full = term("20H/501Y.V2/Beta, V2 (B.1.351)")
+        other = term("Another variant")
+        self.assertEqual(project([left, right]), full)
+        self.assertEqual(project([other, left, right]), [other, full])
+        self.assertEqual(project(full), full)
+        for values in ([right, left], [left, other, right], [left, {**right, "@id": "urn:fixture:named"}]):
+            self.assertEqual(project(values), values)
+        self.assertEqual(project([left, right], source="Other"), [left, right])
+
     def test_source_scoped_publication_fields(self):
         def project(kind, fields, source="European Virus Archive"):
             node = {"@id": "urn:fixture:source", "@type": "EVORAO:" + kind,
