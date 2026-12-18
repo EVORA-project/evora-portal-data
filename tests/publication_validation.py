@@ -664,23 +664,34 @@ class PublicationTests(unittest.TestCase):
             self.assertIn(field, result)
 
     def test_provider_confirmed_protein_page_reference(self):
+        from unittest.mock import patch
+        from scripts.build_publication_jsonld import EVA_DOCUMENTED_PROTEINS
+
         field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
         link = "https://www.european-virus-archive.com/protein/example"
         ref = "EVORAO:externalRelatedReference"
         row = {"@id": "urn:fixture:protein-page", "@type": "EVORAO:Protein",
-               "search:publisherName": "European Virus Archive", "EVORAO:refSku": "006P-01990",
+               "search:publisherName": "European Virus Archive", "EVORAO:refSku": "fixture",
                "EVORAO:accessPointUrl": link, ref: {"@id": "urn:fixture:previous-reference"}}
         def project(record):
             return publication_document({"@context": {}, "@graph": [record]})["@graph"][0]
-        result = project(row)
-        self.assertEqual(result[field], {"@type": "EVORAO:Sequence"})
+        with patch.dict(EVA_DOCUMENTED_PROTEINS, {"fixture": hashlib.sha256(link.encode()).hexdigest()}):
+            result = project(row)
+            self.assertNotIn(field, project({**row, "EVORAO:accessPointUrl": link + "-changed"}))
+            self.assertNotIn(field, project({**row, "search:publisherName": "Other"}))
+            self.assertNotIn(field, project({**row, "EVORAO:refSku": "unconfirmed"}))
+            self.assertEqual(project({**row, field: result[field], ref: result[ref]})[ref], result[ref])
+            supplied = {"@type": "EVORAO:Sequence", fasta: "fixture"}
+            explicit = project({**row, field: supplied})
+            self.assertEqual(explicit[field], supplied)
+            self.assertEqual(explicit[ref], row[ref])
+        self.assertEqual(result[field]["@type"], "EVORAO:Sequence")
+        self.assertEqual(result[field]["dcterms:publisher"]["foaf:name"], "European Virus Archive")
+        self.assertNotIn(fasta, result[field])
         old, source = result[ref]
         self.assertEqual(old, row[ref])
         self.assertEqual(source["EVORAO:referenceProviderPrefix"] + source["EVORAO:reference"], link)
-        self.assertNotIn(field, project({**row, "EVORAO:refSku": "unconfirmed"}))
-        self.assertNotIn(field, project({**row, "EVORAO:accessPointUrl": "https://example.org/"}))
-        supplied = {"@type": "EVORAO:Sequence", fasta: "fixture"}
-        self.assertEqual(project({**row, field: supplied})[field], supplied)
+        self.assertNotIn(field, project(row))
 
     def test_declared_sequence_can_omit_payload_in_release_shape(self):
         from pyshacl import validate

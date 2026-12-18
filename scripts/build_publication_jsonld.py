@@ -461,15 +461,18 @@ def verified_doi_prefixes(portal, lookup=crossref_doi):
     return repairs
 
 
-# EVA has confirmed sequence documentation on the supplier page for these protein records.
-EVA_DOCUMENTED_PROTEINS = {"006P-01990"}
+# Only refer to the exact EVA page on which the documentation was verified.
+EVA_DOCUMENTED_PROTEINS = json.loads(
+    (Path(__file__).parent / "eva-data" / "verified-protein-pages.json").read_bytes()
+)["urlSha256BySku"]
 
 
 def reference_documented_protein_page(record, changes):
-    if record.get("@type") != "EVORAO:Protein" or record.get("EVORAO:refSku") not in EVA_DOCUMENTED_PROTEINS:
+    sku = record.get("EVORAO:refSku")
+    if record.get("@type") != "EVORAO:Protein" or not isinstance(sku, str):
         return False
     url = record.get("EVORAO:accessPointUrl")
-    if not isinstance(url, str):
+    if not isinstance(url, str) or hashlib.sha256(url.encode()).hexdigest() != EVA_DOCUMENTED_PROTEINS.get(sku):
         return False
     prefix = "https://www.european-virus-archive.com/"
     if not url.startswith(prefix + "protein/") or not url[len(prefix + "protein/"):].strip("/"):
@@ -482,7 +485,10 @@ def reference_documented_protein_page(record, changes):
     if page not in references:
         references.append(page)
     record["EVORAO:externalRelatedReference"] = references
-    record["EVORAO:sequence"] = {"@type": "EVORAO:Sequence"}
+    record["EVORAO:sequence"] = {
+        "@type": "EVORAO:Sequence",
+        "dcterms:publisher": {"@type": "foaf:Organization", "foaf:name": "European Virus Archive"},
+    }
     changes["evaProteinSequenceDocumentedOnProductPage"] += 1
     return True
 
