@@ -718,6 +718,24 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(country, one)
         self.assertEqual(many[country], row[country])
 
+    def test_eva_catalogue_notice_is_documentation_only(self):
+        field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+        row = {"@id": "urn:fixture:documentation", "@type": "EVORAO:Virus",
+               "search:publisherName": "European Virus Archive", "skos:note": "Original",
+               "EVORAO:accessPointUrl": "https://example.org/fixture"}
+        def project(item):
+            return publication_document({"@context": {}, "@graph": [item]})["@graph"][0]
+        result = project(row)
+        self.assertEqual(row["skos:note"], "Original")
+        self.assertTrue(result["skos:note"].startswith("Original\nNo product-level sequence"))
+        self.assertIn("EVA catalogue", result["skos:note"])
+        self.assertNotIn(field, result)
+        self.assertNotIn(fasta, result)
+        self.assertEqual(project({**row, "skos:note": result["skos:note"]})["skos:note"], result["skos:note"])
+        for extra in ({field: {"@type": "EVORAO:Sequence"}}, {fasta: "fixture"},
+                      {"search:publisherName": "Other"}, {"EVORAO:accessPointUrl": ""}):
+            self.assertEqual(project({**row, **extra})["skos:note"], "Original")
+
     def test_eva_sequence_notice_requires_a_source_signal(self):
         field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
         seq = {"@type": "EVORAO:Sequence"}

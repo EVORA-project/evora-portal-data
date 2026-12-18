@@ -505,11 +505,25 @@ def reference_documented_protein_page(record, changes):
     return True
 
 
+def add_eva_catalogue_notice(record, changes):
+    field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+    if record.get("@type") == "EVORAO:Virus":
+        # A note about this record is not a sequence assertion. A nested part
+        # can carry its own references independently of the product record.
+        caption = "No product-level sequence is included in this export. See the EVA catalogue for metadata."
+        note = record.get("skos:note", "")
+        if (field not in record and fasta not in record and record.get("EVORAO:accessPointUrl")
+                and isinstance(note, str) and caption not in note.splitlines()):
+            record["skos:note"] = note + "\n" + caption if note else caption
+            changes["evaProductSequenceMetadataNotice"] += 1
+
+
 def normalize_eva_sequence_notice(record, changes):
     """Recognize an explicit source-page notice without interpreting sequence content."""
+    field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
     if record.get("@type") not in ("EVORAO:Protein", "EVORAO:NucleicAcid"):
         return
-    field, fasta = "EVORAO:sequence", "EVORAO:sequenceFasta"
+
     def source_notice(value):
         return isinstance(value, str) and value.strip().casefold().rstrip(".") == "see eva website"
 
@@ -1232,6 +1246,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             publisher = source.get("search:publisherName")
             if publisher and "dcterms:publisher" not in record:
                 record["dcterms:publisher"] = {"@type": "foaf:Organization", "foaf:name": publisher}
+            if source.get("search:publisherName") == "European Virus Archive":
+                add_eva_catalogue_notice(record, changes)
         graph.append(record)
     return {"@context": context, "@graph": graph}
 
