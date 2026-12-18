@@ -827,6 +827,34 @@ class PublicationTests(unittest.TestCase):
         self.assertNotIn(field, doc)
         self.assertEqual(doc[origin][key], [natural("A"), natural("B")])
 
+    def test_eva_recombinant_provenance_prefers_complete_part_values(self):
+        country, date = "EVORAO:countryOfCollection", "EVORAO:collectionDate"
+        origin, key = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"
+        def part(name, day):
+            return {"@type": "EVORAO:NaturalPartOrigin", date: day,
+                    country: {"@type": "EVORAO:Country", "dcterms:title": name}}
+        a, b = part("A", "2000-01-02"), part("B", "2001-02-03")
+        def project(parts, flag=True, publisher="European Virus Archive"):
+            row = {"@id": "urn:fixture:origin", "@type": "EVORAO:NucleicAcid",
+                   "search:publisherName": publisher, country: "Legacy", date: "1998-01-01",
+                   origin: {"@type": "EVORAO:BiologicalMaterialOrigin",
+                            "EVORAO:recombinantMaterial": flag, key: parts}}
+            original = copy.deepcopy(row)
+            result, = publication_document({"@context": {}, "@graph": [row]})["@graph"]
+            self.assertEqual(row, original)
+            return result
+        for parts in ([a], [a, b]):
+            result = project(parts)
+            self.assertNotIn(country, result)
+            self.assertNotIn(date, result)
+            self.assertEqual([p[country] for p in result[origin][key]], [p[country] for p in parts])
+            self.assertEqual([p[date]["@value"][:10] for p in result[origin][key]], [p[date] for p in parts])
+        for result in (project([a], False), project([a], publisher="Other"),
+                       project([a, {"@type": "EVORAO:NaturalPartOrigin"}]),
+                       project([part(" ", "invalid")])):
+            self.assertEqual(result[country], "Legacy")
+            self.assertEqual(result[date], "1998-01-01")
+
     def test_ictv_taxonomy_descriptions_use_the_taxonomy_release(self):
         taxonomy = {"@type": "EVORAO:Taxonomy", "dcterms:title": "ICTV", "dcat:version": "MSL41"}
         variants = [taxonomy, {**taxonomy, "dcat:version": "MSL36", "dct:description": " "},

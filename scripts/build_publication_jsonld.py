@@ -359,11 +359,11 @@ def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=Non
                 parent["EVORAO:taxonomicId"] = identifier
                 changes["parentIdFromCache"] += 1
 
-    # These classes permit the properties on NaturalPartOrigin only. Keep
-    # competing or ambiguous assertions for curation instead of choosing one.
+    # These classes permit the properties on NaturalPartOrigin only.
     if record.get("@type") not in ("EVORAO:Virus", "EVORAO:NucleicAcid"):
         return
-    parts = [part for origin in as_list(record.get("EVORAO:biologicalMaterialOrigin"))
+    origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
+    parts = [part for origin in origins
              if isinstance(origin, dict) for part in as_list(origin.get("EVORAO:biologicalPartOrigin"))]
     if not all(isinstance(part, dict) and part.get("@type") in ("EVORAO:NaturalPartOrigin", "EVORAO:SyntheticPartOrigin")
                for part in parts):
@@ -371,6 +371,11 @@ def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=Non
     natural = [part for part in parts if part["@type"] == "EVORAO:NaturalPartOrigin"]
     if not natural or (len(natural) > 1 and not eva_provenance):
         return
+    # EVA records the authoritative provenance on each natural part of a
+    # recombinant item. Do not spread a root value across incomplete parts.
+    prefer_parts = (eva_provenance and len(origins) == 1 and "@id" not in origins[0]
+                    and origins[0].get("EVORAO:recombinantMaterial") is True
+                    and all("@id" not in part for part in natural))
     for field in ("EVORAO:collectionDate", "EVORAO:countryOfCollection"):
         outer = record.get(field)
         if not isinstance(outer, str) or not outer.strip():
@@ -382,6 +387,12 @@ def reconcile_record(record, parent_ids, classes, genera, changes, ncbi_root=Non
             # The natural parts retain each individual assertion, including distinct countries.
             del record[field]
             changes["duplicateOriginFieldRemoved:" + field] += 1
+        elif prefer_parts and all(
+            calendar_day(value) if field == "EVORAO:collectionDate" else isinstance(value, str) and value.strip()
+            for value in supplied
+        ):
+            del record[field]
+            changes["evaNaturalPartOverridesRoot:" + field] += 1
         elif (len(natural) == 1 and field not in natural[0] and "@id" not in natural[0]
               and (len(parts) == 1 or eva_provenance)
               and not any(field in part for part in parts if part is not natural[0])):
