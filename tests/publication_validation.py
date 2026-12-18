@@ -352,6 +352,69 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(conflicting, {part: natural, flag: True})
         self.assertEqual(changes["originCaptionConflict"], 1)
 
+    def test_inline_part_containment_is_local_and_lossless(self):
+        origin, key = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"
+        wrapper, label = "EVORAO:recombinantPartIdentification", "EVORAO:partIdentification"
+        field = "EVORAO:descriptionOfModificationsMadeFromTheReferenceSequences"
+        ref = "EVORAO:sequence"
+        a = {"@type": "EVORAO:NaturalPartOrigin", label: "first", ref: {"@type": "EVORAO:Sequence"}}
+        b = {"@type": "EVORAO:SyntheticPartOrigin", label: "second"}
+        def project(parts, publisher="European Virus Archive"):
+            row = {"@id": "urn:fixture:part", "@type": "EVORAO:Protein", field: "credit",
+                   "search:publisherName": publisher,
+                   origin: {"@type": "EVORAO:BiologicalMaterialOrigin", key: parts}}
+            original = copy.deepcopy(row)
+            result, = publication_document({"@context": {}, "@graph": [row]})["@graph"]
+            self.assertEqual(row, original)
+            return result
+        row = project([a, b])
+        first, second = row[origin][key]
+        self.assertEqual(first[wrapper], {"@type": "EVORAO:RecombinantPartIdentification",
+                                          label: "first", ref: a[ref]})
+        self.assertNotIn(label, first)
+        self.assertNotIn(ref, first)
+        self.assertNotIn(ref, second[wrapper])
+        self.assertEqual(second[wrapper][label], "second")
+        self.assertEqual(second[field], "credit")
+        self.assertNotIn(field, row)
+        for parts in ([a, b, b], [a, {**b, field: "original"}], [{**b, "@id": "urn:shared"}]):
+            self.assertEqual(project(parts)[field], "credit")
+        self.assertEqual(project([a], "Other")[origin][key], [a])
+        existing = {**a, wrapper: {"@id": "urn:existing"}}
+        self.assertEqual(project([existing])[origin][key], [existing])
+
+    def test_reference_credit_preserves_notes_and_unmapped_properties(self):
+        field, ref = "EVORAO:sequence", "EVORAO:sequenceReference"
+        entry = {"@type": "EVORAO:SequenceReference", "EVORAO:sequenceProvider": "Example",
+                 "EVORAO:accessionNumber": "fixture"}
+        def project(kind, entries):
+            row = {"@id": "urn:fixture:note", "@type": kind, "search:publisherName": "European Virus Archive",
+                   "skos:note": "Original", field: {"@type": "EVORAO:Sequence", ref: entries}}
+            return publication_document({"@context": {}, "@graph": [row]})["@graph"][0]
+        for kind in ("EVORAO:Antibody", "EVORAO:Hybridoma"):
+            result = project(kind, [entry, entry])
+            self.assertNotIn(field, result)
+            self.assertEqual(result["skos:note"], "Original\nSequence reference supplied by EVA: Example (fixture)")
+            incomplete = project(kind, [entry, {**entry, "@id": "urn:fixture:ref"}])
+            self.assertIn(field, incomplete)
+            self.assertEqual(incomplete["skos:note"], "Original")
+        self.assertIn(field, project("EVORAO:Protein", entry))
+
+    def test_bundle_catalogue_status_does_not_override_source_or_standalone_sku(self):
+        key = "EVORAO:itemsOfTheBundle"
+        status = "EVORAO:availability"
+        item = {"@id": "urn:embedded", "EVORAO:refSku": "X", "@type": "EVORAO:Protein"}
+        def bundle(identifier, member):
+            return {"@id": identifier, "@type": "EVORAO:Bundle", "search:publisherName": "European Virus Archive",
+                    status: "Parent status", key: [member]}
+        def first(*others):
+            graph = [bundle("urn:a", item), *others]
+            return publication_document({"@context": {}, "@graph": graph})["@graph"][0][key][0]
+        self.assertEqual(first()[status], "Not listed separately in this catalogue")
+        self.assertNotIn(status, first(item))
+        self.assertNotIn(status, first({**item, "@id": "urn:other", "EVORAO:refSku": " x "}))
+        self.assertNotIn(status, first(bundle("urn:b", {**item, status: "Original"})))
+
     def test_bundle_collection_requires_consensus_across_owners(self):
         member = {"@id": "urn:embedded", "EVORAO:refSku": "X", "@type": "EVORAO:Protein"}
         def bundle(identifier, label):

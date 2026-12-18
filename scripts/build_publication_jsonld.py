@@ -676,6 +676,65 @@ def remove_redundant_eva_accession(record, changes):
         changes["evaDuplicateProductAccessionRemoved"] += 1
 
 
+def nest_eva_part_fields(record, changes):
+    """Project existing inline fields onto the EVORAO 1.2 containment paths."""
+    origins = as_list(record.get("EVORAO:biologicalMaterialOrigin"))
+    if len(origins) != 1 or not isinstance(origins[0], dict) or "@id" in origins[0]:
+        return
+    parts = as_list(origins[0].get("EVORAO:biologicalPartOrigin"))
+    if not parts or any(not isinstance(p, dict) or "@id" in p or p.get("@type") not in
+                        ("EVORAO:NaturalPartOrigin", "EVORAO:SyntheticPartOrigin") for p in parts):
+        return
+    wrapper = "EVORAO:recombinantPartIdentification"
+    label = "EVORAO:partIdentification"
+    reference = "EVORAO:sequence"
+    for part in parts:
+        name = part.get(label)
+        if wrapper in part or not isinstance(name, str) or not name.strip():
+            continue
+        # Treat the values as opaque. Never take a field from a sibling part.
+        nested = {"@type": "EVORAO:RecombinantPartIdentification", label: part.pop(label)}
+        if reference in part:
+            nested[reference] = part.pop(reference)
+        part[wrapper] = nested
+        changes["evaInlinePartFieldsNested"] += 1
+
+    description = "EVORAO:descriptionOfModificationsMadeFromTheReferenceSequences"
+    text = record.get(description)
+    targets = [p for p in parts if p["@type"] == "EVORAO:SyntheticPartOrigin"]
+    if len(targets) == 1 and isinstance(text, str) and text.strip() and description not in targets[0]:
+        targets[0][description] = record.pop(description)
+        changes["evaDescriptionOnSingleEligiblePart"] += 1
+
+
+def preserve_eva_reference_credit(record, changes):
+    """Keep bibliographic credits on classes without an EVORAO 1.2 sequence property."""
+    if record.get("@type") not in ("EVORAO:Antibody", "EVORAO:Hybridoma"):
+        return
+    sequence, ref = "EVORAO:sequence", "EVORAO:sequenceReference"
+    node = record.get(sequence)
+    note = record.get("skos:note", "")
+    if (not isinstance(note, str) or not isinstance(node, dict) or set(node) != {"@type", ref}
+            or node["@type"] != "EVORAO:Sequence"):
+        return
+    entries = as_list(node[ref])
+    if not entries:
+        return
+    lines = []
+    provider, number = "EVORAO:sequenceProvider", "EVORAO:accessionNumber"
+    for entry in entries:
+        if (not isinstance(entry, dict) or set(entry) != {"@type", provider, number}
+                or entry["@type"] != "EVORAO:SequenceReference"
+                or any(not isinstance(entry[k], str) or not entry[k].strip() for k in (provider, number))):
+            return
+        credit = f"Sequence reference supplied by EVA: {entry[provider]} ({entry[number]})"
+        if credit not in lines and credit not in note.splitlines():
+            lines.append(credit)
+    record["skos:note"] = "\n".join(([note] if note else []) + lines)
+    del record[sequence]
+    changes["evaBibliographicCreditInNote"] += 1
+
+
 def align_eva_product_fields(record, changes):
     kind = record.get("@type")
     if kind in ("EVORAO:Virus", "EVORAO:NucleicAcid", "EVORAO:Protein", "EVORAO:Antibody", "EVORAO:Hybridoma"):
@@ -786,7 +845,7 @@ def supplied_text_fields(graph):
             identifier = node.get("@id")
             if isinstance(identifier, str):
                 for field in (*REPORTABLE_TEXT, "dct:description", "dcterms:description", "dcat:theme", "EVORAO:category",
-                              "EVORAO:keywords", "dcat:keyword", "EVORAO:collection"):
+                              "EVORAO:keywords", "dcat:keyword", "EVORAO:collection", "EVORAO:availability"):
                     if field in node:
                         supplied[identifier].add(field)
             pending.extend(value for value in node.values() if isinstance(value, (list, dict)))
@@ -871,7 +930,7 @@ def bundle_collection_signatures(graph):
     return {key: next(iter(values)) for key, values in signatures.items() if None not in values and len(values) == 1}
 
 
-def describe_bundle_member_metadata(record, catalogue, supplied, signatures, changes):
+def describe_bundle_member_metadata(record, catalogue, supplied, signatures, listed_skus, changes):
     for member in as_list(record.get("EVORAO:itemsOfTheBundle")):
         if not isinstance(member, dict) or not member.get("EVORAO:refSku"):
             continue
@@ -879,6 +938,12 @@ def describe_bundle_member_metadata(record, catalogue, supplied, signatures, cha
         if not identifier or identifier in catalogue or not isinstance(cls, str) or cls not in STORAGE_CLASSES:
             continue
         fields = supplied.get(identifier, set())
+        # Report catalogue coverage, never the stock status of the enclosing bundle.
+        sku = member.get("EVORAO:refSku")
+        if (isinstance(sku, str) and sku.strip() and sku.strip().casefold() not in listed_skus
+                and "EVORAO:availability" not in fields):
+            member["EVORAO:availability"] = "Not listed separately in this catalogue"
+            changes["evaMemberNotListedSeparately"] += 1
         label = re.sub(r"(?<=[a-z])(?=[A-Z])", " ", cls.split(":")[1]).capitalize()
         if not fields.intersection({"dcat:theme", "EVORAO:category"}):
             member["dcat:theme"] = {"@id": "_:publicationCategory" + cls.split(":")[1],
@@ -1089,6 +1154,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
     export_day = calendar_day(modified[:10]) if isinstance(modified, str) else None
     aliases = eva_kit_member_aliases(portal["@graph"], catalogue)
     signatures = bundle_collection_signatures(portal["@graph"])
+    listed_skus = {sku.strip().casefold() for item in catalogue.values()
+                   for sku in as_list(item.get("EVORAO:refSku")) if isinstance(sku, str)}
     members = collection_members(portal["@graph"])
     supplied = supplied_text_fields(portal["@graph"])
     descriptions = bundle_member_descriptions(portal["@graph"], catalogue, aliases, supplied)
@@ -1109,6 +1176,8 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             if source.get("search:publisherName") == "European Virus Archive":
                 split_reviewed_scopes(record, taxon_aliases, cache or {}, ncbi_root, changes)
                 preserve_origin_label(record, changes)
+                nest_eva_part_fields(record, changes)
+                preserve_eva_reference_credit(record, changes)
                 align_bundle_titles(record, catalogue, aliases, descriptions, changes)
                 describe_eva_feed(record, eva_types)
                 mark_unreported_eva_text(record, supplied, changes)
@@ -1133,7 +1202,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
             describe_collections(record, source, members, generated)
             add_keyword_nodes(record)
             if source.get("search:publisherName") == "European Virus Archive" and record.get("@type") == "EVORAO:Bundle":
-                describe_bundle_member_metadata(record, catalogue, supplied, signatures, changes)
+                describe_bundle_member_metadata(record, catalogue, supplied, signatures, listed_skus, changes)
             # Legacy records sometimes carry the publisher name only in the projection.
             publisher = source.get("search:publisherName")
             if publisher and "dcterms:publisher" not in record:

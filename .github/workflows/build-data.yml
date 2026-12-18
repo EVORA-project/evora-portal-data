@@ -261,6 +261,28 @@ jobs:
           dest="$RUNNER_TEMP/publication"
           python scripts/build_publication_jsonld.py "$PORTAL_SOURCE" "$dest/publication.jsonld" "$dest/report/generated-collection-descriptions.csv" --ictv-cache "$PUBLICATION_ICTV_CACHE" --verify-doi-prefixes
 
+      - name: Summarize canonical EVA mappings
+        run: |
+          python - "$RUNNER_TEMP/publication/report/source-reconciliation.json" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, sys
+          from pathlib import Path
+
+          changes = json.loads(Path(sys.argv[1]).read_bytes())["changes"]
+          labels = {
+              "evaInlinePartFieldsNested": "Inline part descriptions grouped",
+              "evaDescriptionOnSingleEligiblePart": "Descriptions moved to the sole eligible part",
+              "evaBibliographicCreditInNote": "Reference credits preserved in notes",
+              "evaMemberNotListedSeparately": "Bundle member occurrences without standalone listings",
+              "evaProteinSequenceDocumentedOnProductPage": "Verified publisher page references",
+              "evaNaturalPartOverridesRoot:EVORAO:countryOfCollection": "Root countries superseded by part values",
+              "evaNaturalPartOverridesRoot:EVORAO:collectionDate": "Root dates superseded by part values",
+          }
+          print("### EVA mappings in the canonical JSON-LD\n")
+          print("| Mapping | Occurrences |\n| --- | ---: |")
+          for key, label in labels.items():
+              print(f"| {label} | {changes.get(key, 0)} |")
+          PY
+
       - name: Validate canonical compact index and details
         run: |
           set -euo pipefail
