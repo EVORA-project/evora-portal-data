@@ -181,6 +181,7 @@ def textual_literal(value, changes):
 LABELLED_REFERENCES = {
     "EVORAO:iataClassification": "EVORAO:IataClassification",
     "EVORAO:relatedPdb": "EVORAO:PdbReference",
+    "EVORAO:transmissionMethod": "EVORAO:TransmissionMethod",
 }
 
 
@@ -1135,6 +1136,29 @@ def split_reviewed_scopes(record, aliases, cache, ncbi_root, changes):
     changes["separateNamedAndGeneralTaxonScopes"] += 1
 
 
+def group_inline_eva_titles(record, changes):
+    """Use one display title per identification, keeping the source list in the companion."""
+    for item in as_list(record.get("EVORAO:pathogenIdentification")):
+        if (not isinstance(item, dict) or item.get("@type") != "EVORAO:PathogenIdentification"
+                or "@id" in item or len(as_list(item.get("EVORAO:taxon"))) != 1):
+            continue
+        key = "EVORAO:pathogenName"
+        names = item.get(key)
+        if not isinstance(names, list) or len(names) < 2:
+            continue
+        # Do not discard identifiers, alternate names, translations or other metadata.
+        if not all(isinstance(n, dict) and set(n) == {"@type", "dcterms:title"}
+                   and n["@type"] == "EVORAO:VirusName" and isinstance(n["dcterms:title"], str)
+                   and n["dcterms:title"].strip() for n in names):
+            continue
+        titles = list(dict.fromkeys(n["dcterms:title"] for n in names))
+        # A general scope is a distinct assertion, not part of a specific title.
+        if any(title.strip().casefold() == "any virus" for title in titles):
+            continue
+        item[key] = {"@type": names[0]["@type"], "dcterms:title": "; ".join(titles)}
+        changes["evaInlineNameListsGrouped"] += 1
+
+
 def publication_document(portal, generated=None, cache=None, changes=None, doi_repairs=None):
     parent_ids = parent_ids_from_cache(cache or {})
     ncbi_root = verified_viruses_root(cache or {})
@@ -1175,6 +1199,7 @@ def publication_document(portal, generated=None, cache=None, changes=None, doi_r
                 preserve_fairsharing_provenance(record, changes)
             if source.get("search:publisherName") == "European Virus Archive":
                 split_reviewed_scopes(record, taxon_aliases, cache or {}, ncbi_root, changes)
+                group_inline_eva_titles(record, changes)
                 preserve_origin_label(record, changes)
                 nest_eva_part_fields(record, changes)
                 preserve_eva_reference_credit(record, changes)

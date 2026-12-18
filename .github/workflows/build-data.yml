@@ -245,12 +245,14 @@ jobs:
             git show "$commit:data/portal/evora_portal_all.jsonld" > "$source"
             git show "$commit:data/ictv_cache.json" > "$cache"
             echo "Validating the export and cache from $commit"
+            echo "Validation input is a committed snapshot at $commit. Import and enrichment were skipped." >> "$GITHUB_STEP_SUMMARY"
           else
             input="$RUNNER_TEMP/compact-input"
             hash=$(jq -er '.snapshot.id | capture("^sha256:(?<hex>[0-9a-f]{64})$").hex' "$input/parity.json")
             source="$input/snapshots/$hash/catalogue.jsonld"
             cache="$input/ictv_cache.json"
             echo "$hash  $source" | sha256sum --check --status
+            echo "Validation input is the merged snapshot from this build after import and enrichment." >> "$GITHUB_STEP_SUMMARY"
           fi
           echo "PORTAL_SOURCE=$source" >> "$GITHUB_ENV"
           echo "PUBLICATION_ICTV_CACHE=$cache" >> "$GITHUB_ENV"
@@ -270,6 +272,8 @@ jobs:
           changes = json.loads(Path(sys.argv[1]).read_bytes())["changes"]
           labels = {
               "evaInlinePartFieldsNested": "Inline part descriptions grouped",
+              "evaInlineNameListsGrouped": "Inline name lists rendered as one title",
+              "sourceLabelAsReference:EVORAO:TransmissionMethod": "Literal method titles wrapped as RDF objects",
               "evaDescriptionOnSingleEligiblePart": "Descriptions moved to the sole eligible part",
               "evaBibliographicCreditInNote": "Reference credits preserved in notes",
               "evaMemberNotListedSeparately": "Bundle member occurrences without standalone listings",
@@ -277,7 +281,7 @@ jobs:
               "evaNaturalPartOverridesRoot:EVORAO:countryOfCollection": "Root countries superseded by part values",
               "evaNaturalPartOverridesRoot:EVORAO:collectionDate": "Root dates superseded by part values",
           }
-          print("### EVA mappings in the canonical JSON-LD\n")
+          print("### Mappings in the canonical JSON-LD\n")
           print("| Mapping | Occurrences |\n| --- | ---: |")
           for key, label in labels.items():
               print(f"| {label} | {changes.get(key, 0)} |")

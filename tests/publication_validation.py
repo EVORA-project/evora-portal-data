@@ -352,6 +352,38 @@ class PublicationTests(unittest.TestCase):
         self.assertEqual(conflicting, {part: natural, flag: True})
         self.assertEqual(changes["originCaptionConflict"], 1)
 
+    def test_reference_titles_are_wrapped_without_reinterpreting_the_label(self):
+        key = "EVORAO:transmissionMethod"
+        existing = {"@id": "urn:fixture:existing"}
+        labels = ["  Example, A  ", existing, "Other"]
+        row = {"@id": "urn:fixture:labels", "@type": "EVORAO:Product", key: labels}
+        graph = publication_document({"@context": {}, "@graph": [row]})["@graph"]
+        self.assertEqual(graph[0][key], [{"@type": "EVORAO:TransmissionMethod", "dcterms:title": labels[0]},
+                                         existing,
+                                         {"@type": "EVORAO:TransmissionMethod", "dcterms:title": labels[2]}])
+        self.assertEqual(row[key][0], "  Example, A  ")
+        self.assertEqual(publication_document({"@context": {}, "@graph": graph})["@graph"][0][key], graph[0][key])
+
+    def test_eva_inline_names_only_collapse_inside_an_existing_group(self):
+        from scripts.build_publication_jsonld import group_inline_eva_titles
+        pid, name, taxon = "EVORAO:pathogenIdentification", "EVORAO:pathogenName", "EVORAO:taxon"
+        a = {"@type": "EVORAO:VirusName", "dcterms:title": "First, A"}
+        b = {**a, "dcterms:title": "Second"}
+        template = {"@type": "EVORAO:PathogenIdentification", name: [a, b, a], taxon: {"@id": "urn:test"}}
+        untouched = [{**template, name: [a, {**b, "@id": "urn:other"}]},
+                     {**template, name: [a, {**b, "skos:note": "note"}]},
+                     {**template, name: [a, {**b, "dcterms:title": ""}]},
+                     {**template, taxon: [{"@id": "urn:a"}, {"@id": "urn:b"}]},
+                     {**template, "@id": "urn:shared"}, {**template, name: b}]
+        row = {pid: copy.deepcopy([template, *untouched])}
+        changes = Counter()
+        for _ in range(2):
+            group_inline_eva_titles(row, changes)
+        self.assertEqual(row[pid][0][name], {**a, "dcterms:title": "First, A; Second"})
+        self.assertEqual(row[pid][0][taxon], template[taxon])
+        self.assertEqual(row[pid][1:], untouched)
+        self.assertEqual(changes["evaInlineNameListsGrouped"], 1)
+
     def test_inline_part_containment_is_local_and_lossless(self):
         origin, key = "EVORAO:biologicalMaterialOrigin", "EVORAO:biologicalPartOrigin"
         wrapper, label = "EVORAO:recombinantPartIdentification", "EVORAO:partIdentification"
