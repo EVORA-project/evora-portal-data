@@ -139601,5 +139601,361 @@
       "Orthoebolavirus taiense"
     ],
     "_evora_strategy": "direct"
+  },
+  "Enterovirus C99": {
+    "status": "current",
+    "input": "http://ictv.global/id/MSL41/ICTV20083305",
+    "current": {
+      "msl": "MSL41",
+      "ictv_id": "ICTV20083305",
+      "ictv_curie": "ictv:MSL41/ICTV20083305",
+      "iri": "http://ictv.global/id/MSL41/ICTV20083305",
+      "label": "Enterovirus coxsackiepol",
+      "synonyms": [
+        "Enterovirus C",
+        "Human enterovirus C",
+        "Human poliovirus 1",
+        "Poliovirus type 1",
+        "Poliovirus"
+      ],
+      "is_obsolete": false,
+      "obsolescence_reason": null,
+      "reason_iri": null,
+      "direct_parent_iri": "http://ictv.global/id/MSL41/ICTV20081066",
+      "ancestors_iris": [
+        "http://purl.obolibrary.org/obo/NCBITaxon_10239",
+        "http://ictv.global/id/MSL41/ICTV201857095",
+        "http://ictv.global/id/MSL41/ICTV201907198",
+        "http://ictv.global/id/MSL41/ICTV201907209",
+        "http://ictv.global/id/MSL41/ICTV201907210",
+        "http://ictv.global/id/MSL41/ICTV20080005",
+        "http://ictv.global/id/MSL41/ICTV19710003",
+        "http://ictv.global/id/MSL41/ICTV202112925",
+        "http://ictv.global/id/MSL41/ICTV20081066"
+      ],
+      "rank": {
+        "iri": "http://purl.obolibrary.org/obo/TAXRANK_0000006",
+        "label": "species"
+      },
+      "replaced_by": null,
+      "was_revision_of": "http://ictv.global/id/MSL40/ICTV20083305",
+      "had_revision": null,
+      "narrow_match": [
+        "genbank:AF499635",
+        "genbank:AF499636",
+        "genbank:AF499637",
+        "genbank:AF499639",
+        "genbank:AF499640",
+        "genbank:AF499641",
+        "genbank:AF499642",
+        "genbank:AF499643",
+        "genbank:AF546702",
+        "genbank:EF015886",
+        "genbank:EF026081",
+        "genbank:EF555644",
+        "genbank:EF555645",
+        "genbank:EU840733",
+        "genbank:GQ865517",
+        "genbank:JX262382",
+        "genbank:JX393302",
+        "genbank:JX417822",
+        "genbank:JX514942",
+        "genbank:JX961708",
+        "genbank:K01392",
+        "genbank:KC344833",
+        "genbank:M12197",
+        "genbank:V01149",
+        "genbank:V01150",
+        "genbank:X00595",
+        "genbank:X00925",
+        "refseq:NC_002058"
+      ],
+      "direct_parent_label": "Enterovirus",
+      "lineage": [
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Pisuviricota",
+        "Pisoniviricetes",
+        "Picornavirales",
+        "Picornaviridae",
+        "Ensavirinae",
+        "Enterovirus"
+      ]
+    },
+    "ncbi": [
+      {
+        "ncbiCurie": "ncbitaxon:138950",
+        "label": "Enterovirus C"
+      },
+      {
+        "ncbiCurie": "ncbitaxon:3428505",
+        "label": "Enterovirus coxsackiepol"
+      },
+      {
+        "ncbiCurie": "ncbitaxon:12080",
+        "label": "Poliovirus 1"
+      }
+    ],
+    "_evora_target": {
+      "msl": "MSL41",
+      "ictv_id": "ICTV20083305",
+      "ictv_curie": "ictv:MSL41/ICTV20083305",
+      "iri": "http://ictv.global/id/MSL41/ICTV20083305",
+      "label": "Enterovirus coxsackiepol",
+      "synonyms": [
+        "Enterovirus C",
+        "Human enterovirus C",
+        "Human poliovirus 1",
+        "Poliovirus type 1",
+        "Poliovirus"
+      ],
+      "is_obsolete": false,
+      "obsolescence_reason": null,
+      "reason_iri": null,
+      "direct_parent_iri": "http://ictv.global/id/MSL41/ICTV20081066",
+      "ancestors_iris": [
+        "http://purl.obolibrary.org/obo/NCBITaxon_10239",
+        "http://ictv.global/id/MSL41/ICTV201857095",
+        "http://ictv.global/id/MSL41/ICTV201907198",
+        "http://ictv.global/id/MSL41/ICTV201907209",
+        "http://ictv.global/id/MSL41/ICTV201907210",
+        "http://ictv.global/id/MSL41/ICTV20080005",
+        "http://ictv.global/id/MSL41/ICTV19710003",
+        "http://ictv.global/id/MSL41/ICTV202112925",
+        "http://ictv.global/id/MSL41/ICTV20081066"
+      ],
+      "rank": {
+        "iri": "http://purl.obolibrary.org/obo/TAXRANK_0000006",
+        "label": "species"
+      },
+      "replaced_by": null,
+      "was_revision_of": "http://ictv.global/id/MSL40/ICTV20083305",
+      "had_revision": null,
+      "narrow_match": [
+        "genbank:AF499635",
+        "genbank:AF499636",
+        "genbank:AF499637",
+        "genbank:AF499639",
+        "genbank:AF499640",
+        "genbank:AF499641",
+        "genbank:AF499642",
+        "genbank:AF499643",
+        "genbank:AF546702",
+        "genbank:EF015886",
+        "genbank:EF026081",
+        "genbank:EF555644",
+        "genbank:EF555645",
+        "genbank:EU840733",
+        "genbank:GQ865517",
+        "genbank:JX262382",
+        "genbank:JX393302",
+        "genbank:JX417822",
+        "genbank:JX514942",
+        "genbank:JX961708",
+        "genbank:K01392",
+        "genbank:KC344833",
+        "genbank:M12197",
+        "genbank:V01149",
+        "genbank:V01150",
+        "genbank:X00595",
+        "genbank:X00925",
+        "refseq:NC_002058"
+      ],
+      "direct_parent_label": "Enterovirus",
+      "lineage": [
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Pisuviricota",
+        "Pisoniviricetes",
+        "Picornavirales",
+        "Picornaviridae",
+        "Ensavirinae",
+        "Enterovirus"
+      ]
+    },
+    "_evora_preserved_names": [
+      "Enterovirus C99"
+    ],
+    "_evora_strategy": "direct"
+  },
+  "Enterovirus C95": {
+    "status": "current",
+    "input": "http://ictv.global/id/MSL41/ICTV20083305",
+    "current": {
+      "msl": "MSL41",
+      "ictv_id": "ICTV20083305",
+      "ictv_curie": "ictv:MSL41/ICTV20083305",
+      "iri": "http://ictv.global/id/MSL41/ICTV20083305",
+      "label": "Enterovirus coxsackiepol",
+      "synonyms": [
+        "Enterovirus C",
+        "Human enterovirus C",
+        "Human poliovirus 1",
+        "Poliovirus type 1",
+        "Poliovirus"
+      ],
+      "is_obsolete": false,
+      "obsolescence_reason": null,
+      "reason_iri": null,
+      "direct_parent_iri": "http://ictv.global/id/MSL41/ICTV20081066",
+      "ancestors_iris": [
+        "http://purl.obolibrary.org/obo/NCBITaxon_10239",
+        "http://ictv.global/id/MSL41/ICTV201857095",
+        "http://ictv.global/id/MSL41/ICTV201907198",
+        "http://ictv.global/id/MSL41/ICTV201907209",
+        "http://ictv.global/id/MSL41/ICTV201907210",
+        "http://ictv.global/id/MSL41/ICTV20080005",
+        "http://ictv.global/id/MSL41/ICTV19710003",
+        "http://ictv.global/id/MSL41/ICTV202112925",
+        "http://ictv.global/id/MSL41/ICTV20081066"
+      ],
+      "rank": {
+        "iri": "http://purl.obolibrary.org/obo/TAXRANK_0000006",
+        "label": "species"
+      },
+      "replaced_by": null,
+      "was_revision_of": "http://ictv.global/id/MSL40/ICTV20083305",
+      "had_revision": null,
+      "narrow_match": [
+        "genbank:AF499635",
+        "genbank:AF499636",
+        "genbank:AF499637",
+        "genbank:AF499639",
+        "genbank:AF499640",
+        "genbank:AF499641",
+        "genbank:AF499642",
+        "genbank:AF499643",
+        "genbank:AF546702",
+        "genbank:EF015886",
+        "genbank:EF026081",
+        "genbank:EF555644",
+        "genbank:EF555645",
+        "genbank:EU840733",
+        "genbank:GQ865517",
+        "genbank:JX262382",
+        "genbank:JX393302",
+        "genbank:JX417822",
+        "genbank:JX514942",
+        "genbank:JX961708",
+        "genbank:K01392",
+        "genbank:KC344833",
+        "genbank:M12197",
+        "genbank:V01149",
+        "genbank:V01150",
+        "genbank:X00595",
+        "genbank:X00925",
+        "refseq:NC_002058"
+      ],
+      "direct_parent_label": "Enterovirus",
+      "lineage": [
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Pisuviricota",
+        "Pisoniviricetes",
+        "Picornavirales",
+        "Picornaviridae",
+        "Ensavirinae",
+        "Enterovirus"
+      ]
+    },
+    "ncbi": [
+      {
+        "ncbiCurie": "ncbitaxon:138950",
+        "label": "Enterovirus C"
+      },
+      {
+        "ncbiCurie": "ncbitaxon:3428505",
+        "label": "Enterovirus coxsackiepol"
+      },
+      {
+        "ncbiCurie": "ncbitaxon:12080",
+        "label": "Poliovirus 1"
+      }
+    ],
+    "_evora_target": {
+      "msl": "MSL41",
+      "ictv_id": "ICTV20083305",
+      "ictv_curie": "ictv:MSL41/ICTV20083305",
+      "iri": "http://ictv.global/id/MSL41/ICTV20083305",
+      "label": "Enterovirus coxsackiepol",
+      "synonyms": [
+        "Enterovirus C",
+        "Human enterovirus C",
+        "Human poliovirus 1",
+        "Poliovirus type 1",
+        "Poliovirus"
+      ],
+      "is_obsolete": false,
+      "obsolescence_reason": null,
+      "reason_iri": null,
+      "direct_parent_iri": "http://ictv.global/id/MSL41/ICTV20081066",
+      "ancestors_iris": [
+        "http://purl.obolibrary.org/obo/NCBITaxon_10239",
+        "http://ictv.global/id/MSL41/ICTV201857095",
+        "http://ictv.global/id/MSL41/ICTV201907198",
+        "http://ictv.global/id/MSL41/ICTV201907209",
+        "http://ictv.global/id/MSL41/ICTV201907210",
+        "http://ictv.global/id/MSL41/ICTV20080005",
+        "http://ictv.global/id/MSL41/ICTV19710003",
+        "http://ictv.global/id/MSL41/ICTV202112925",
+        "http://ictv.global/id/MSL41/ICTV20081066"
+      ],
+      "rank": {
+        "iri": "http://purl.obolibrary.org/obo/TAXRANK_0000006",
+        "label": "species"
+      },
+      "replaced_by": null,
+      "was_revision_of": "http://ictv.global/id/MSL40/ICTV20083305",
+      "had_revision": null,
+      "narrow_match": [
+        "genbank:AF499635",
+        "genbank:AF499636",
+        "genbank:AF499637",
+        "genbank:AF499639",
+        "genbank:AF499640",
+        "genbank:AF499641",
+        "genbank:AF499642",
+        "genbank:AF499643",
+        "genbank:AF546702",
+        "genbank:EF015886",
+        "genbank:EF026081",
+        "genbank:EF555644",
+        "genbank:EF555645",
+        "genbank:EU840733",
+        "genbank:GQ865517",
+        "genbank:JX262382",
+        "genbank:JX393302",
+        "genbank:JX417822",
+        "genbank:JX514942",
+        "genbank:JX961708",
+        "genbank:K01392",
+        "genbank:KC344833",
+        "genbank:M12197",
+        "genbank:V01149",
+        "genbank:V01150",
+        "genbank:X00595",
+        "genbank:X00925",
+        "refseq:NC_002058"
+      ],
+      "direct_parent_label": "Enterovirus",
+      "lineage": [
+        "Viruses",
+        "Riboviria",
+        "Orthornavirae",
+        "Pisuviricota",
+        "Pisoniviricetes",
+        "Picornavirales",
+        "Picornaviridae",
+        "Ensavirinae",
+        "Enterovirus"
+      ]
+    },
+    "_evora_preserved_names": [
+      "Enterovirus C95"
+    ],
+    "_evora_strategy": "direct"
   }
 }
